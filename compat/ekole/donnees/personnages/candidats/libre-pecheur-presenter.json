@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:49.358540+00:00",
+  "prompt_sha256": "29f44ec3938c239020c06620ae9b8f6b0a8f05adea70a9aa3ebd4455e1197070",
+  "background_method": "local"
+}

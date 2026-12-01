@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-danseur-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-danseur",
+  "references": [
+    "role-danseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "131937cc455d841a39c041efc341838a186b1b0983cbbcf834327b2e25ca7a73",
+  "produced_at": "2026-11-17T18:23:01.270463+00:00"
+}

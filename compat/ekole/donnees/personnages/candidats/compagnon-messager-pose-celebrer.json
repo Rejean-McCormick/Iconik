@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-messager-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-messager",
+  "references": [
+    "role-messager"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "48cd6b9a653162cf8b4cb4aca24af13510332800d12937429b8a652787fdbd22",
+  "produced_at": "2026-11-17T18:30:32.065919+00:00"
+}

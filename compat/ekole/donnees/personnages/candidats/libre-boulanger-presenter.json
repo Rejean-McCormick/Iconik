@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:12:55.671912+00:00",
+  "prompt_sha256": "c9581554ef3a2c60aa4e5e2b41dee5f5699a82842c0193a1361913420a96d314",
+  "background_method": "local"
+}

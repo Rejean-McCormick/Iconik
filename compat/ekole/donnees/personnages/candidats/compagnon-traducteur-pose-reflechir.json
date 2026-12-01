@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-traducteur-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-traducteur",
+  "references": [
+    "role-traducteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "a2e77fa3fb24f9d5dfbe570e223030c0eb88c080cfcaabcf7fbd8c213c633b9d",
+  "produced_at": "2026-11-17T18:39:21.969019+00:00"
+}

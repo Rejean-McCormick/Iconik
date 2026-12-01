@@ -1,0 +1,13 @@
+{
+  "id": "libre-dresseur-animaux-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:29.356486+00:00",
+  "prompt_sha256": "9c57e6ca55bd9a9b07eb5582fef2f4da5a1a594212594259a1c052dfc2c42d2a",
+  "background_method": "local"
+}

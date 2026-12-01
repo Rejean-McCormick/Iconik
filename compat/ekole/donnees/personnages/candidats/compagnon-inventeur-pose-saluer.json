@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-inventeur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-inventeur",
+  "references": [
+    "role-inventeur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "8476797bb6455ed33888dbb9dff62a51bd8a88c5579bfe632b7cd0e4f2b748e7",
+  "produced_at": "2026-11-17T18:27:06.020845+00:00"
+}

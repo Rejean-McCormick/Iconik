@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-ecrivain-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-ecrivain",
+  "references": [
+    "role-ecrivain"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "00ee66efa9c8c673522cf9fc105a623547ffdd4541a36ffd6196d9527d79269b",
+  "produced_at": "2026-11-17T18:24:11.126461+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:29.953210+00:00",
+  "prompt_sha256": "8a1199dadbcb29e65b411fabc42b0f16a139abc8db837d61ae6345d20c7a29b7",
+  "background_method": "local"
+}

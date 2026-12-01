@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-createur-jeux-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-createur-jeux",
+  "references": [
+    "role-createur-jeux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "409e3a250e3b9f953ba664ae520be9e604d825aa6c461580c248dcf652343677",
+  "produced_at": "2026-11-17T18:22:00.982751+00:00"
+}

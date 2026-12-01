@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:14:38.826042+00:00",
+  "prompt_sha256": "b685e3291b28fa875f1176901e9a873a1fbfc65ea72c4afcaf0287d79f3c25d6",
+  "background_method": "local"
+}

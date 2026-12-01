@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:51.352658+00:00",
+  "prompt_sha256": "2e6882292d132e3536a2edf8057055f57d49fdb8090ff22fc52726f0cd2580ba",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-fermier-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:01:26.721254+00:00",
+  "prompt_sha256": "6b43370c6d187a9c44877f0027d4810583dbfd5e3f7fa11bff234c41d0365e45",
+  "background_method": "local"
+}

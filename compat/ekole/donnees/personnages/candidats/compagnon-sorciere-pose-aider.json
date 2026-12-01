@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-sorciere-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-sorciere",
+  "references": [
+    "role-sorciere"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "88bdb6fa03497b9ebdd8fbebe947e6952f045e2d69ab37c26005a422b6027ea6",
+  "produced_at": "2026-11-17T18:38:34.491394+00:00"
+}

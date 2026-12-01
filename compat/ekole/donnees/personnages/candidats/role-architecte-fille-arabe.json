@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-fille-arabe",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte-fille",
+  "references": [
+    "role-architecte-fille"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d71bb8e762bdf78e1ff2c1cd158b4e494ee72ea3f9c7fe861737d6996fb4f0b7",
+  "produced_at": "2026-11-17T18:12:41.065486+00:00"
+}

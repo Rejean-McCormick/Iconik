@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-explorateur-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-explorateur",
+  "references": [
+    "role-explorateur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "6fd8c52a4595c4da6fc0fb33bc00713c11105cf66d126ec4c417e0eec60bc6f7",
+  "produced_at": "2026-11-17T18:25:00.295335+00:00"
+}

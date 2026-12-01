@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-danseur-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-danseur",
+  "references": [
+    "role-danseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "161a5bb8b4b4a6f0fcc4e0770e2a89cacd8764588e7cf5cc5eda20cf4c139286",
+  "produced_at": "2026-11-17T18:23:20.643535+00:00"
+}

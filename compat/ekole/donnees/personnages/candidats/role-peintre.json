@@ -1,0 +1,13 @@
+{
+  "id": "role-peintre",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "45ecbef473f001fc446b031cea65c1cdd1497a283d45a4d82ae21d4b896765b5",
+  "produced_at": "2026-11-17T00:21:02.786299+00:00"
+}

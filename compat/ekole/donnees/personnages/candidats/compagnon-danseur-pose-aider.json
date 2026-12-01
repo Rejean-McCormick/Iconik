@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-danseur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-danseur",
+  "references": [
+    "role-danseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e1fae387f27eff0881648fea451a3dec139cb51eccda31cca6de620138c6dcd2",
+  "produced_at": "2026-11-17T18:23:06.353994+00:00"
+}

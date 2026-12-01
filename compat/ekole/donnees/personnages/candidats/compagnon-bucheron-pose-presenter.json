@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-bucheron-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-bucheron",
+  "references": [
+    "role-bucheron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3e50a000d3896a59a5371d328ece10096b986927f726588259bbf7a9e583cbd0",
+  "produced_at": "2026-11-17T18:19:22.116466+00:00"
+}

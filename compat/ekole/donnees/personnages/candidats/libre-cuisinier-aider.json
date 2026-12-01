@@ -1,0 +1,13 @@
+{
+  "id": "libre-cuisinier-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:57:12.231765+00:00",
+  "prompt_sha256": "76b1e69efc3ebd6bfa2bfc0026ddea8a86fdd589784395ab421ed642a9dcb63c",
+  "background_method": "local"
+}

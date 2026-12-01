@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:16.782134+00:00",
+  "prompt_sha256": "28d11f2562b5be6371d3a0c216efaa9bca6332fe7bda12643a68e9ad6c7e4a50",
+  "background_method": "local"
+}

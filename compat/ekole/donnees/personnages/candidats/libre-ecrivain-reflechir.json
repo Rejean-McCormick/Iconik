@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:18.914822+00:00",
+  "prompt_sha256": "04065b79496109f3e6a7183ff3ded8abc533ef9fef2332f60a8cf7422165256f",
+  "background_method": "local"
+}

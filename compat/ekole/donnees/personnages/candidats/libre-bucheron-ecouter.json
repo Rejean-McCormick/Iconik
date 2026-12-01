@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:52:34.731426+00:00",
+  "prompt_sha256": "7cc6f5363a1e094cfa7d6d2a5e6e21dadaf286eb5f53fa2d0d75438aa85df3e6",
+  "background_method": "local"
+}

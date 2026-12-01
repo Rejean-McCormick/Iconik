@@ -1,0 +1,13 @@
+{
+  "id": "role-pecheur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "905c62572d3601000584843f5c3ff106d528a9a79362d6e2bbe06b3de38cf047",
+  "produced_at": "2026-11-17T00:20:47.882977+00:00"
+}

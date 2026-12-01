@@ -1,0 +1,13 @@
+{
+  "id": "libre-origamiste-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:33.961449+00:00",
+  "prompt_sha256": "e81c06aa2b9c12df6d879deadfe45a7c83eddbd06bfe724e42d8b97de6c741b4",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-fille-noir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte-fille",
+  "references": [
+    "role-architecte-fille"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f03c0f1bf693de4ca9a6fc5be14fdbfecb27813ad9be90b918b7a763b0475733",
+  "produced_at": "2026-11-17T17:50:15.952912+00:00"
+}

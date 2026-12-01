@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mystique-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mystique",
+  "references": [
+    "role-mystique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "0e4576507ca3a8d0381d30019e4d9c68035652471f909abc0c0686e121d1b47a",
+  "produced_at": "2026-11-17T18:32:57.660715+00:00"
+}

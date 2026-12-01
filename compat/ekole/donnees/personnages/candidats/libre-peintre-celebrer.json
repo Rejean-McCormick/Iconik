@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:32.836750+00:00",
+  "prompt_sha256": "0189f440e716dbe6d063b03573dac31472df3d90fcb082b5085ae315d55003ef",
+  "background_method": "local"
+}

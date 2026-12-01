@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-chevalier-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-chevalier",
+  "references": [
+    "role-chevalier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "821033b7537fa2ca4bda690b8947c20de2e9be97f342241c97647bf46ae1be6e",
+  "produced_at": "2026-11-17T18:19:50.142819+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:57:55.502667+00:00",
+  "prompt_sha256": "c61a78dbb3d260778b0a7e2093eac1bda4eb0ad5c5b8375b8a32318f02a09a3a",
+  "background_method": "local"
+}

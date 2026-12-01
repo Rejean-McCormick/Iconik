@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-photographe-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-photographe",
+  "references": [
+    "role-photographe"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "01d3886e8141dc376ee10ad731a8a3ef4d4863486076ca971a33f3c477dab008",
+  "produced_at": "2026-11-17T18:35:22.692700+00:00"
+}

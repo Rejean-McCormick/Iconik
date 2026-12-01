@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:36.174802+00:00",
+  "prompt_sha256": "574ad503aa46bccb2f58a836415346a17e400a2b4a7150a08896c86ff2bce578",
+  "background_method": "local"
+}

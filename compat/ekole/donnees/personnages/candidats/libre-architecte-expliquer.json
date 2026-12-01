@@ -1,0 +1,13 @@
+{
+  "id": "libre-architecte-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:51:37.479503+00:00",
+  "prompt_sha256": "8e241fc93f6b3e495ebe699fe99932627bce9f82ca36a8e953128740b04629d4",
+  "background_method": "local"
+}

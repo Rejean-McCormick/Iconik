@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:52:30.629433+00:00",
+  "prompt_sha256": "d03bb46a798f72c007f13897dd00feb3d24c189f467e6ce36ff7f30ec6b6ddd5",
+  "background_method": "local"
+}

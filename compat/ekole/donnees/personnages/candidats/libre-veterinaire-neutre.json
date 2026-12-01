@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:31.097075+00:00",
+  "prompt_sha256": "91191e944a66f8928f28b1a6ba39d07667e3beaa554e920be46c02691f5c8bf0",
+  "background_method": "local"
+}

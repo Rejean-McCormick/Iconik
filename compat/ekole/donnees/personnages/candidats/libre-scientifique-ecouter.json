@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:01.690118+00:00",
+  "prompt_sha256": "6854514d42e48dd5202daf8ec71a7ebd0c61ed54941991607a0fcb9c11616362",
+  "background_method": "local"
+}

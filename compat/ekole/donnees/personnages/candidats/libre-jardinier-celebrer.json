@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:05:59.677522+00:00",
+  "prompt_sha256": "c657d77fd00f9292453898d81d4363b21b3c3d2ffca2dca150f8a31632174c5f",
+  "background_method": "local"
+}

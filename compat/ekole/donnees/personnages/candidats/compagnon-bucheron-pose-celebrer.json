@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-bucheron-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-bucheron",
+  "references": [
+    "role-bucheron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d8837f5826354a687db8eba163ff0b99bbb18480ed02df366d3dda384e3e8ecb",
+  "produced_at": "2026-11-17T18:19:08.130819+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-cuisinier-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-cuisinier",
+  "references": [
+    "role-cuisinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c291468dd76fadb30f646ae0562cb18c3c41105361a666f92d758e67324293eb",
+  "produced_at": "2026-11-17T18:22:31.368124+00:00"
+}

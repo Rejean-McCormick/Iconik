@@ -1,0 +1,13 @@
+{
+  "id": "libre-fermier-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:53.276138+00:00",
+  "prompt_sha256": "9093ccf89f0168278f578522f5b45cf88c0c52f7f81fbc356455dd5995403d59",
+  "background_method": "local"
+}

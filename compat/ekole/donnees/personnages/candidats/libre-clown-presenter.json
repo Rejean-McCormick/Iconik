@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:35.063552+00:00",
+  "prompt_sha256": "9e23eb648c146848734e6a0435b0134cf1a8af826c860f02770fe7c9bcc77220",
+  "background_method": "local"
+}

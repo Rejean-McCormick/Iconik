@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:17:30.746316+00:00",
+  "prompt_sha256": "a5f770bf972f5296ce7de27f66b3317b8baf34b6496671b1934cc77d6686124d",
+  "background_method": "local"
+}

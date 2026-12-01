@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:05:20.707777+00:00",
+  "prompt_sha256": "17e192b8bd4131135d972288a0e328a97689b2521edbbaf65c4b93053270de65",
+  "background_method": "local"
+}

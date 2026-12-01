@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:50.685046+00:00",
+  "prompt_sha256": "0e231272f2318c16aaefd3d616564c2eb307ffc36ef9afc18fdd3dfe8c1834d6",
+  "background_method": "local"
+}

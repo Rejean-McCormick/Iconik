@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-forgeron-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-forgeron",
+  "references": [
+    "role-forgeron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "a047822e4ec625da80c21fe7810ae549f0c25602bf3622e6809b4ebf375b3fb3",
+  "produced_at": "2026-11-17T18:26:41.725265+00:00"
+}

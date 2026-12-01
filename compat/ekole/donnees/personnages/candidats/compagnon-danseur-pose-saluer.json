@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-danseur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-danseur",
+  "references": [
+    "role-danseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "79266f8f80aaf48ae91eef926d98414b6d195a2c2dfbf4a7a9baf20ef87c8ded",
+  "produced_at": "2026-11-17T18:22:56.571657+00:00"
+}

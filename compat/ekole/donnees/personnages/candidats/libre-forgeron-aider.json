@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:10.408898+00:00",
+  "prompt_sha256": "701515a962e4fc07ded74cab35b8feb0f4d8211f40c72d693bc4c6d9ddeeb124",
+  "background_method": "local"
+}

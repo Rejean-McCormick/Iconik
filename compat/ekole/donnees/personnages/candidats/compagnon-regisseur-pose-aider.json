@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-regisseur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-regisseur",
+  "references": [
+    "role-regisseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "989fc6f926d56066e538d63ee00a6a9469df3e38afb30dd8f456cf6e74a48d03",
+  "produced_at": "2026-11-17T18:37:21.175768+00:00"
+}

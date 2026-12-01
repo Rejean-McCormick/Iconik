@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-boulanger-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-boulanger",
+  "references": [
+    "role-boulanger"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "72662b5f5d9a2f6b883a4ba2e012ea859869bc9289e789d413a6276b665c2d45",
+  "produced_at": "2026-11-17T18:18:37.206334+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-politicien-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "3981b114ef6835eb5ef9aa8f8f99e8e3def358bac3c3656ce12972292f85ff96",
+  "produced_at": "2026-11-17T01:01:21.003211+00:00"
+}

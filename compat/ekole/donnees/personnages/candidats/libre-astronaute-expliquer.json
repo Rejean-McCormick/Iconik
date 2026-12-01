@@ -1,0 +1,13 @@
+{
+  "id": "libre-astronaute-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:50:25.998225+00:00",
+  "prompt_sha256": "efec3bca0bf68fc7977098cb179272ad083b310583f9290e61260bf122392ce5",
+  "background_method": "local"
+}

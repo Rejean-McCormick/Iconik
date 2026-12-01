@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:41.914087+00:00",
+  "prompt_sha256": "9d7e2a1eca816cabcbf85a7cea83a42db2ff5d8e46b155ef0cc6c192e8b4bd54",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-boulanger-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-boulanger",
+  "references": [
+    "role-boulanger"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "86072ac384e2104214b2e146519cc2f8e1855653486719406f8bc7a518093cf9",
+  "produced_at": "2026-11-17T18:18:26.222461+00:00"
+}

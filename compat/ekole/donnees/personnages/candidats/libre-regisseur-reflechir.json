@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:20.823180+00:00",
+  "prompt_sha256": "85c3ea59f3b3770100904c50b4eef4320f47bfcd0ee9d401eb7c9ae548812365",
+  "background_method": "local"
+}

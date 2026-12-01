@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-scientifique-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-scientifique",
+  "references": [
+    "role-scientifique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f60ef599242bb336913fe08cae5235766fdd29d0e2fc1c8b1265c6e35b0ddd56",
+  "produced_at": "2026-11-17T18:38:13.364774+00:00"
+}

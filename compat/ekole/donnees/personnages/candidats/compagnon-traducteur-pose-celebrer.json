@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-traducteur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-traducteur",
+  "references": [
+    "role-traducteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "43ff786ecb9a69146b0ecc29fda2755b7ac8c0bee9e91a93b152d14ddffc8db9",
+  "produced_at": "2026-11-17T18:39:16.561120+00:00"
+}

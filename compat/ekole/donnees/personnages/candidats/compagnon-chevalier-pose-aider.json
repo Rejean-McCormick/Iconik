@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-chevalier-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-chevalier",
+  "references": [
+    "role-chevalier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "dafbba0a4439b5e2c9924b285e8c2a97030e893deb2bb4bfba29368db882f47b",
+  "produced_at": "2026-11-17T18:19:36.570157+00:00"
+}

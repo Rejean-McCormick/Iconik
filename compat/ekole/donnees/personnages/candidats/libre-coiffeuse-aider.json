@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:21.070150+00:00",
+  "prompt_sha256": "8bc833a6d041bb9bc792a419f3132ec78150446e5035c2462c7cf91468c6cd57",
+  "background_method": "local"
+}

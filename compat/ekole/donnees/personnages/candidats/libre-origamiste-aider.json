@@ -1,0 +1,13 @@
+{
+  "id": "libre-origamiste-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:14.527195+00:00",
+  "prompt_sha256": "dabc9d6858a2d713ee43a1c7a464c009a7bd94b8cf389f45207f1d12553a7d88",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-clown-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-clown",
+  "references": [
+    "role-clown"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "97c5f0e88b36abe037618b628452db559c5691f2c6f6a8b26c5151fe39f5da36",
+  "produced_at": "2026-11-17T18:20:14.335266+00:00"
+}

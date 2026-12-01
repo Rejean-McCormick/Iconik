@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-astronaute-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-astronaute",
+  "references": [
+    "role-astronaute"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "1a8f11e01d510d7b08e4effb29d6c9df5e1e6f0bedd707598dd351da3d808f02",
+  "produced_at": "2026-11-17T18:17:40.860109+00:00"
+}

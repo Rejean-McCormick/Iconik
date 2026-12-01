@@ -1,0 +1,13 @@
+{
+  "id": "libre-architecte-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:50:21.088327+00:00",
+  "prompt_sha256": "9c35bf82d3508b26d446c5b1660298563e55031e0ee9d23eedbc3a103051f1ce",
+  "background_method": "local"
+}

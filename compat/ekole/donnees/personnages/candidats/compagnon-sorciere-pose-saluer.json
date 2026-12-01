@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-sorciere-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-sorciere",
+  "references": [
+    "role-sorciere"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ccdd4a75c1749fd98770dd0b7b7dad17ece14bcb98e286048f8651365bb7a82b",
+  "produced_at": "2026-11-17T18:38:23.967047+00:00"
+}

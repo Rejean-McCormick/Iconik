@@ -1,0 +1,13 @@
+{
+  "id": "libre-photographe-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:24.127821+00:00",
+  "prompt_sha256": "8c8d5fa3bd42af6f8bf3e3bdae878f67e59ca54b1aa960378f83eba9a1c2d6d6",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:51.505102+00:00",
+  "prompt_sha256": "7c3265f404a3040e7927d2703863330a09c4d523c72f4dc7e8bc7a952e20f682",
+  "background_method": "local"
+}

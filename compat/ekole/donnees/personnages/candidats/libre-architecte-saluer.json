@@ -1,0 +1,13 @@
+{
+  "id": "libre-architecte-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:51:32.887721+00:00",
+  "prompt_sha256": "6b736b58853d2a3cd8669f8379d0b398b8724e68837856bc526c0e4f70b4c1c0",
+  "background_method": "local"
+}

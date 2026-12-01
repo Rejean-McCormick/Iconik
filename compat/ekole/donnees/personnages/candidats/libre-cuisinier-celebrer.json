@@ -1,0 +1,13 @@
+{
+  "id": "libre-cuisinier-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:52:47.172661+00:00",
+  "prompt_sha256": "17b057602052137149838eb0517975d0fd0733dfa954e389e04ea6c7dcd64275",
+  "background_method": "local"
+}

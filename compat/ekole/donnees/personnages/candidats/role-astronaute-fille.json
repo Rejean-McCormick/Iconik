@@ -1,0 +1,13 @@
+{
+  "id": "role-astronaute-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "bbdfceccb03878a3318c1745c775f3e567ba1db7042055b4fdbd59a1547e7683",
+  "produced_at": "2026-11-17T00:07:54.178444+00:00"
+}

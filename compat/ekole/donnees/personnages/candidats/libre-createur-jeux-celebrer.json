@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:39.830636+00:00",
+  "prompt_sha256": "d60bb39e69ad4d30691bfdb1df05255236bb41b08a39773e4a9534a725cb948b",
+  "background_method": "local"
+}

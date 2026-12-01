@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:30.410512+00:00",
+  "prompt_sha256": "4597c799d4e299e2e369fb5cc7d9d6e4dbf423fd5ca65195e456ca1bfe28e2b1",
+  "background_method": "local"
+}

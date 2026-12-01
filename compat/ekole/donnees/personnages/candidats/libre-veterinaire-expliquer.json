@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:39.567683+00:00",
+  "prompt_sha256": "fb2bfdf637142a3b92b9fb8041b2f7cd9e56bbb61d0ecff6208a196832c3afca",
+  "background_method": "local"
+}

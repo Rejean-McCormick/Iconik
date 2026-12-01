@@ -1,0 +1,13 @@
+{
+  "id": "role-fermier",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "2394f15e082c0226cb85ae7528a85c7a855837bc904b72318342d091449f5076",
+  "produced_at": "2026-11-17T00:14:37.100591+00:00"
+}

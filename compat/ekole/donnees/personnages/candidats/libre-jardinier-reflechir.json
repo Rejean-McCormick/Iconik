@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:39.450294+00:00",
+  "prompt_sha256": "ef00c836ba2fcb78c90affc74fd219d46b23223e14955047d4c56e50049e4043",
+  "background_method": "local"
+}

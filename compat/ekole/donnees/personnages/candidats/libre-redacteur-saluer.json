@@ -1,0 +1,13 @@
+{
+  "id": "libre-redacteur-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:28:26.174192+00:00",
+  "prompt_sha256": "fc1ec77b850517a29b4bacdfd506473614a6fa5f6da52db7b7e3068261b960fc",
+  "background_method": "local"
+}

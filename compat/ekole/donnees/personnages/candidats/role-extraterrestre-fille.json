@@ -1,0 +1,13 @@
+{
+  "id": "role-extraterrestre-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "3e55e079de5eef9cebde5e1301de6087753319985665895526a25862ab123f95",
+  "produced_at": "2026-11-17T00:14:22.221254+00:00"
+}

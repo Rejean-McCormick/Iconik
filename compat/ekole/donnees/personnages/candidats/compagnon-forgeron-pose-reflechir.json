@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-forgeron-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-forgeron",
+  "references": [
+    "role-forgeron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c9c5b20d15d87f3374b8bc005ed7be82822f688fbc60baf87f23a8559d1ad7a3",
+  "produced_at": "2026-11-17T18:26:51.632148+00:00"
+}

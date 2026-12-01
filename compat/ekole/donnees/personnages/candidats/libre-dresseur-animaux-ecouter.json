@@ -1,0 +1,13 @@
+{
+  "id": "libre-dresseur-animaux-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:44.140560+00:00",
+  "prompt_sha256": "6027766d3010582fb1dd9cbc5c5f21737c447d1251eeb756d9ba5664bedbcb75",
+  "background_method": "local"
+}

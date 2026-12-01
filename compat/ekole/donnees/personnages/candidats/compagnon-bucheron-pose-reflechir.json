@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-bucheron-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-bucheron",
+  "references": [
+    "role-bucheron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "5515b6c889e68a0a5445e05d00945a1400ec412f994cc4fedeb4b4789009650c",
+  "produced_at": "2026-11-17T18:19:12.791404+00:00"
+}

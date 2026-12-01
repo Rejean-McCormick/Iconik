@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-cuisinier-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-cuisinier",
+  "references": [
+    "role-cuisinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d3332f24558e81e80830cce6f218343b166c61b42185a8300d1da1d8965b1d4f",
+  "produced_at": "2026-11-17T18:22:20.563506+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:53:37.145254+00:00",
+  "prompt_sha256": "d025dc7b8d399af06cf33442e705dff10e9e1aab44d815876d6259257969557e",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "5598de5a4daebc41c2f00fd9a961a8a8cefc64419a3e5b93be78bf5735010e0d",
+  "produced_at": "2026-11-17T02:12:10.883595+00:00"
+}

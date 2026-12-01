@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-photographe-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-photographe",
+  "references": [
+    "role-photographe"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b2636d18d736e8135b8ad82802d66a8ec9c3584b6c5d3400e3126affa60325c4",
+  "produced_at": "2026-11-17T18:35:38.247022+00:00"
+}

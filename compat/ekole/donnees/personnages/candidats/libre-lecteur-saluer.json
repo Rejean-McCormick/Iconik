@@ -1,0 +1,13 @@
+{
+  "id": "libre-lecteur-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:03:44.272497+00:00",
+  "prompt_sha256": "e5e7d476d5e397c2fdd550ffb8143c511f994bf7392d2a359ce80035c9ce3917",
+  "background_method": "local"
+}

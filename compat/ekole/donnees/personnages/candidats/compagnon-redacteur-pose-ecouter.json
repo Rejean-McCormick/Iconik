@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-redacteur-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-redacteur",
+  "references": [
+    "role-redacteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "aff9f4bb2625253fd56c2dc18246cba128eaa21ecf1dc8f0ddbf2f905ee405a9",
+  "produced_at": "2026-11-17T18:37:00.815569+00:00"
+}

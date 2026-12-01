@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:54.002416+00:00",
+  "prompt_sha256": "bf7fde23a615c01153a0eea0b341fe7fe3cddf5d5fd8c9d428b37c198a1550da",
+  "background_method": "local"
+}

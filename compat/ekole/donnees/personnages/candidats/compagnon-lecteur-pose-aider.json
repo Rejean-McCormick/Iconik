@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-lecteur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-lecteur",
+  "references": [
+    "role-lecteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "8a280613ed42ab8850f24406f73c7017afe344039de3a8ef9204d3891467dec4",
+  "produced_at": "2026-11-17T18:28:28.526627+00:00"
+}

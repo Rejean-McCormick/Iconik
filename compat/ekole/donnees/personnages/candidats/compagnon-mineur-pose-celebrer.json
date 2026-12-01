@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mineur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mineur",
+  "references": [
+    "role-mineur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "775deb37b892fd7d5a698c10349e0ca5201cb113ee16a236d3ea26f0b2121b89",
+  "produced_at": "2026-11-17T18:31:56.027055+00:00"
+}

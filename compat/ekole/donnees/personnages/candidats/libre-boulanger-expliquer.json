@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:12:42.031919+00:00",
+  "prompt_sha256": "add3ce97e9e6524ecbae98421c64dc82febd02fbae6abafda239a50ef3db1b60",
+  "background_method": "local"
+}

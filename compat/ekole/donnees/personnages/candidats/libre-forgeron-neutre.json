@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:01:36.917204+00:00",
+  "prompt_sha256": "8e6c6afe8cc62137743f1892fab01bf3a5bc0ab8368196161afaadc0e9dd74d0",
+  "background_method": "local"
+}

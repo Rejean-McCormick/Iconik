@@ -1,0 +1,13 @@
+{
+  "id": "role-peintre-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "1e49061cc0a21f69a602c1e8775f3c0bed5f31782f5417c0d5e962bab4f8b1e0",
+  "produced_at": "2026-11-17T00:21:16.828431+00:00"
+}

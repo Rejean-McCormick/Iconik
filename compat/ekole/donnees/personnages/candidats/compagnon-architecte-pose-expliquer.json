@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-architecte-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "19337280e2f5718d9d14d7b621499ecf61c244c63382a02527798a29f269c1e0",
+  "produced_at": "2026-11-17T18:17:10.295560+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-mecanicien-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:21.110069+00:00",
+  "prompt_sha256": "dbb5e2eef44997f4c7684cd0bfbfdad4413e6c67ba0441f898ca376dd3329028",
+  "background_method": "local"
+}

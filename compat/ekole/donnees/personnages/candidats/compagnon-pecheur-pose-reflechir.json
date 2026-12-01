@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-pecheur-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-pecheur",
+  "references": [
+    "role-pecheur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ca02874eb69afd7a39a225fda71538356ca635425907dbdf9fc7c0a747dc34f9",
+  "produced_at": "2026-11-17T18:34:31.766126+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-musicien-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-musicien",
+  "references": [
+    "role-musicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "7f93de877ee9a6f83b7491c5c04394fbf238beb5dec526ae805e8dca39ba55a5",
+  "produced_at": "2026-11-17T18:32:42.366866+00:00"
+}

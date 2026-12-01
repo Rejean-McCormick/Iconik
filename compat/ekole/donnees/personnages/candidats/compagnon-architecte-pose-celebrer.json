@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-architecte-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "5d00d107cccc5522614b0a225d2b7f78851cc88e9bcd490cc9a172e26f633343",
+  "produced_at": "2026-11-17T18:17:20.424497+00:00"
+}

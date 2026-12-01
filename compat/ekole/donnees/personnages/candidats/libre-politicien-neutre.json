@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:17:11.567718+00:00",
+  "prompt_sha256": "9bd8e852bb238e5410481bdd45ce4e787577c896e125d3fda4c7485394c3bda8",
+  "background_method": "local"
+}

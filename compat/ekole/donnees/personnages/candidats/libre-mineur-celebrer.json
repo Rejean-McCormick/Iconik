@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:06:11.376953+00:00",
+  "prompt_sha256": "4a2d95fb4ce33406541ecf453dfba37c87a7b745f289696dcffbea6cdda5aac1",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-chevalier-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-chevalier",
+  "references": [
+    "role-chevalier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "2e096ab0c0422d589ca07daf8eba84f4771760727f82da5a6199e0e5c8b602d1",
+  "produced_at": "2026-11-17T18:19:31.758327+00:00"
+}

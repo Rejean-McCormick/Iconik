@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:58.004763+00:00",
+  "prompt_sha256": "d9d74ac3f9b51a645c8726004b46d76930169be8677cd63f24a9f16fe8b9c7ea",
+  "background_method": "local"
+}

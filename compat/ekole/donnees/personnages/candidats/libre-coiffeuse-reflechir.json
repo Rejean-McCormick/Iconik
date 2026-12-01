@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:39.840837+00:00",
+  "prompt_sha256": "8ba4abad0bcc1bd7a1964693e75b2f0cb9deea5cbf363a54e3a016388b25ef0e",
+  "background_method": "local"
+}

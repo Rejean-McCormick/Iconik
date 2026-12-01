@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:48.747391+00:00",
+  "prompt_sha256": "67a509a4654140794e77c5c6c8f297b971918702c0f56b1db99cc77cd34e0d25",
+  "background_method": "local"
+}

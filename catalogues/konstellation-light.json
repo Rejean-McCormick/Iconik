@@ -1,0 +1,884 @@
+[
+  {
+    "id": "accounting",
+    "label": "Accounting",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:accounting:state",
+    "surface_digest": "sha256:8a69da443e6a2cba3cd5e06b0f08a6c94ddff3d05b44f5612758055bcadc2a6a"
+  },
+  {
+    "id": "aerospace",
+    "label": "Aerospace",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:aerospace:state",
+    "surface_digest": "sha256:81b4de0450616394ba983fd7bf60d3079f691c76b37b55af5cac37036c2b7883"
+  },
+  {
+    "id": "aging",
+    "label": "Aging",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:aging:state",
+    "surface_digest": "sha256:ac7c9682a4f543b6749bbf2cfbe3d6ed46adb3963a6cc012157728c2abeab169"
+  },
+  {
+    "id": "agriculture",
+    "label": "Agriculture",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:agriculture:state",
+    "surface_digest": "sha256:ff8a70af2d982366e92ed77d5511ea9a0d5f8a16b70a88a3089f2aafaf063812"
+  },
+  {
+    "id": "ai",
+    "label": "AI",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:ai:state",
+    "surface_digest": "sha256:2aefee04be8271e4aed80d5fef8d239d53ce0bc0ddb46fde4119635214ea9df8"
+  },
+  {
+    "id": "anthropology",
+    "label": "Anthropology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:anthropology:state",
+    "surface_digest": "sha256:125793edcc195430169144d1e612b04047eb979df0b75b67fde5c10e48e86d76"
+  },
+  {
+    "id": "architecture",
+    "label": "Architecture",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:architecture:state",
+    "surface_digest": "sha256:92693df91c7906bd8ab0bb25940fc5b0b18b5e0891be6670df212c5efcb48d15"
+  },
+  {
+    "id": "astronomy",
+    "label": "Astronomy",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:astronomy:state",
+    "surface_digest": "sha256:be2d1d22d57ceee374db2a11610c903ccd3eda409b326011f25d7774fd60826d"
+  },
+  {
+    "id": "atmosphere",
+    "label": "Atmosphere",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:atmosphere:state",
+    "surface_digest": "sha256:e228851410b1deaf500782f66bfcf49470cc8a6bc67ff9e296ec5ba57502af2f"
+  },
+  {
+    "id": "bible",
+    "label": "Bible",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:bible:state",
+    "surface_digest": "sha256:d2b967e87dac93946c3c13b575f9220ddcc3e16ffa407360c80485c8430901e9"
+  },
+  {
+    "id": "biodiversity",
+    "label": "Biodiversity",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:biodiversity",
+    "surface_digest": "sha256:a3b58c07a574ac77eb302f258fcd0ee75970457a66df1d06d03237f726295a0c"
+  },
+  {
+    "id": "biology",
+    "label": "Biology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:biology",
+    "surface_digest": "sha256:be3cb3a25278a549b21b68d9dde28516b92c596df06fce19a2de6a8404cdf678"
+  },
+  {
+    "id": "botany",
+    "label": "Botany",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:botany",
+    "surface_digest": "sha256:b68fac3c90684ed1368bbf1ad687f9c9450168c61527e92feb5fff9a81127aad"
+  },
+  {
+    "id": "cartography",
+    "label": "Cartography",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:cartography",
+    "surface_digest": "sha256:98f404ca6183112dfe08ddcaf3f644b396ab1bbdcc769d90889291ffb5b30e0c"
+  },
+  {
+    "id": "catho",
+    "label": "Catho",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:catho",
+    "surface_digest": "sha256:54161931a058300560236741901aeba27cf40cd566b5edb3af386486de199cd9"
+  },
+  {
+    "id": "chemistry",
+    "label": "Chemistry",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:chemistry",
+    "surface_digest": "sha256:6defa7adc7cc60ad77cee08ce45e5d039d48358a4c137794b42b14ec5f1830a8"
+  },
+  {
+    "id": "civilengineering",
+    "label": "CivilEngineering",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:civilengineering",
+    "surface_digest": "sha256:2efa0ea426aa629e6f3d02a5f1a68aa00ca5f03edb331b911ab5ce49bf115da3"
+  },
+  {
+    "id": "climate",
+    "label": "Climate",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:climate",
+    "surface_digest": "sha256:6e173ad60e49bcee7ad43f40b35600500db7470a45f4b0e8551d009befaa63ef"
+  },
+  {
+    "id": "computing",
+    "label": "Computing",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:computing",
+    "surface_digest": "sha256:fef967eb0fdb2acf289a1adc612c03c74840465ba97c1df988d5e5802ae55a3d"
+  },
+  {
+    "id": "controlsystems",
+    "label": "ControlSystems",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:controlsystems",
+    "surface_digest": "sha256:bd8c087de27e48bf040c7dae1dfa6401dc04fec7e86e8c0b09559cf46bf275c3"
+  },
+  {
+    "id": "cosmology",
+    "label": "Cosmology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:cosmology",
+    "surface_digest": "sha256:b96ffb8caf8a5088c33ba29402cfe8440be5aa173b55dace41c3176283420b27"
+  },
+  {
+    "id": "craft",
+    "label": "Craft",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:craft",
+    "surface_digest": "sha256:08077f253abfd241e56b757fb9bfd8d1861ecbf29081cc37d5b59647254e1305"
+  },
+  {
+    "id": "cybersecurity",
+    "label": "Cybersecurity",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:cybersecurity",
+    "surface_digest": "sha256:8d71fa1ae1959c7e32ef488fc51b6b17c6404c38ad2a1be101392c278adf8d46"
+  },
+  {
+    "id": "data",
+    "label": "Data",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:data",
+    "surface_digest": "sha256:26e3c579b3a0bf03e16f9c8a53bbf3aaad8759d7aac3136c3734f87874d165f6"
+  },
+  {
+    "id": "demography",
+    "label": "Demography",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:demography",
+    "surface_digest": "sha256:378f4f571c34230705e7203cbc5d59ad3adec5ea4f018164c388e2f2d0060204"
+  },
+  {
+    "id": "design",
+    "label": "Design",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:design",
+    "surface_digest": "sha256:b709099a960b5baa58f6b74e7f9b7446426059fa1814bf583cdd9920bbee3db8"
+  },
+  {
+    "id": "development",
+    "label": "Development",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:development",
+    "surface_digest": "sha256:5f8429b890802c0559b018cdba29f0c38d36969d3f422a41fdcd5c9111dd5aa3"
+  },
+  {
+    "id": "disasters",
+    "label": "Disasters",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:disasters",
+    "surface_digest": "sha256:4cd2cda70c7ebc01f50e6b652917490b2aefee35c77778802277b53371427f71"
+  },
+  {
+    "id": "droit-international-global",
+    "label": "Droit-International-Global",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:droit-international-global",
+    "surface_digest": "sha256:89c5f30b3046669552a2059a4dee915b06d4481133e99bf05bb0bd4e32f59f03"
+  },
+  {
+    "id": "earth",
+    "label": "Earth",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:earth",
+    "surface_digest": "sha256:ec0efa99d08adedb196fa828bae189c7178c8a87424c5ad0774996fade985873"
+  },
+  {
+    "id": "ecology",
+    "label": "Ecology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-ecology",
+    "surface_digest": "sha256:48d40ee09aa397268b8ad15820bb39b39967fb3cb31e013b20a076ae2999fe66"
+  },
+  {
+    "id": "economics",
+    "label": "Economics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-economics",
+    "surface_digest": "sha256:4aceddd7b878632657d0746f853e27cde4b110588d38262b535a6605434d8e83"
+  },
+  {
+    "id": "education",
+    "label": "Education",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-education",
+    "surface_digest": "sha256:2415eae2fb6b4b94e8adf5d119ee68efa752a4de431da19977ea4b2e2f87f919"
+  },
+  {
+    "id": "electricalengineering",
+    "label": "ElectricalEngineering",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-electricalengineering",
+    "surface_digest": "sha256:fe5d37017f49d3932b2cb60811357425d876019effc838e985730787f6402d63"
+  },
+  {
+    "id": "electronics",
+    "label": "Electronics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-electronics",
+    "surface_digest": "sha256:d0ded0504babd05af885af46dcfec6d46c0899c11cc49549d2b7967fd51787da"
+  },
+  {
+    "id": "energy",
+    "label": "Energy",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-energy",
+    "surface_digest": "sha256:610174447ae4a85d387ba495172bd718e6b537b72542576261db9b32bfe7adc0"
+  },
+  {
+    "id": "engineeringconstraints",
+    "label": "EngineeringConstraints",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-engineeringconstraints",
+    "surface_digest": "sha256:29e1ab8d561a2557f254f10a4c73830ae37519952619a2c1c73b808f0fb861c0"
+  },
+  {
+    "id": "epistemology",
+    "label": "Epistemology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-epistemology",
+    "surface_digest": "sha256:0dadb9de4871fe4d506639b62b0fe9844876df533624c289462c924902773381"
+  },
+  {
+    "id": "ethics",
+    "label": "Ethics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-ethics",
+    "surface_digest": "sha256:aff07f044934c6916a0c5c426640b5b39d827498cca1a543f5b3aba9766e7bbe"
+  },
+  {
+    "id": "evolution",
+    "label": "Evolution",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-evolution",
+    "surface_digest": "sha256:370e7219300c459a7687790df058d917583e883056442eb703f2f58b792f540c"
+  },
+  {
+    "id": "finance",
+    "label": "Finance",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:finance",
+    "surface_digest": "sha256:4c0a774ce56f657e73d21c1eabe94b7c6bb8216da349461536068e4722ce10da"
+  },
+  {
+    "id": "foodbrands",
+    "label": "FoodBrands",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:foodbrands",
+    "surface_digest": "sha256:d8a2a8d5698be67c8a930946e49ce7e1a391b6f52c39b4a012f9981ed6de67dc"
+  },
+  {
+    "id": "foodscience",
+    "label": "FoodScience",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:foodscience",
+    "surface_digest": "sha256:ab347e2957580a09978bd89f76933ab1b96bdb28e88e5292a67a6596809bc59f"
+  },
+  {
+    "id": "forensics",
+    "label": "Forensics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:forensics",
+    "surface_digest": "sha256:926448c69e608911dd3b7f5189c17843a1cf89a77edb1da2ab9abfcdd2efd744"
+  },
+  {
+    "id": "forestry",
+    "label": "Forestry",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:forestry",
+    "surface_digest": "sha256:2e935a2c783676fc3e086d9c34c0172aa899a9a9ae025b072e5c448edd83c7b7"
+  },
+  {
+    "id": "fungi",
+    "label": "Fungi",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:fungi",
+    "surface_digest": "sha256:d2c59ae1742a367577c8ce2815663d1d6cdbe0da6cfda6a4af41fe1bf552a546"
+  },
+  {
+    "id": "games",
+    "label": "Games",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:games",
+    "surface_digest": "sha256:a0735b68a7f661527376a22dcb73d67382ac9c59293a27c963ee19e80fcae16c"
+  },
+  {
+    "id": "genetics",
+    "label": "Genetics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:genetics",
+    "surface_digest": "sha256:144d5cabc6e6a6c8c29235ebb17e286d1046628f2a59786d9ed22d2e076f9438"
+  },
+  {
+    "id": "geographyspace",
+    "label": "GeographySpace",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:geographyspace",
+    "surface_digest": "sha256:aa7a5793e8cc39b444c4e17305e9b558278e7416ae27a025d2612e50a71d168b"
+  },
+  {
+    "id": "geology",
+    "label": "Geology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:geology",
+    "surface_digest": "sha256:1acf60b1f9a33944a630f12055c043c52f39c662dd343bd984de5f2e8e5517b3"
+  },
+  {
+    "id": "governance",
+    "label": "Governance",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:governance",
+    "surface_digest": "sha256:9b35236e458713cbee21a6e0cfcdd117f2627589536d0ac0e46fbc15a1314309"
+  },
+  {
+    "id": "hci",
+    "label": "HCI",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:hci",
+    "surface_digest": "sha256:bd181a15b5eccf089319ee11b4e3e81a3a65a930b5059b79cb10c7865d463501"
+  },
+  {
+    "id": "history",
+    "label": "History",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:history",
+    "surface_digest": "sha256:f4f6cb178b04a2432112cb3379b695b092e7e536ee4a38d1581866458f58302c"
+  },
+  {
+    "id": "historytech",
+    "label": "HistoryTech",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:historytech",
+    "surface_digest": "sha256:e4fcc113ce1738890c8d5d9a13143c7374d6b6b0ba559b1e93b8451461791436"
+  },
+  {
+    "id": "homecare",
+    "label": "HomeCare",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:homecare",
+    "surface_digest": "sha256:75b6eb6ced09969f6de3279a92b6d573b5ff90614696717230a2883605c45ce8"
+  },
+  {
+    "id": "humanbody",
+    "label": "HumanBody",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:humanbody",
+    "surface_digest": "sha256:0173fc339a4082ac83417a2748641e61b723c1739716e58e9b8e0a139a6e86ae"
+  },
+  {
+    "id": "hydrology",
+    "label": "Hydrology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:hydrology",
+    "surface_digest": "sha256:01355613e0dc56e6512861fcc2940a1ecfb5fc8aa114551de57ca963d50a2c33"
+  },
+  {
+    "id": "infrastructure",
+    "label": "Infrastructure",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:infrastructure",
+    "surface_digest": "sha256:1c23daec6036d63abf6abb065f1768f82cc61894e8b8f25076d9721c3b18e36e"
+  },
+  {
+    "id": "internet",
+    "label": "Internet",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:internet",
+    "surface_digest": "sha256:72e0bdfa0094b4fd3c27ddc09eedcd832ddbbf249514326345b4690c198430fb"
+  },
+  {
+    "id": "k-monetary-system",
+    "label": "K Monetary System — Socio-Monetary Transition Model",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:k-monetary-system",
+    "surface_digest": "sha256:1b0b26e4710188b302e81fc1d514e9d9bb93d8971b21d7ac91cfba1323d7c543"
+  },
+  {
+    "id": "king-klown-media",
+    "label": "King Klown 4.2.0 MEDIA",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:king-klown-media",
+    "surface_digest": "sha256:46d76d64b3bc12e1fe8e7b4187aec184a06a578d4d86f68b2d9472a1d5a8748a"
+  },
+  {
+    "id": "koa-ecosystem",
+    "label": "kOA Ecosystem",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:koa-ecosystem:state",
+    "surface_digest": "sha256:e6635724b81068b28ae4273a8304b05651a935aabc35ebf7dd2365aba410b26f"
+  },
+  {
+    "id": "koa-sales-pitch",
+    "label": "kOA / Koali Sales Pitch",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:koa-sales-pitch",
+    "surface_digest": "sha256:371d4473e39c0eff7af39aa63d448349f0754d6897d0acddd0dddecb492e55cc"
+  },
+  {
+    "id": "law",
+    "label": "Law",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:law",
+    "surface_digest": "sha256:dcb35657474b52ac01f9d6010ec14092b2f8face40fcb93e9ef3f5c2b3075b8b"
+  },
+  {
+    "id": "linguistics",
+    "label": "Linguistics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:linguistics",
+    "surface_digest": "sha256:5b7b89a9072f41f64ce4c0dfa55baee937f3a5e6a0a2f5e871cf54b988bb971b"
+  },
+  {
+    "id": "literature",
+    "label": "Literature",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:literature",
+    "surface_digest": "sha256:8651b1b20db54a5750a646b0c83d3030da529f1af74dabf90d32ae77c2e3b7ca"
+  },
+  {
+    "id": "logic",
+    "label": "Logic",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:logic",
+    "surface_digest": "sha256:ad90c3fdd7eb5e80604879861438fa303738ea59f3ad797685a59fe1533e6301"
+  },
+  {
+    "id": "logistics",
+    "label": "Logistics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:logistics",
+    "surface_digest": "sha256:eff68489eb72acaabc1c9baee219b94f2026a3d4a811d0464363111beb73d536"
+  },
+  {
+    "id": "manufacturing",
+    "label": "Manufacturing",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:manufacturing",
+    "surface_digest": "sha256:d74c606f8554e81d6fea5851c70ddcff5ed15703a06543d5f98004e9f86a7eba"
+  },
+  {
+    "id": "maritime",
+    "label": "Maritime",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:maritime",
+    "surface_digest": "sha256:eb80bca01f20ca7ac6c218f7a6751496ac169534655d6c7bab78f161b788315d"
+  },
+  {
+    "id": "materials",
+    "label": "Materials",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:materials",
+    "surface_digest": "sha256:7517f88ca2b6fd513cf3e31d21b5704d1c11465417323b5ade5a4182607ed9c1"
+  },
+  {
+    "id": "mechanicalengineering",
+    "label": "MechanicalEngineering",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:mechanical-engineering",
+    "surface_digest": "sha256:396f1ba9be82740699269468f7a437db78610a171f7b20b23e440a31e87a768e"
+  },
+  {
+    "id": "media",
+    "label": "Media",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:media",
+    "surface_digest": "sha256:c063192ce751f4e63c82b1f9ecf7d004368d499351894a2cf73a0fe925b4ac79"
+  },
+  {
+    "id": "medicine",
+    "label": "Medicine",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:medicine",
+    "surface_digest": "sha256:c545712bdace9026754423e4ae4b9642258d6b0ec6d8109b58fcf64bbe249a4d"
+  },
+  {
+    "id": "metrology",
+    "label": "Metrology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:metrology:state",
+    "surface_digest": "sha256:84a4d1f00b40c4556ad0a5184a8f705c91dcdeb8d756d657d74febab07458cb5"
+  },
+  {
+    "id": "microbiology",
+    "label": "Microbiology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:microbiology:state",
+    "surface_digest": "sha256:ed0d885b00e02ccc4854a1986d32f0e9c63b5ffcb0957e4f0149d0c719b737c6"
+  },
+  {
+    "id": "mind",
+    "label": "Mind",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:mind:state",
+    "surface_digest": "sha256:01f8e8f938edbfaea1909e1297331af8b58830b6e3ff9262c650c413ddca675d"
+  },
+  {
+    "id": "mineralogy",
+    "label": "Mineralogy",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:mineralogy:state",
+    "surface_digest": "sha256:00c734e4197e7ffdb61feac837cb255e6c8f422a0f1058dcfaf8a321ee06115b"
+  },
+  {
+    "id": "music",
+    "label": "Music",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:music:state",
+    "surface_digest": "sha256:23bc87564f022c79da272d022cda9dfbfc9562b76d6b02a0567f7ddd56b5077f"
+  },
+  {
+    "id": "mythology",
+    "label": "Mythology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:mythology:state",
+    "surface_digest": "sha256:f61bee1a4c80b52f853344e94bb671567fe735b611d85496f8d6660ebfff7ac2"
+  },
+  {
+    "id": "naturalhazards",
+    "label": "NaturalHazards",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:naturalhazards:state",
+    "surface_digest": "sha256:225b9b29827b8fa36c45a825d28b0334500b070d81eedd54eb4dd900fad50bec"
+  },
+  {
+    "id": "neuroscience",
+    "label": "Neuroscience",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:neuroscience:state",
+    "surface_digest": "sha256:df15b96253a9afe689a4bf52db5b950889750fcb913eab816f204969cc9595f4"
+  },
+  {
+    "id": "nutrition",
+    "label": "Nutrition",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:nutrition:state",
+    "surface_digest": "sha256:7e424bf072e2066f3a5262cdfc148ef854a79f0e0e8a8422d6f5d528313f52ea"
+  },
+  {
+    "id": "ocean",
+    "label": "Ocean",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:ocean:state",
+    "surface_digest": "sha256:796571504311c5aacff707cc8e1b96454bc26a82da6d8240d6f37a54bda55da0"
+  },
+  {
+    "id": "organizations",
+    "label": "Organizations",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:organizations",
+    "surface_digest": "sha256:636b583995f16db06d99c7fcd0f84ecae0a39fcb9f1699c3ec02820f7292b510"
+  },
+  {
+    "id": "paleontology",
+    "label": "Paleontology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:paleontology",
+    "surface_digest": "sha256:b9676c8cbd86f0317b4f789b0d7457dfa39c22b6cbf22142d654cebb532e0388"
+  },
+  {
+    "id": "pharmacology",
+    "label": "Pharmacology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pharmacology",
+    "surface_digest": "sha256:870d9bf5a22b56aa1851758d292fb49b7f0d811b49e01b5676fc8e69a9f4ea1d"
+  },
+  {
+    "id": "philosophy",
+    "label": "Philosophy",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:philosophy",
+    "surface_digest": "sha256:bde3edd81b1b1a03d8dc7baaecd331a34c70c4172de1e604a86d0f5fd170ddc2"
+  },
+  {
+    "id": "physics",
+    "label": "Physics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:physics",
+    "surface_digest": "sha256:d4c1847b283cf81e489e7c7880d897d56dad8885605ce163ded9e830858343dc"
+  },
+  {
+    "id": "pi-theory",
+    "label": "PiTheory",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pi-theory",
+    "surface_digest": "sha256:daef1e20b1c19095915dff57b29e676030275732d7b6ddfa89fd21d0352ab708"
+  },
+  {
+    "id": "policeops",
+    "label": "PoliceOps",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:policeops",
+    "surface_digest": "sha256:8db7b84ed167f0acd246612d78bcdd53fded7e914e7318dd869c88087f186c0b"
+  },
+  {
+    "id": "pouvoirs-australie",
+    "label": "Pouvoirs-Australie",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pouvoirs-australie",
+    "surface_digest": "sha256:005d4806fe899891ee04683a8bfe4c92c59f18e7a1b40c9aa50a75c9eeb84c1f"
+  },
+  {
+    "id": "pouvoirs-canada-quebec",
+    "label": "Pouvoirs-Canada-Quebec",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pouvoirs-canada-quebec",
+    "surface_digest": "sha256:4e72207302bdce3818942b33702ae57f0cb7e16178c7a1e15070f502d11662f9"
+  },
+  {
+    "id": "pouvoirs-coree-du-sud",
+    "label": "Pouvoirs-Coree-du-Sud",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pouvoirs-coree-du-sud",
+    "surface_digest": "sha256:5b566e685367070d53a17cba7442fbdb177afe440d84f1fb11514539c085c4db"
+  },
+  {
+    "id": "pouvoirs-finlande",
+    "label": "Pouvoirs-Finlande",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pouvoirs-finlande",
+    "surface_digest": "sha256:3083956eec5fd1a9d3c849c0206a15b0643aaaa8ccd18180abebfa90a3dd3411"
+  },
+  {
+    "id": "pouvoirs-france",
+    "label": "Pouvoirs-France",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pouvoirs-france",
+    "surface_digest": "sha256:4613cf5386f4b7c43aea73b5064755350cebdc4369f8a41e5b171a064dfb72c3"
+  },
+  {
+    "id": "pouvoirs-japon",
+    "label": "Pouvoirs-Japon",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pouvoirs-japon",
+    "surface_digest": "sha256:ea39a71c6e1b20a1851962ec32771816afe9fa16851c0a804f69a8ae816839dd"
+  },
+  {
+    "id": "pouvoirs-pays-bas",
+    "label": "Pouvoirs-Pays-Bas",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:pouvoirs-pays-bas",
+    "surface_digest": "sha256:8029d6bd8f02b03052283cacdc92b1bf7a218817b64b13dfc8d6b6a7abaff1f8"
+  },
+  {
+    "id": "power-dynamics",
+    "label": "Power — Topologie du pouvoir / Power Dynamics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:power",
+    "surface_digest": "sha256:03278bed1108969ee963fba2ce26de5223a437fc8a7a87855cd172ccedd3d648"
+  },
+  {
+    "id": "prime-numbers",
+    "label": "prime-numbers",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:prime-numbers",
+    "surface_digest": "sha256:887d15e345834d89c0d9557018a45d5d01314d220667eec45d99a5cb1397c7b9"
+  },
+  {
+    "id": "publichealth",
+    "label": "PublicHealth",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:public-health",
+    "surface_digest": "sha256:52bd7275cecb07b63f8bc5ddda80e6b7c47863b5747eaad1729e691b6328e15d"
+  },
+  {
+    "id": "recipes",
+    "label": "Recipes",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:recipes",
+    "surface_digest": "sha256:102bec562a1a918d2b4a8f1bcde591851c2152c6d080cb43485d5da10ce0a817"
+  },
+  {
+    "id": "religion",
+    "label": "Religion",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:religion",
+    "surface_digest": "sha256:8978e2506975708feadcbde0796f7fb01ea40ff2d907829d08049d638c36c75a"
+  },
+  {
+    "id": "robotics",
+    "label": "Robotics",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:robotics",
+    "surface_digest": "sha256:7d116ef5eeac70583f143fb83b45b461abd360e03800853b25aeda0a1463d4d0"
+  },
+  {
+    "id": "scolqc",
+    "label": "ScolQc — Éducation Québec",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:education-quebec",
+    "surface_digest": "sha256:f4938b5b4be9b014cf1eb5b8f625b115baf907b5312d66f9d1afdbd7ec0b64f3"
+  },
+  {
+    "id": "sociology",
+    "label": "Sociology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:sociology",
+    "surface_digest": "sha256:d47719349f553bbcf769cc149028fb446e0d4a91fb1415e6e1ce75d6ae095cae"
+  },
+  {
+    "id": "software",
+    "label": "Software",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:software",
+    "surface_digest": "sha256:e57962a221114d270524e043f65700241612e3e428d2f2ba22eca7311789507c"
+  },
+  {
+    "id": "soil",
+    "label": "Soil",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:soil",
+    "surface_digest": "sha256:11c9eade6f1d169a50623a3774d9e9c98a93253cb9a8452e9225b18dd2b4322b"
+  },
+  {
+    "id": "solarsystem",
+    "label": "SolarSystem",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:solar-system",
+    "surface_digest": "sha256:34a60ea67839a45833c4de5244fa47ff3d14af39dd98d34f0fbe870d00a51ffc"
+  },
+  {
+    "id": "sports",
+    "label": "Sports",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:sports",
+    "surface_digest": "sha256:e7c659f54009703be90987ab85b230788b4e3627973d16a3912292ecf40e5a1f"
+  },
+  {
+    "id": "standards",
+    "label": "Standards",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:standards",
+    "surface_digest": "sha256:c9040d5acb8a5de12182869e2d853f9cd2510d735f162b031f226c539cdc0bd8"
+  },
+  {
+    "id": "technology",
+    "label": "Technology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:technology",
+    "surface_digest": "sha256:cab5ef4dfe8792bbaf177715f37677b1ee6307ed462abbffb9d453ac96e7794d"
+  },
+  {
+    "id": "telecommunications",
+    "label": "Telecommunications",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:telecommunications",
+    "surface_digest": "sha256:20149a6a87b48ff3d27b14eddb762a39e1be6af028ea72a4b12f6fb38d6eecfd"
+  },
+  {
+    "id": "textiles",
+    "label": "Textiles",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:textiles",
+    "surface_digest": "sha256:51046869d482a24ad78161972bf6fe9457a57e1b02db95f0a2ff048b41ddf968"
+  },
+  {
+    "id": "theatre",
+    "label": "Theatre",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:theatre",
+    "surface_digest": "sha256:aca204001e3203ecf93284a4e1616dcf4235ecff1d1cd2b62c5467153a5bbc11"
+  },
+  {
+    "id": "time",
+    "label": "Time",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-time",
+    "surface_digest": "sha256:fb2a36843ae9d1e4c488f45cebdf1f5ad9bbdd8df06072b0af08c211eb597f76"
+  },
+  {
+    "id": "transportation",
+    "label": "Transportation",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-transportation",
+    "surface_digest": "sha256:620cc10d6eb3282fd7631005ee1dddc13088bab188e130c2a4a369c858b54f19"
+  },
+  {
+    "id": "urbanism",
+    "label": "Urbanism",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-urbanism",
+    "surface_digest": "sha256:a9594c73d4aec9d3279649c229f02819dfd00b39baadc92b0eea45424a5081cf"
+  },
+  {
+    "id": "vaticanops",
+    "label": "VaticanOps",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:vaticanops",
+    "surface_digest": "sha256:c118711d529592a1578e3f579dfce16444c705a61ce5390ad1bc3e789723009e"
+  },
+  {
+    "id": "vehiclediag",
+    "label": "VehiculeDiag",
+    "context": "Kristal principal",
+    "source_ref": "urn:vehiclediag:state:reference",
+    "surface_digest": "sha256:5bbddb863f9f813e080221a408783f4cbd9482a09d425c6773da145bfbbea220"
+  },
+  {
+    "id": "veterinary",
+    "label": "Veterinary",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-veterinary",
+    "surface_digest": "sha256:7945916e6f7f4af014bb7930f56838969312b50e7e0e58930d8407e78bb6e4fe"
+  },
+  {
+    "id": "virology",
+    "label": "Virology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-virology",
+    "surface_digest": "sha256:c4f245d9b8a6877609be502ea764cf4b9eb939ccb8a6dfb36885905e15e78631"
+  },
+  {
+    "id": "visualarts",
+    "label": "VisualArts",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-visualarts",
+    "surface_digest": "sha256:96d7886fb793fe42c5cd0180a390d28dcd5a33e4415d6a94bf268a413a91c914"
+  },
+  {
+    "id": "weather",
+    "label": "Weather",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-weather",
+    "surface_digest": "sha256:edb795256d4e555afb5dbed21dd2e10f12f428eb59edbfe247a8bb6206df4da0"
+  },
+  {
+    "id": "work",
+    "label": "Work",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-work",
+    "surface_digest": "sha256:7932ffc0d83f239a4c954a5b453a1a6808a05e9bff52a188c61da339b1394178"
+  },
+  {
+    "id": "zoology",
+    "label": "Zoology",
+    "context": "Kristal principal",
+    "source_ref": "urn:kristal:state:kristal-zoology",
+    "surface_digest": "sha256:b276127b83a146de503bedcae9827cc3966a9e932ede900317904b62ba3747e3"
+  }
+]

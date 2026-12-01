@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:32.006815+00:00",
+  "prompt_sha256": "b9e541cec5e9f2b03246d7407acfedb726a3852f557a48a36845683d9036cf9b",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-scientifique-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-scientifique",
+  "references": [
+    "role-scientifique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f3a608449977f4ca7bd1941d283176d055c428bd60b1f3f6c9fb1da73b5d98bc",
+  "produced_at": "2026-11-17T18:38:18.710123+00:00"
+}

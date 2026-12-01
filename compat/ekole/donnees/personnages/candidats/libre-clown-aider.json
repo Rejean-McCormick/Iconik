@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:43.821534+00:00",
+  "prompt_sha256": "fd81e2971f7537e514168de1d8821e3fde547bccc492133737fa6e529352bbac",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-astronaute-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:52:33.332408+00:00",
+  "prompt_sha256": "3c9dbf8ca228da0b5e9d7b4d890dde56fb5c5fd14a5a783bdc32eca6d9402c33",
+  "background_method": "local"
+}

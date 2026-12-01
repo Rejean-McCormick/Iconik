@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:37.094455+00:00",
+  "prompt_sha256": "2c9930592c22c3d48e59a4e3851b29dcde52da9140769605388ba6b0daa9bf50",
+  "background_method": "local"
+}

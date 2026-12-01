@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-architecte-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d67f3ad4be86c2578d7bdc56d56f0a276d4ecc69f50eef9028d3f40e3e6a814e",
+  "produced_at": "2026-11-17T18:17:05.381483+00:00"
+}

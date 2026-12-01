@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-jardinier-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-jardinier",
+  "references": [
+    "role-jardinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "67b814054704323626347124445d6688a32c827a95c4d6571dbf8617cd510ae3",
+  "produced_at": "2026-11-17T18:28:02.469888+00:00"
+}

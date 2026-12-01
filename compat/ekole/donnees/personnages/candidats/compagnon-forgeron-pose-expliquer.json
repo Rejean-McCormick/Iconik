@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-forgeron-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-forgeron",
+  "references": [
+    "role-forgeron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "68276a23e876129f01e116a20d62b10c03bfb754475c91c7463199e0ee659ed1",
+  "produced_at": "2026-11-17T18:26:35.685203+00:00"
+}

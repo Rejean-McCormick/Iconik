@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-extraterrestre-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-extraterrestre",
+  "references": [
+    "role-extraterrestre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c169d1cbb118c1dfde007156c8a9d494f1d9ce46dc165a4e8ed849783e65a0d9",
+  "produced_at": "2026-11-17T18:25:21.268401+00:00"
+}

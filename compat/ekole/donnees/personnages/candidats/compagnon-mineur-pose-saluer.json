@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mineur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mineur",
+  "references": [
+    "role-mineur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "a80477413ddd5ef74f6e6fe0415cef8635d341fba9cc97c63b3aad30b26bbc7d",
+  "produced_at": "2026-11-17T18:31:38.530376+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-explorateur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-explorateur",
+  "references": [
+    "role-explorateur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "7d0533bd64a8093bc0b76086f01c0199787e0fb77802fad0d23f594f892e5ec5",
+  "produced_at": "2026-11-17T18:24:50.702238+00:00"
+}

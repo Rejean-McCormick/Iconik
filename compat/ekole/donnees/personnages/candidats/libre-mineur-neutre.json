@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:53:34.938825+00:00",
+  "prompt_sha256": "70beddc9a4616df944287f303337eec69eb4a1f6443478c64c1a16f91c541456",
+  "background_method": "local"
+}

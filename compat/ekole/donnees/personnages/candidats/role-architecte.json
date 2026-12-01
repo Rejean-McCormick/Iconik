@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "6b4ffb9e4b7871bead944797514b30f79a2d3766db76ce212e9161f618539109",
+  "produced_at": "2026-11-17T02:12:23.447098+00:00"
+}

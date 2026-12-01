@@ -1,0 +1,13 @@
+{
+  "id": "libre-musicien-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:10.666380+00:00",
+  "prompt_sha256": "9a611a9788e2e8fd52c8309a0bac9c29e727ee7b2b31966d3e196512f7a27e66",
+  "background_method": "local"
+}

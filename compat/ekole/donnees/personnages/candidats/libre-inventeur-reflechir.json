@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:46.436294+00:00",
+  "prompt_sha256": "c2546db909ebd57b86939e2ac76d2a1fbce94e5933e47a684166f42a68c93b5f",
+  "background_method": "local"
+}

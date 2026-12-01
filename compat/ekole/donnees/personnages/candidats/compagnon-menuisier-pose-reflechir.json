@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-menuisier-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-menuisier",
+  "references": [
+    "role-menuisier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "5ef41dba58a5da30d4474f61555f9b4b33f31c45e0bf99c389463f416100ee05",
+  "produced_at": "2026-11-17T18:29:55.999093+00:00"
+}

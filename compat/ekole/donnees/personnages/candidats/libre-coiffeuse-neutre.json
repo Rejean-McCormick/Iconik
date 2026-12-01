@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:06.875638+00:00",
+  "prompt_sha256": "ff55289f81300f49eafaf81c8e21c4cad6089066987510acfc9bdecb0322a844",
+  "background_method": "local"
+}

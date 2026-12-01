@@ -1,0 +1,13 @@
+{
+  "id": "role-explorateur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "8e31835aec15a88cdeffb791f9a8185d02e91c4d851dcf3bc4b3b76401897f52",
+  "produced_at": "2026-11-17T00:59:38.630900+00:00"
+}

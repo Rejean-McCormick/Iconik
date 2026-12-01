@@ -1,0 +1,13 @@
+{
+  "id": "role-veterinaire-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "a148f0a33d8dd271b9c2518944b09a18e0991b0a8e399aa198821a00b0d1bb0a",
+  "produced_at": "2026-11-17T00:24:50.438379+00:00"
+}

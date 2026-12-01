@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:03:10.297123+00:00",
+  "prompt_sha256": "891b0870519deb609b5a338968d98c8f98bfb89636d06772c208357f3bc55d83",
+  "background_method": "local"
+}

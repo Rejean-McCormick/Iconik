@@ -1,0 +1,13 @@
+{
+  "id": "role-regisseur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "c23bc76176bad105cd224749b89fe43e6729dd86818bb33491ddee6d7f5673d2",
+  "produced_at": "2026-11-17T00:22:53.754704+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-createur-jeux-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-createur-jeux",
+  "references": [
+    "role-createur-jeux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "38ebfb263b953cb7f180c8157a0042df6909536ab5153b8b3a2a05f10c09ae67",
+  "produced_at": "2026-11-17T18:22:06.156443+00:00"
+}

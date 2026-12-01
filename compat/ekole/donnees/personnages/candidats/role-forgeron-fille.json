@@ -1,0 +1,13 @@
+{
+  "id": "role-forgeron-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "cc8e39bb77b781643305763d92f8496ef92406e3d8e1a7e5bfd3a363a0eac4b0",
+  "produced_at": "2026-11-17T00:15:20.055326+00:00"
+}

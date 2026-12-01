@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:40.560646+00:00",
+  "prompt_sha256": "35517cf58d14ddd78115a5753c86d0aa7212ebe26731b9d64d02ed1213906ae4",
+  "background_method": "local"
+}

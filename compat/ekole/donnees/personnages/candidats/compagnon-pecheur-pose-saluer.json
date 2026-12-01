@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-pecheur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-pecheur",
+  "references": [
+    "role-pecheur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c25238e63ca4972b8dd6934a8c71422414e7bd098ed150fea3159c6f84605ae6",
+  "produced_at": "2026-11-17T18:34:11.160804+00:00"
+}

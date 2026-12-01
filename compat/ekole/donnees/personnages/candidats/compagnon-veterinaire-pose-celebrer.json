@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-veterinaire-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-veterinaire",
+  "references": [
+    "role-veterinaire"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "861a8590ec502bd9b15b9b1f799eabaf34c37a1307db26790d73f23298771f3d",
+  "produced_at": "2026-11-17T18:42:58.736265+00:00"
+}

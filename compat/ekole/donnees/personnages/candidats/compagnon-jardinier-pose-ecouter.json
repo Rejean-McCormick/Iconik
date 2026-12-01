@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-jardinier-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-jardinier",
+  "references": [
+    "role-jardinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "4c8caa2cffdb1267037748919e151f1a8af07e950de75fb1d90ed6494ae382e0",
+  "produced_at": "2026-11-17T18:28:07.227369+00:00"
+}

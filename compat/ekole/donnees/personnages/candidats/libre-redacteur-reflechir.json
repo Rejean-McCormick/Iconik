@@ -1,0 +1,13 @@
+{
+  "id": "libre-redacteur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:17:21.140593+00:00",
+  "prompt_sha256": "c984ad221bc70f1914e7eb9308056cc5805759134559d20c4961de501f49fe49",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-fermier-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:01.337431+00:00",
+  "prompt_sha256": "da5314c450d7dd90c2d8be6a91d5f4e1861842ef190fbc3a280762571540bc32",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-astronaute-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:52:19.004509+00:00",
+  "prompt_sha256": "00658073b89c958a9e2d3393446cdbdec0f9cd544356d47531b4e504dfb106e1",
+  "background_method": "local"
+}

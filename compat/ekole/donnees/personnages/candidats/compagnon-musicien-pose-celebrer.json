@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-musicien-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-musicien",
+  "references": [
+    "role-musicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "42c29a116e4f99963bb0098a7b90c65bf3adee7b230c41ddadbfad7fa05c998d",
+  "produced_at": "2026-11-17T18:32:37.031677+00:00"
+}

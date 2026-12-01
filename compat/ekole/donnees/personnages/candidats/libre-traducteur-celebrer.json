@@ -1,0 +1,13 @@
+{
+  "id": "libre-traducteur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:08:32.054742+00:00",
+  "prompt_sha256": "133f52787bfc53b5cdee759bdcda14d45cfa373bf7b41fb456f451f15ce168f2",
+  "background_method": "local"
+}

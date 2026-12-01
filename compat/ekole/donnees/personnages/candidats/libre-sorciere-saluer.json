@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:16.570570+00:00",
+  "prompt_sha256": "d0582ed74361fe9f7e3e521d684c36e8dd441543fa0fd50d85cb94e8c6100316",
+  "background_method": "local"
+}

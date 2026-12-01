@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:32:00.749851+00:00",
+  "prompt_sha256": "3e9c71713d30c9184280dfb2d31aeeb51f7d588ebd1b44cfb90878307be70283",
+  "background_method": "local"
+}

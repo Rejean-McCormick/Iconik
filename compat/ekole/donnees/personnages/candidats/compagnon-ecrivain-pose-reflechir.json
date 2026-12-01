@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-ecrivain-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-ecrivain",
+  "references": [
+    "role-ecrivain"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "bbe28ad1f68883f3fdf9f40b20c9c5235116ceeee72584f97274f9fca572c7e6",
+  "produced_at": "2026-11-17T18:24:25.023354+00:00"
+}

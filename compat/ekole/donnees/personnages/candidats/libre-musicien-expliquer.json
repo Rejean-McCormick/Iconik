@@ -1,0 +1,13 @@
+{
+  "id": "libre-musicien-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:51.452327+00:00",
+  "prompt_sha256": "15bf475ca0da15e490f3c8b63a45c81ae2d49f3571d90861b6f2444a5abbf80c",
+  "background_method": "local"
+}

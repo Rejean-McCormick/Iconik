@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-origamiste-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-origamiste",
+  "references": [
+    "role-origamiste"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "fc6598231302051866bacec56ba009cd3cf532f20662127fb2ffef732e6a5f32",
+  "produced_at": "2026-11-17T18:33:50.823395+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-scientifique-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-scientifique",
+  "references": [
+    "role-scientifique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "61ea03eb6d3f9f1c0a5e9ecbb92b74b693cd89623116327114ec21a61de34c3d",
+  "produced_at": "2026-11-17T18:37:52.147487+00:00"
+}

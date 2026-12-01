@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mecanicien-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mecanicien",
+  "references": [
+    "role-mecanicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3d51a801800b9903013f70a416052e78150d56762adc624e10035833caa1478b",
+  "produced_at": "2026-11-17T18:29:18.162801+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-explorateur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:51.301642+00:00",
+  "prompt_sha256": "d58108adf37704567464c87e52fff1a952360d334857220a3a64b82def735001",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-comptable-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-comptable",
+  "references": [
+    "role-comptable"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f55827024a1c4c7c6448d4e52702909606c8b291b26ea9815ec0573b2107b181",
+  "produced_at": "2026-11-17T18:21:20.863900+00:00"
+}

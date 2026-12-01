@@ -1,0 +1,13 @@
+{
+  "id": "libre-chevalier-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:15.553786+00:00",
+  "prompt_sha256": "4ad6b1a8bd03a70c9da44417709f6e572748751828b1f1d29eab6ba189cb9ea9",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-architecte-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:51:50.762558+00:00",
+  "prompt_sha256": "b4422fc54749411acb9dccdd6a9f7e5e035e13ba8ab8cae358706ec7b5c9c059",
+  "background_method": "local"
+}

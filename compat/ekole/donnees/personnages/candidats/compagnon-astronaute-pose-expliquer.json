@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-astronaute-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-astronaute",
+  "references": [
+    "role-astronaute"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "94c354153a282056e99bd26b92b01f2a32001498a9c97adb684a3e20f8dd9c3d",
+  "produced_at": "2026-11-17T18:17:45.767309+00:00"
+}

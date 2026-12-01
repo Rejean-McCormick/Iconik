@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-pecheur-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-pecheur",
+  "references": [
+    "role-pecheur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3b6772271d0d14745f19bdc8792f31321e97549541759904b808dd94a5170f1c",
+  "produced_at": "2026-11-17T18:34:16.100179+00:00"
+}

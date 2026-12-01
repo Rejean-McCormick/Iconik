@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:36.905303+00:00",
+  "prompt_sha256": "2dd728b7f1937024bf3a4397f2218ff83ec89874da4446241cb6dc8e204b5c89",
+  "background_method": "local"
+}

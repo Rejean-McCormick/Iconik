@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:41.926880+00:00",
+  "prompt_sha256": "689b2d7bd10e41c3763f77137b4f5f6edc18cdd407033940f516b1b27138e6ff",
+  "background_method": "local"
+}

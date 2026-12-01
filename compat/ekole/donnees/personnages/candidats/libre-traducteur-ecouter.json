@@ -1,0 +1,13 @@
+{
+  "id": "libre-traducteur-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:54:15.953979+00:00",
+  "prompt_sha256": "9c36806c53bef5e98c25900d7889220c60bca6fa3c8458aac379789ad31ccded",
+  "background_method": "local"
+}

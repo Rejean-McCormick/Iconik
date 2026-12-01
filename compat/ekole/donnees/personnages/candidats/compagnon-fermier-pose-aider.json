@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-fermier-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-fermier",
+  "references": [
+    "role-fermier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "975e8ace6cb094cb89a2f8509838ccc08c592e57a792f4dd22484627f230ef86",
+  "produced_at": "2026-11-17T18:26:04.426058+00:00"
+}

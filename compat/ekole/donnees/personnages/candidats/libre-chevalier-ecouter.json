@@ -1,0 +1,13 @@
+{
+  "id": "libre-chevalier-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:20.074893+00:00",
+  "prompt_sha256": "056cabafb13c753defef86451d3f40a2e37f9e1d5d63d065aafea24340824131",
+  "background_method": "local"
+}

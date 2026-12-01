@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-origamiste-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-origamiste",
+  "references": [
+    "role-origamiste"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "25a56fe895ebed12102b4e7f0558372b463e73faaef1225eaa8b1dd35cb702ed",
+  "produced_at": "2026-11-17T18:33:40.821563+00:00"
+}

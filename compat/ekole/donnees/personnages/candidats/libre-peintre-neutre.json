@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:14.969893+00:00",
+  "prompt_sha256": "89268ed557d69670e79182b1e78d56c4feafa33e3eb690b8ab9f22903fd6b34e",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-jardinier-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-jardinier",
+  "references": [
+    "role-jardinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "72bedab75f99c5e2d9a3ff3e69e66d6ed9888a0b888a8a16e5c46064a1ea7337",
+  "produced_at": "2026-11-17T18:27:43.096721+00:00"
+}

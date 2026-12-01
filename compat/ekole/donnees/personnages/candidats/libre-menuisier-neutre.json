@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:53.278488+00:00",
+  "prompt_sha256": "d197544b6ab3694be4b4a78967d86cb1b21d1f11b29c5731affa7a995fb32325",
+  "background_method": "local"
+}

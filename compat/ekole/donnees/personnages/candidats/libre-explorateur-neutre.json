@@ -1,0 +1,13 @@
+{
+  "id": "libre-explorateur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:14:57.190369+00:00",
+  "prompt_sha256": "985bd47027790a282947cc8763f78f51ca27176d22da19341ea792e3bbdb4f94",
+  "background_method": "local"
+}

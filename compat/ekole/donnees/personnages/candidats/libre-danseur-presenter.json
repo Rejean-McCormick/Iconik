@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:05:51.293152+00:00",
+  "prompt_sha256": "87bea17761bae306007f7d47a898e0818b3b08e1b9f6c03035cf2654f90b3c2e",
+  "background_method": "local"
+}

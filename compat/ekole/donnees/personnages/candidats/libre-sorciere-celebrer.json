@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:32.449964+00:00",
+  "prompt_sha256": "7d25037cc5f84463f49d1aee9dddebad3a41dfdea1522d08c4f05e66c1b96b07",
+  "background_method": "local"
+}

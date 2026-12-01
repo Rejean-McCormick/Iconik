@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-comptable-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-comptable",
+  "references": [
+    "role-comptable"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e2ea654064dbc07ca2f0ef4dedf514430dedbfb1d2338c2dcea896a5eabd00b8",
+  "produced_at": "2026-11-17T18:21:26.412119+00:00"
+}

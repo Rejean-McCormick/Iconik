@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-photographe-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-photographe",
+  "references": [
+    "role-photographe"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "0c1d238e12b15bc656b2c2742987eac387b7bc2b49ff3b2076a8a2e37761d715",
+  "produced_at": "2026-11-17T18:35:49.114465+00:00"
+}

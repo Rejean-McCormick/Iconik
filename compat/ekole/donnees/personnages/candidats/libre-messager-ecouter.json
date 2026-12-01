@@ -1,0 +1,13 @@
+{
+  "id": "libre-messager-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:18.016926+00:00",
+  "prompt_sha256": "aa09a6d66c1025234fc944230f9a1b91722b69bb3915f404e873e5dce106d6cf",
+  "background_method": "local"
+}

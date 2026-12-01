@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-dresseur-animaux-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-dresseur-animaux",
+  "references": [
+    "role-dresseur-animaux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3a93c20e6c24addb706b55aa2eb098108f6128b16a51fe9b36c9aa69f1043351",
+  "produced_at": "2026-11-17T18:23:46.649786+00:00"
+}

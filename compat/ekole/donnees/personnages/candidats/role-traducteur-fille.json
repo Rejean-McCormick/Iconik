@@ -1,0 +1,13 @@
+{
+  "id": "role-traducteur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "bb9aa787b5ef3c4a8b2d9fb98ed827cd305193d13e1c14c71ddc254c0a2165f3",
+  "produced_at": "2026-11-17T02:10:58.473273+00:00"
+}

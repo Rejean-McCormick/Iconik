@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:44.864175+00:00",
+  "prompt_sha256": "3b4423cd6a475e276fc02fd6ea8dcdef952e7c37cec13425e3e1787b01226447",
+  "background_method": "local"
+}

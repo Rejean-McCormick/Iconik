@@ -1,0 +1,13 @@
+{
+  "id": "libre-origamiste-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:24.285697+00:00",
+  "prompt_sha256": "e0b428a966370b22a4a6b42c8e01b53ba9b0cf123b6e8678343de005e5bba8aa",
+  "background_method": "local"
+}

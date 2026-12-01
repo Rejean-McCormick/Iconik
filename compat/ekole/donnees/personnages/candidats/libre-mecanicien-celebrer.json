@@ -1,0 +1,13 @@
+{
+  "id": "libre-mecanicien-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:05.106114+00:00",
+  "prompt_sha256": "8ba4acaef50913af55cb07484157cc51a96c8fe9ff16871bc388b9cd4df53caa",
+  "background_method": "local"
+}

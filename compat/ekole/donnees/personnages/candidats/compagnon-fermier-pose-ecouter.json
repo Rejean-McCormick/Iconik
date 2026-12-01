@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-fermier-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-fermier",
+  "references": [
+    "role-fermier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ed0e321fa48c3a9c13da184dd3d7a4e4647635f7da0ff8c47bf6d31d9dc8a714",
+  "produced_at": "2026-11-17T18:26:19.865127+00:00"
+}

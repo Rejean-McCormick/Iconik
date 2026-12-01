@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:54.779244+00:00",
+  "prompt_sha256": "cc0e01d798664030912169568d8eec6852de8d20986d4861a799335d09c01686",
+  "background_method": "local"
+}

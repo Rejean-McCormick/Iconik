@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:25.965046+00:00",
+  "prompt_sha256": "d75e848e547b5827dc903b20c97d4e9ceb696c434baeae63e3bcd69b5df7271d",
+  "background_method": "local"
+}

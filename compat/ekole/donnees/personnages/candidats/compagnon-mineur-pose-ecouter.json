@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mineur-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mineur",
+  "references": [
+    "role-mineur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "40794ad5bdc06e3e078f54ed1ad5e946e9f9d43008d261b29d117712d66a0c0c",
+  "produced_at": "2026-11-17T18:32:08.323264+00:00"
+}

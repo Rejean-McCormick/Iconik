@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-arabe",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "215ffe93f6d901a59c4fa4b473b399804338abae3d5fe138f605689b24d788e8",
+  "produced_at": "2026-11-17T18:13:45.573604+00:00"
+}

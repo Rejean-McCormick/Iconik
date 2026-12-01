@@ -1,0 +1,13 @@
+{
+  "id": "role-cuisinier",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "1267afdec3163af2fea99d1e3bbf68f272805f8f899799b2d34a442d1a19a08b",
+  "produced_at": "2026-11-17T00:11:34.847838+00:00"
+}

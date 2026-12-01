@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-createur-jeux-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-createur-jeux",
+  "references": [
+    "role-createur-jeux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "76bc3240628a0b05c587435720f000d8d8ec4c3e638b2ad61ff728faea388cc8",
+  "produced_at": "2026-11-17T18:21:50.812746+00:00"
+}

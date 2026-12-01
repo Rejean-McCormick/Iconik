@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-clown-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-clown",
+  "references": [
+    "role-clown"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "df8796dfd9142b0e5458105f281ce8eef9b9c1e1b6fd887f7f2b6071717e7bd7",
+  "produced_at": "2026-11-17T18:20:09.391948+00:00"
+}

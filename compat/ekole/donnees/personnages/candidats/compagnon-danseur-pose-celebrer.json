@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-danseur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-danseur",
+  "references": [
+    "role-danseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "22725224324a467e477c4d48cf15ea9751cbd40633fe5a4812e880b9187bf2ef",
+  "produced_at": "2026-11-17T18:23:11.195211+00:00"
+}

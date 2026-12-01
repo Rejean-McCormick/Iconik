@@ -1,0 +1,13 @@
+{
+  "id": "role-bucheron",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "8ce7a1283e5a700a772b8ff370b71e0c0c0cde9e696ad1ba8b1fbcbc7ae1c4fc",
+  "produced_at": "2026-11-17T02:03:26.013793+00:00"
+}

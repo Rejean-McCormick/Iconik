@@ -1,0 +1,13 @@
+{
+  "id": "libre-explorateur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:46.756478+00:00",
+  "prompt_sha256": "de7c104b7e66cea55cd0b937e1b964e5dbd5fe282749007c45fd336ffe676149",
+  "background_method": "local"
+}

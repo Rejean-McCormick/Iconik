@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:43.467890+00:00",
+  "prompt_sha256": "37d9ec850d60811d0a95ddb0e38fd500b4ce286b7dce2928ecc65f9a04705929",
+  "background_method": "local"
+}

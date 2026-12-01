@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-fermier-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-fermier",
+  "references": [
+    "role-fermier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "afd2dbf2d2f8d8e92f01f2bb73a03b286a30923a98b1ccc4f604859689f9e095",
+  "produced_at": "2026-11-17T18:25:59.643173+00:00"
+}

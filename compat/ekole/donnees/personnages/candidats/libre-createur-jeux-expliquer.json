@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:29.061412+00:00",
+  "prompt_sha256": "61cd7ba9f5db9b3064782a9bccad3fcbf3f7e6bad5b251e607a215a39137eadd",
+  "background_method": "local"
+}

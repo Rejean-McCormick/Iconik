@@ -1,0 +1,13 @@
+{
+  "id": "libre-lecteur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:03:48.757855+00:00",
+  "prompt_sha256": "2b4b0b9c4bdf5508ea38a121aa99909b194221ebe22ebb93d520e5f006a060bf",
+  "background_method": "local"
+}

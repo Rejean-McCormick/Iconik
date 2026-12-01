@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-veterinaire-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-veterinaire",
+  "references": [
+    "role-veterinaire"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "13c9e13e469e26a1400ecc484485ffc22234ff4da2423d8f5cdd8376dcf9ca52",
+  "produced_at": "2026-11-17T18:42:54.239286+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-fille-asiatique",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte-fille",
+  "references": [
+    "role-architecte-fille"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "9165efcf73eb2600678214a6f787db49e9dc3abbc430bc6bd11c6f90f656d4d3",
+  "produced_at": "2026-11-17T17:50:11.426754+00:00"
+}

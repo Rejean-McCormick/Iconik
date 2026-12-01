@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:47.555252+00:00",
+  "prompt_sha256": "42addd0ade2aa36b4af33c3357a96ecaef923935ae200882f115f504af212a88",
+  "background_method": "local"
+}

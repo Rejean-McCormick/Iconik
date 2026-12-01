@@ -1,0 +1,13 @@
+{
+  "id": "libre-mecanicien-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:40.329849+00:00",
+  "prompt_sha256": "5e90f1d55cfe571425461758954a83a8ecbf5fb7d5007faffa0b5c55c856255c",
+  "background_method": "local"
+}

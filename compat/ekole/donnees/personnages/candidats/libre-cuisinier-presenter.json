@@ -1,0 +1,13 @@
+{
+  "id": "libre-cuisinier-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:57:31.014423+00:00",
+  "prompt_sha256": "f259dd37efc3b4e02b36b83fbd5d8c2aea6d7e4c0ddb32cb203ceccf6353dcf6",
+  "background_method": "local"
+}

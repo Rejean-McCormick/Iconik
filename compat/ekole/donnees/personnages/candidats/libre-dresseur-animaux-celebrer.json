@@ -1,0 +1,13 @@
+{
+  "id": "libre-dresseur-animaux-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:14:52.718566+00:00",
+  "prompt_sha256": "ab035f94850dd8f672b6406e490c41a0244a863948502935149233818fb47de5",
+  "background_method": "local"
+}

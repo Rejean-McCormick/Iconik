@@ -1,0 +1,13 @@
+{
+  "id": "role-sorciere",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "1df06a5c9137919a93d398564091b731a31bc6b8c71cdb7ad866f870c6cf5cfb",
+  "produced_at": "2026-11-17T00:23:37.010920+00:00"
+}

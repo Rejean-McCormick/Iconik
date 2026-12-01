@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-bucheron-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-bucheron",
+  "references": [
+    "role-bucheron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d31228a97c8bddddb4fa68f820e3967c97e9e9eaacf26a38a81bb788a57cb650",
+  "produced_at": "2026-11-17T18:19:17.490167+00:00"
+}

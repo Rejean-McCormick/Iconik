@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:49.116688+00:00",
+  "prompt_sha256": "b435ab56951f0655efbfb1e8aed1991cb5b88f62bb164483411655471ab0f9de",
+  "background_method": "local"
+}

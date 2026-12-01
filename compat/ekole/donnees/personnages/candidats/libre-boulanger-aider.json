@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T22:44:12.297113+00:00",
+  "prompt_sha256": "0367426f9d75c130eb0b5b1e0d452b0aa0ac4b4da576b6fc23f5960ae043ca16",
+  "background_method": "local"
+}

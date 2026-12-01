@@ -1,0 +1,13 @@
+{
+  "id": "role-jardinier-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "29b55d1fc1b1229e31f70578df49962cd4ef674e0653b5f90a7385dc8f3ee4a7",
+  "produced_at": "2026-11-17T00:16:16.966684+00:00"
+}

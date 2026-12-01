@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-pecheur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-pecheur",
+  "references": [
+    "role-pecheur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3e0527c93c44f6caf83c93427dd799162e925ee4a3a6ba94e5759679776b2669",
+  "produced_at": "2026-11-17T18:34:21.359404+00:00"
+}

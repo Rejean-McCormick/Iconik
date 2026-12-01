@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-messager-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-messager",
+  "references": [
+    "role-messager"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b59e53528e26c58217bc23b192bf53c0d38a5030547b66beeca38842cfdd75df",
+  "produced_at": "2026-11-17T18:30:20.129232+00:00"
+}

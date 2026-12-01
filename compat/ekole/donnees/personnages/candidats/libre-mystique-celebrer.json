@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:39.482754+00:00",
+  "prompt_sha256": "986fd6530a03610e96e379457b87ead36a0c42cb3b459b2e2b693506af9902df",
+  "background_method": "local"
+}

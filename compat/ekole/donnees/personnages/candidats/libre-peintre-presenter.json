@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:46.488670+00:00",
+  "prompt_sha256": "34580b88e6c8508e9ef2a13399c8371115e74a163658f64b6b1fcb5aa7a1ee6d",
+  "background_method": "local"
+}

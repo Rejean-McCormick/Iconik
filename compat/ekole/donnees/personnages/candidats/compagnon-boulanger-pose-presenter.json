@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-boulanger-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-boulanger",
+  "references": [
+    "role-boulanger"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "749cbfaf22d93aaacae18741318981ff3d00c59575d9d46e6aa900b0dc33ce26",
+  "produced_at": "2026-11-17T18:18:47.582933+00:00"
+}

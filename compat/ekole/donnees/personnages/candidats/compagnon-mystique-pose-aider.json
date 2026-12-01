@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mystique-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mystique",
+  "references": [
+    "role-mystique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ba5bc556983329200c93df3010db94a862502238d91905f5ba5c4ecbd3535f28",
+  "produced_at": "2026-11-17T18:33:08.863193+00:00"
+}

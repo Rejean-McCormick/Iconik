@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-origamiste-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-origamiste",
+  "references": [
+    "role-origamiste"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "94a283d44bc3df758f0ab8e92f14ecb24b2275558fe8e38c756e8144f906ba27",
+  "produced_at": "2026-11-17T18:33:35.703620+00:00"
+}

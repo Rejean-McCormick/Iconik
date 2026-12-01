@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-veterinaire-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-veterinaire",
+  "references": [
+    "role-veterinaire"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3dbd80bfdf9af51449e74b83303616fecf6f6182dd7c50e05eb62b6cdf9bd5ef",
+  "produced_at": "2026-11-17T18:43:03.420678+00:00"
+}

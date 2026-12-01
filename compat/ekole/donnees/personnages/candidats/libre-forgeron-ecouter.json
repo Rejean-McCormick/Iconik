@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:09.176018+00:00",
+  "prompt_sha256": "ef34b30070269f3adec7a07af95d117a947a54f30b9a49e1e150f046c80c6e1c",
+  "background_method": "local"
+}

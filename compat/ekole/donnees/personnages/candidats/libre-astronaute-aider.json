@@ -1,0 +1,13 @@
+{
+  "id": "libre-astronaute-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:52:14.249569+00:00",
+  "prompt_sha256": "48ba15cfdf4a2629911be9f9409a14e0f3885b29fbd7e4e6ea7862af03f967f1",
+  "background_method": "local"
+}

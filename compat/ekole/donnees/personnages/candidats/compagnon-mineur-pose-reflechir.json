@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mineur-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mineur",
+  "references": [
+    "role-mineur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3013403f78701e200a8fb501618269fcac8c012c9ba54898906a24d4e60fa940",
+  "produced_at": "2026-11-17T18:32:02.424934+00:00"
+}

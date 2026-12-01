@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mystique-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mystique",
+  "references": [
+    "role-mystique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ae222ef8d24b2d300962fe4acfe5bf82fab09251bc8a8b7556dfd036ae55e15c",
+  "produced_at": "2026-11-17T18:33:13.879273+00:00"
+}

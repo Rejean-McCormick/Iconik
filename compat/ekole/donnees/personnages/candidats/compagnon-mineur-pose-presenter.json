@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mineur-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mineur",
+  "references": [
+    "role-mineur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "cc4b75a68d34e6f8cfa84e3adb60f3184c63256dae0abb408666306550f1ab10",
+  "produced_at": "2026-11-17T18:32:13.878569+00:00"
+}

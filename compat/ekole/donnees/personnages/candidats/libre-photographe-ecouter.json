@@ -1,0 +1,13 @@
+{
+  "id": "libre-photographe-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:19.790104+00:00",
+  "prompt_sha256": "369df8f2e7246c5de5b8d3a120df743390f69b6f7734943e00f10d538910f205",
+  "background_method": "local"
+}

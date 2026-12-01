@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-politicien-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-politicien",
+  "references": [
+    "role-politicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "002e9ddcf7a1cf66c0aa22ca1b5c32e6b349740f01646ac6cfcbbded77e8da39",
+  "produced_at": "2026-11-17T18:36:31.025338+00:00"
+}

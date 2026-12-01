@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:49.615496+00:00",
+  "prompt_sha256": "6321eec84dc682b31f30b0d2a4b3a91fa8171345a4b113248bc11c52e9405a12",
+  "background_method": "local"
+}

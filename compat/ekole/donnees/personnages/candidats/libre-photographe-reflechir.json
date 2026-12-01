@@ -1,0 +1,13 @@
+{
+  "id": "libre-photographe-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:15.290542+00:00",
+  "prompt_sha256": "5d6aaee38933c2234bed70ff2de730db44e740aa0424843018fbc91017a4fab4",
+  "background_method": "local"
+}

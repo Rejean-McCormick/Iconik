@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:33.381637+00:00",
+  "prompt_sha256": "0c218cb4f813c7d95473f2c2f05ba6c498da9b4e70648ad074b9ba31abff8c00",
+  "background_method": "local"
+}

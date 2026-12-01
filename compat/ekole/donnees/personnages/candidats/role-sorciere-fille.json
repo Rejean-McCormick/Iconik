@@ -1,0 +1,13 @@
+{
+  "id": "role-sorciere-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "1774a46bd664eff24a494156ffd12c7aa4dc4fe46db7dcda39e70c7839568a4d",
+  "produced_at": "2026-11-17T00:23:52.730687+00:00"
+}

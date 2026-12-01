@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-jardinier-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-jardinier",
+  "references": [
+    "role-jardinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "92d3f440201a6f7024a80f2f1bc9f00d10b4c7a4f37d040c9409913bc154b40b",
+  "produced_at": "2026-11-17T18:27:52.924434+00:00"
+}

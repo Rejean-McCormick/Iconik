@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:59.025813+00:00",
+  "prompt_sha256": "50c35cf59200ad5074676638739bef5da64f36274dd5ee27c2fdf353f7c5ceca",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-astronaute",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "5f5c494e494f4e6c4c70ca6031dba3de8c118032856977f450103cdb823314eb",
+  "produced_at": "2026-11-17T00:05:30.041534+00:00"
+}

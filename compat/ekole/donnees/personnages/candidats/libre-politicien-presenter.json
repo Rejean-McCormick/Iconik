@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:28:16.907629+00:00",
+  "prompt_sha256": "48171ec70a20589bb4c35852b725ee4b46261ac801266417bcae3f95f0ea779a",
+  "background_method": "local"
+}

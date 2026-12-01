@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:38.111223+00:00",
+  "prompt_sha256": "3a5f45814b9f084b5b0293acfda792cbcdc6ad1c3217d28718aabb3d191c5353",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-photographe-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:10.434461+00:00",
+  "prompt_sha256": "3c8adc451aa95892319d519fd99878a450c656e1a63a8354e784407800e11212",
+  "background_method": "local"
+}

@@ -1,0 +1,58 @@
+--- a/scripts/build-light.mjs
++++ b/scripts/build-light.mjs
+@@ -88,6 +88,25 @@
+ const previous = append && fs.existsSync(baseCatalogFile) ? JSON.parse(fs.readFileSync(baseCatalogFile)) : null;
+ if (previous && (previous.format !== 'konstellation.light-catalog/1.0' || !Array.isArray(previous.entries))) throw Error('Ancien catalogue non supporté.');
+ const staged = new Map();
++// Iconik: approved visual sidecar, not a canonical graph or assertion.
++const symbolRoot=options.symbols ? path.resolve(options.symbols) : null;
++const symbolManifest=symbolRoot ? JSON.parse(fs.readFileSync(path.join(symbolRoot,'manifest.json'),'utf8')) : null;
++if(symbolManifest && (symbolManifest.format!=='iconik.assets/1.0' || symbolManifest.connector!=='konstellation' || symbolManifest.authority!=='derived_non_authoritative' || !Array.isArray(symbolManifest.entries) || symbolManifest.entries.length>1000)) throw Error('Manifeste Iconik invalide.');
++const symbolEntries=new Map();
++for(const e of symbolManifest?.entries||[]) {
++  if(!/^[a-z0-9][a-z0-9-]{0,99}$/.test(e.id)||e.path!==e.id+'.webp'||e.review_status!=='approved'||symbolEntries.has(e.id)||! /^[a-f0-9]{64}$/.test(e.sha256)) throw Error('Entrée Iconik invalide.');
++  symbolEntries.set(e.id,e);
++}
++function symbolFor(bundle){
++  const e=symbolEntries.get(bundle.slug);if(!e)return null;
++  if(e.source_ref!==bundle.state_ref || e.surface_digest!==bundle.surface_digest)throw Error('Symbole Iconik : identité source différente pour '+bundle.slug);
++  const f=path.join(symbolRoot,e.path),st=fs.lstatSync(f);
++  if(!st.isFile()||st.isSymbolicLink()||st.size>1024*1024||st.size!==e.bytes)throw Error('Image Iconik invalide.');
++  const bytes=fs.readFileSync(f);
++  if(digest(bytes)!==e.sha256||bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WEBP')throw Error('Image Iconik altérée.');
++  const rel='images/iconik-'+e.sha256+'.webp';staged.set(rel,bytes);
++  return {path:rel,sha256:'sha256:'+e.sha256,bytes:bytes.length};
++}
+ const entries = previous ? [...previous.entries] : [];
+ const listed = listGithubKristals({ directory: collection }, root);
+ const maxRecords = 6000;
+@@ -124,6 +143,7 @@
+   const row = { slug: item.id, title: item.label, revision, state_ref: bundle.state_ref,
+     surface_digest: bundle.surface_digest, path: filename, sha256: `sha256:${sha256}`, bytes: bytes.length,
+     members: bundle.metrics.members, files: bundle.metrics.files, ...(languages && Object.keys(languages).length ? {localizations:languages} : {}) };
++  const symbol=symbolFor(bundle);if(symbol)row.symbol=symbol;
+   const existing = entries.findIndex(e => e.slug === row.slug && e.revision === revision);
+   if (existing >= 0) {
+     const old = entries[existing];
+@@ -150,6 +170,12 @@
+         throw Error('Ancienne traduction modifiée : '+desc.path);
+       staged.set(desc.path,prev);
+     }
++  }
++  if(e.symbol && !staged.has(e.symbol.path)){
++    if(!/^images\/iconik-[a-f0-9]{64}\.webp$/.test(e.symbol.path))throw Error('Chemin Iconik invalide.');
++    const b=fs.readFileSync(path.join(output,e.symbol.path));
++    if(b.length!==e.symbol.bytes||'sha256:'+digest(b)!==e.symbol.sha256)throw Error('Image Iconik ancienne altérée.');
++    staged.set(e.symbol.path,b);
+   }
+   if (!staged.has(e.path)) {
+     const previousFile = path.join(output, e.path);
+@@ -185,7 +211,7 @@
+ let backedUp = false;
+ try {
+   for (const [rel, bytes] of staged) {
+-    if (!/^(?:data\/(?:pack-[a-f\d]{64}\.json|lang-[a-f\d]{64}\.json|catalog\.json)|index\.html|app\.js|graph-core\.mjs|profile\.mjs|semantic-display\.mjs|multilingual-read\.mjs|style\.css|visual-v17\.css|visual-v19\.css|visual-v20\.css|visual-v21\.css|exploration-v19\.mjs|sw\.js|assets\/logo_k\.svg|\.nojekyll)$/.test(rel)) throw Error('Chemin de sortie non autorisé.');
++    if (!/^(?:data\/(?:pack-[a-f\d]{64}\.json|lang-[a-f\d]{64}\.json|catalog\.json)|images\/iconik-[a-f0-9]{64}\.webp|index\.html|app\.js|graph-core\.mjs|profile\.mjs|semantic-display\.mjs|multilingual-read\.mjs|style\.css|visual-v17\.css|visual-v19\.css|visual-v20\.css|visual-v21\.css|exploration-v19\.mjs|sw\.js|assets\/logo_k\.svg|\.nojekyll)$/.test(rel)) throw Error('Chemin de sortie non autorisé.');
+     const target = path.join(temp, rel);
+     fs.mkdirSync(path.dirname(target), { recursive: true });
+     fs.writeFileSync(target, bytes);

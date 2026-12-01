@@ -1,0 +1,13 @@
+{
+  "id": "libre-cuisinier-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T22:44:20.832214+00:00",
+  "prompt_sha256": "06d12db10a89cc9a657944895840a7a35c3099e79355edd6cc10fa8f02d03341",
+  "background_method": "local"
+}

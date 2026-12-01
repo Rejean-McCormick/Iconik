@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:00.515530+00:00",
+  "prompt_sha256": "ef3565c2de1fcace638e7e5493039e90993536ebe66ca8dac38cc881c8b78b59",
+  "background_method": "local"
+}

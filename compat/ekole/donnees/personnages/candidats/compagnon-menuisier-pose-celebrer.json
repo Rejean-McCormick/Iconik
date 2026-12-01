@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-menuisier-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-menuisier",
+  "references": [
+    "role-menuisier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "40938f56448e6d3c120b965aa8ba860e2e783728e0f2dbefd951edf655886111",
+  "produced_at": "2026-11-17T18:29:50.416636+00:00"
+}

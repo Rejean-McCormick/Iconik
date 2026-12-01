@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:37.823930+00:00",
+  "prompt_sha256": "f4f145a087a27e75493c1b65576ca6a76b19d85b8bcf0c81ae2cdb6e9eb07e24",
+  "background_method": "local"
+}

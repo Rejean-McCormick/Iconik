@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:12:33.378791+00:00",
+  "prompt_sha256": "9a9ebb3f99a524fcfadf8bb4e32251fffb63ffdcafb46be9739b3cb8a4ef8bb5",
+  "background_method": "local"
+}

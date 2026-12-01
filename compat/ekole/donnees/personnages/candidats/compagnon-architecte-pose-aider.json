@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-architecte-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "556d61da02a06eaf9c587c690f41a883c4e9567a81ef2535853caaf3d029874d",
+  "produced_at": "2026-11-17T18:17:15.843029+00:00"
+}

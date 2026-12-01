@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-peintre-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-peintre",
+  "references": [
+    "role-peintre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "4232a8b679dafd13508c0cd70887b449d342db4a445af86bc44e63fd9e738a45",
+  "produced_at": "2026-11-17T18:35:17.391894+00:00"
+}

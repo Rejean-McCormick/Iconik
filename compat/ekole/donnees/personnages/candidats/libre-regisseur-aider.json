@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:11.150209+00:00",
+  "prompt_sha256": "5a7de05d217cc97e0f3b9bf615b4dad9e73d6013e677c48d6259941b01aa17f5",
+  "background_method": "local"
+}

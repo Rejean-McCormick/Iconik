@@ -1,0 +1,13 @@
+{
+  "id": "role-metteur-en-scene-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "71863377affa58c1313785584e0b316c66711a209fedd4157a9619599a7454f5",
+  "produced_at": "2026-11-17T00:18:27.171379+00:00"
+}

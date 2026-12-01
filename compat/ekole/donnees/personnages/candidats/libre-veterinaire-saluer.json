@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:35.479188+00:00",
+  "prompt_sha256": "0b91197eb38a1be9279c5bfac10b02321b55ce6e8f716a2fd4d4f4b0f35e59f1",
+  "background_method": "local"
+}

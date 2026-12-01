@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-politicien-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-politicien",
+  "references": [
+    "role-politicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d9444d605b795bbe44ded019942210f67db583b3f0139091adefe87ee2dc1e2a",
+  "produced_at": "2026-11-17T18:36:15.635342+00:00"
+}

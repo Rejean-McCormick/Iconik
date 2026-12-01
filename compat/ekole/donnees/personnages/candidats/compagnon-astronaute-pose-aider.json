@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-astronaute-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-astronaute",
+  "references": [
+    "role-astronaute"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "81259b6ecfe56b8ac386cf95ad366470f502530a334993876a92ff8eb2b5a0b3",
+  "produced_at": "2026-11-17T18:17:50.583582+00:00"
+}

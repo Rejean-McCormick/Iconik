@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:57.051783+00:00",
+  "prompt_sha256": "6f99941ea2b5a9af52f8e2157de5a5733f603344421455ab0db31aabe2799554",
+  "background_method": "local"
+}

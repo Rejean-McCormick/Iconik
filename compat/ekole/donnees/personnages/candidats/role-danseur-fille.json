@@ -1,0 +1,13 @@
+{
+  "id": "role-danseur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "3584c387651d4a7d5ce4a2a3aa5cfa38cd338f8bc183653c0cd8c617719b1c55",
+  "produced_at": "2026-11-17T00:12:21.955846+00:00"
+}

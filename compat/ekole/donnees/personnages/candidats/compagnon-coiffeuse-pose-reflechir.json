@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-coiffeuse-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-coiffeuse",
+  "references": [
+    "role-coiffeuse"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f0a32a3842b3f1222d4d901b160e4ee8165a31e9e9cfef9d902cca51d4bc2f4c",
+  "produced_at": "2026-11-17T18:20:55.499430+00:00"
+}

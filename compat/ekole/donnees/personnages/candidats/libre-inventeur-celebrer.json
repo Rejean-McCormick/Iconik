@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:40.967202+00:00",
+  "prompt_sha256": "b9bbfe9c4f820e903d46a5085c9a2073d67c11e94cbb7c87560f16f8bb76da02",
+  "background_method": "local"
+}

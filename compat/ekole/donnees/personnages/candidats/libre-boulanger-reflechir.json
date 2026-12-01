@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:53:00.776208+00:00",
+  "prompt_sha256": "1643fe4f2670d457f10d4b2fe3822d51a91338391c81e5430652e759f7c3ea6d",
+  "background_method": "local"
+}

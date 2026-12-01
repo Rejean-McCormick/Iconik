@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-regisseur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-regisseur",
+  "references": [
+    "role-regisseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e5d43ded2ca090683a42bfd4384a7b5b752caae09352afe848a9c95a62e3e213",
+  "produced_at": "2026-11-17T18:37:11.208490+00:00"
+}

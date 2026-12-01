@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-cuisinier-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-cuisinier",
+  "references": [
+    "role-cuisinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "2c88dc56eac7fd76a3f7e737079632bc8a54584a591043351fb508eacf362c7e",
+  "produced_at": "2026-11-17T18:22:37.225801+00:00"
+}

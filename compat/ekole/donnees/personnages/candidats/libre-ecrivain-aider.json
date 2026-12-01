@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:10.163550+00:00",
+  "prompt_sha256": "065e55a5889c720c73f1e8c8523bcae3bd765af76d1aff0c7669777652fdfacd",
+  "background_method": "local"
+}

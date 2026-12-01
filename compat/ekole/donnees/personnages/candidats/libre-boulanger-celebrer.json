@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:12:51.332520+00:00",
+  "prompt_sha256": "4261611dd34fd8ad1a12f2d2bff40ff2424b6b1ff0fbafeb4d408969ba9e33fe",
+  "background_method": "local"
+}

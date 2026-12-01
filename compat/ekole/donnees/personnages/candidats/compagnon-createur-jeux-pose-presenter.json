@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-createur-jeux-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-createur-jeux",
+  "references": [
+    "role-createur-jeux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "05a535665353d62ba5b708eea5d888c754d5b9d36034502ec6fa1c72b05af322",
+  "produced_at": "2026-11-17T18:22:15.277144+00:00"
+}

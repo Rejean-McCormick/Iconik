@@ -1,0 +1,13 @@
+{
+  "id": "libre-cuisinier-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:57:21.652471+00:00",
+  "prompt_sha256": "e7293c2c626e4e9688883793850035975b50b107279674287f2bef59329057cf",
+  "background_method": "local"
+}

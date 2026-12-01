@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:38.326267+00:00",
+  "prompt_sha256": "965ae30626bf5d64c4100727286cce5639d5e69bdfacb4213454555ee58307d1",
+  "background_method": "local"
+}

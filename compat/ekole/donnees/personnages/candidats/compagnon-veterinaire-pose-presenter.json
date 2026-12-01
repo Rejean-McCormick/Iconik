@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-veterinaire-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-veterinaire",
+  "references": [
+    "role-veterinaire"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "9d3876dddbb031bdac46d359d92be25f4e608e36c339a0e066288aa5ecf23f07",
+  "produced_at": "2026-11-17T18:43:12.954275+00:00"
+}

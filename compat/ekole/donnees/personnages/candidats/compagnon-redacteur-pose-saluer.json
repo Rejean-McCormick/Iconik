@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-redacteur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-redacteur",
+  "references": [
+    "role-redacteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "fea77011a8ab1f63c1528b68b6dd09e97a6c2305503abd2c93de8c8b0b441832",
+  "produced_at": "2026-11-17T18:36:36.522957+00:00"
+}

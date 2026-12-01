@@ -1,0 +1,13 @@
+{
+  "id": "libre-mecanicien-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:44.615058+00:00",
+  "prompt_sha256": "557b8493c1f956046c1f9f8308d6dabd0d8aa577bbaf8bf44a31ccf2deb3f9f7",
+  "background_method": "local"
+}

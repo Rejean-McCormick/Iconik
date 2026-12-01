@@ -1,0 +1,13 @@
+{
+  "id": "libre-astronaute-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:52:23.319437+00:00",
+  "prompt_sha256": "aae664e9955a55a3b29b8290d9652b2bacba38e7c3e60a4a2a1f6736e784dcc9",
+  "background_method": "local"
+}

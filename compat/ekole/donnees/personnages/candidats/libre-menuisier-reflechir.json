@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:05:16.127443+00:00",
+  "prompt_sha256": "ad91d605fc11fa4e2040e57f671507d189762e8963706406068645e1b49fc9c0",
+  "background_method": "local"
+}

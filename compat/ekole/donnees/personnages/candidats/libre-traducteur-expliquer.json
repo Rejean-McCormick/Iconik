@@ -1,0 +1,13 @@
+{
+  "id": "libre-traducteur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:54:03.972126+00:00",
+  "prompt_sha256": "1758d007ce132f84abaf6b7900329a8c5e926724cd8bfa84c8d6bdb4d24ca73e",
+  "background_method": "local"
+}

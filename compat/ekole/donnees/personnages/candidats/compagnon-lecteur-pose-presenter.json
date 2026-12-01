@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-lecteur-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-lecteur",
+  "references": [
+    "role-lecteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e7e57dadc0d8938b4871fd6fbcf0c917cac37566cef42f93cad9b9fb01fce8d1",
+  "produced_at": "2026-11-17T18:28:49.991775+00:00"
+}

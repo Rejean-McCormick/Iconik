@@ -1,0 +1,13 @@
+{
+  "id": "libre-dresseur-animaux-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:20.082517+00:00",
+  "prompt_sha256": "350c944848e2aec20773cb51949268bd81334c02aeb05338b905cc83cba2b536",
+  "background_method": "local"
+}

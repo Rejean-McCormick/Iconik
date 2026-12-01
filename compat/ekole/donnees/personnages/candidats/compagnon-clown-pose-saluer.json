@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-clown-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-clown",
+  "references": [
+    "role-clown"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "4d7691d1dd418c0099b7eb1238299968d032ed2f148bde012c2a49c16d302536",
+  "produced_at": "2026-11-17T18:19:59.361556+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-comptable-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-comptable",
+  "references": [
+    "role-comptable"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "52c63dc0cec883b04926c08b4aba97df1be7e409e8435637fa413fdce9b8a603",
+  "produced_at": "2026-11-17T18:21:41.352742+00:00"
+}

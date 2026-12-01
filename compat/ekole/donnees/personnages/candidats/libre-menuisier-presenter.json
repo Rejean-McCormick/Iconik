@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:05:25.013934+00:00",
+  "prompt_sha256": "c0ca9386caaea297cb91a071ec81a9a6e53632959e734c3dbb7bfa8f636600a9",
+  "background_method": "local"
+}

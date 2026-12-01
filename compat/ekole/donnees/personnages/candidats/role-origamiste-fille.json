@@ -1,0 +1,13 @@
+{
+  "id": "role-origamiste-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "8f8fbad6409099dfd82dc65383bfd788b4141dd87bee058b9ab84f8e383081de",
+  "produced_at": "2026-11-17T02:04:05.906253+00:00"
+}

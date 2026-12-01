@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:19.608903+00:00",
+  "prompt_sha256": "ea2eb0f9a1bb18966f242324cc146303f48d62157f5a53b64d0ee4fcdd87461c",
+  "background_method": "local"
+}

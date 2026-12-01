@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-regisseur-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-regisseur",
+  "references": [
+    "role-regisseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b1a41d4932fe02c1576939a9dc3df524e09602e8e873832f59d54856bd03aa5f",
+  "produced_at": "2026-11-17T18:37:36.259229+00:00"
+}

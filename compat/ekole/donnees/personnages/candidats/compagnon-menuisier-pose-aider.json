@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-menuisier-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-menuisier",
+  "references": [
+    "role-menuisier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "41aa1846a064ac701a26ec7b891c0572d59fe35270e4dcedad36fbca4689fdf6",
+  "produced_at": "2026-11-17T18:29:44.219516+00:00"
+}

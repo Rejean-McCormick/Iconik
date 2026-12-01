@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mineur-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mineur",
+  "references": [
+    "role-mineur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "97fed983c3e6fb4d1030b6159af769cc0fbe1af3ebba446b9cdae5c656af1cae",
+  "produced_at": "2026-11-17T18:31:44.260885+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-lecteur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:11.620322+00:00",
+  "prompt_sha256": "506e2c33559960ed39c43329934479ab9925f4faa0ab94ebe15912e883109f7c",
+  "background_method": "local"
+}

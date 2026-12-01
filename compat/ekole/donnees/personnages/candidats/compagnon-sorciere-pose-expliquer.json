@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-sorciere-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-sorciere",
+  "references": [
+    "role-sorciere"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f1265e8a3cc07e7eb501fd46fb91eb94974b0349e7bffdd78efbf576c998446c",
+  "produced_at": "2026-11-17T18:38:29.241293+00:00"
+}

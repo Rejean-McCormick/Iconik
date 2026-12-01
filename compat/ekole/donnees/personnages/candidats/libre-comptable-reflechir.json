@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:54.968370+00:00",
+  "prompt_sha256": "5adefed9fb1c03bf1234f56f4827197273e67b873a53a7609913c96dcbdb7039",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:52.764517+00:00",
+  "prompt_sha256": "65cf5266df641f0d0c8b68400c263bc034ca339fc2891930602ae9a90f0bdcd9",
+  "background_method": "local"
+}

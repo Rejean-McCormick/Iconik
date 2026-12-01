@@ -1,0 +1,13 @@
+{
+  "id": "libre-messager-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:05.429689+00:00",
+  "prompt_sha256": "9bcb8d3f9f9409c2f225d7fc6cdfa17a64e92248f5f5883c58e886ccf3b353d9",
+  "background_method": "local"
+}

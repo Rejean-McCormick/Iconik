@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:52:22.470743+00:00",
+  "prompt_sha256": "6be426ec70af5a2e823866697cc59a58e94b3f40ad67854e3eab67a4feb05bd3",
+  "background_method": "local"
+}

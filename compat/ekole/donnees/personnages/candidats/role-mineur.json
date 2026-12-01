@@ -1,0 +1,13 @@
+{
+  "id": "role-mineur",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "0f7643a8672fc491860629562cebe0d368578f39e7acf2a52afabffd414ec9a5",
+  "produced_at": "2026-11-17T00:18:42.117540+00:00"
+}

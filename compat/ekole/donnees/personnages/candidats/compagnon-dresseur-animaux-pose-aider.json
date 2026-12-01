@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-dresseur-animaux-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-dresseur-animaux",
+  "references": [
+    "role-dresseur-animaux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "8a3f81e487b6c23b59a28ecefb90f780f828963bd3dd093ea2f30ee8598f2602",
+  "produced_at": "2026-11-17T18:23:41.719095+00:00"
+}

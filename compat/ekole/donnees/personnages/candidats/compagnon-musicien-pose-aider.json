@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-musicien-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-musicien",
+  "references": [
+    "role-musicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "08f937187bf8b967084d5bb5f57eb5f5edd72296f71a3a2dc38bd5a4a11bde46",
+  "produced_at": "2026-11-17T18:32:32.173240+00:00"
+}

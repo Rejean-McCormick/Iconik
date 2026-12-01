@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-explorateur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-explorateur",
+  "references": [
+    "role-explorateur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "738a60d527a72233c6176c7f6c193afef35e6fe57860217e0fe33cd37be8aa7c",
+  "produced_at": "2026-11-17T18:24:40.389774+00:00"
+}

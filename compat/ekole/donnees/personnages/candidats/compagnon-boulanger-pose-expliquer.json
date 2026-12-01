@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-boulanger-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-boulanger",
+  "references": [
+    "role-boulanger"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d99b8f88b3734f8562dbcb9ce853ba2c2c4022f5b42a26eedc9f112a0bec9ce2",
+  "produced_at": "2026-11-17T18:18:21.243713+00:00"
+}

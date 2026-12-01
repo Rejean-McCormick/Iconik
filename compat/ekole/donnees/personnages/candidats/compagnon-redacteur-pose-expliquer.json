@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-redacteur-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-redacteur",
+  "references": [
+    "role-redacteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "844d73c502af488a1440b1ed17bdcb0ffd4b905bec5fb1cf208963bf62aebc02",
+  "produced_at": "2026-11-17T18:36:41.325031+00:00"
+}

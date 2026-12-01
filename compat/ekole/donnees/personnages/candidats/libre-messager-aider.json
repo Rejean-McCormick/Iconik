@@ -1,0 +1,13 @@
+{
+  "id": "libre-messager-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:00.919893+00:00",
+  "prompt_sha256": "5cdbbd65ee746e0a7dfdd77aa1f15cd821db0c472866b101b1e6c7ab5848c802",
+  "background_method": "local"
+}

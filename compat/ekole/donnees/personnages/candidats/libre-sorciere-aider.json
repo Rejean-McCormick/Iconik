@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:26.987917+00:00",
+  "prompt_sha256": "2e3783358107612564dd7277cbd50b32334fa205e9ed7bcc391342a22ad4e84a",
+  "background_method": "local"
+}

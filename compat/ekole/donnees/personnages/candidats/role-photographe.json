@@ -1,0 +1,11 @@
+{
+  "id": "role-photographe",
+  "engine": "replicate-pro",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v3.0-38roles-8poses",
+  "prompt_sha256": "697631000ac1c368bdb0430bbdb3f7166fbb34fd1ca0225a4003004f403436f5",
+  "produced_at": "2026-11-16T19:38:01.692988+00:00"
+}

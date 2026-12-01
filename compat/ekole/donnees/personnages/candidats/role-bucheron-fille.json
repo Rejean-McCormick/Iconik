@@ -1,0 +1,13 @@
+{
+  "id": "role-bucheron-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "3ced3736ac22712d7717855ef05a1087db7853c38abb3989d802da641e4c0866",
+  "produced_at": "2026-11-17T02:03:12.580660+00:00"
+}

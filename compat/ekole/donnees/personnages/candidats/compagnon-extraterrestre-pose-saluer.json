@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-extraterrestre-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-extraterrestre",
+  "references": [
+    "role-extraterrestre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "fd345b8bf8062775ae26f609c51cefa80f8b6a052e3a318b6aa5a0307d26c115",
+  "produced_at": "2026-11-17T18:25:15.640235+00:00"
+}

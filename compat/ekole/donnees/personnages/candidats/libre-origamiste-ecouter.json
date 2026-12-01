@@ -1,0 +1,13 @@
+{
+  "id": "libre-origamiste-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:29.200042+00:00",
+  "prompt_sha256": "1b805234378853e842ccf2c348671ac1cbdf08eb436ad49d6ba1c6cd1bdeb36f",
+  "background_method": "local"
+}

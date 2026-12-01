@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="atelier-session" content="SESSION_TOKEN"><title>Atelier Images · Ékole Québec</title><meta name="theme-color" content="#1e6864"><link rel="stylesheet" href="/style.css?v=atelier-revision-express-20261120"><script src="/app.js?v=atelier-revision-express-20261120" defer></script><script src="/personnages.js?v=8-libre" defer></script><script src="/choix_projet.js?v=choix-pastorale-v5" defer></script></head>
+<body><div id="atelier-project-chooser" class="atelier-project-chooser" role="dialog" aria-modal="true" aria-labelledby="atelier-project-title">
+  <section class="atelier-project-panel">
+    <span class="atelier-project-eyebrow">ATELIER IMAGES · CHOIX DU PROJET</span>
+    <h1 id="atelier-project-title">Quel projet veux-tu ouvrir ?</h1>
+    <p>Choisis ton espace de travail. Tu pourras changer de projet en tout temps.</p>
+    <div class="atelier-project-grid">
+      <button id="atelier-project-quebec" class="atelier-project-card" type="button">
+        <span class="atelier-project-icon" aria-hidden="true">▦</span>
+        <strong>Ékole Québec</strong>
+        <span>Personnages · illustrations libres · publication des PNG</span>
+        <em>Ouvrir Ékole Québec</em>
+      </button>
+      <button id="atelier-project-pastorale" class="atelier-project-card" type="button">
+        <span class="atelier-project-icon" aria-hidden="true">▧</span>
+        <strong>École Pastorale</strong>
+        <span>Images pédagogiques · six grades · publication des images G1 à G3</span>
+        <em>Ouvrir École Pastorale</em>
+      </button>
+    </div>
+    <p id="atelier-project-status" class="atelier-project-status" role="status" aria-live="polite"></p>
+    <small>Atelier Images reste local. Ce choix ne génère aucune image et ne dépense aucun crédit.</small>
+  </section>
+</div><main class="v6-app-shell"><aside class="v6-app-sidebar" aria-label="Navigation principale"><div class="v6-brand"><span class="v6-brand-symbol" role="img" aria-label="Logo de marque"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 209 92" aria-hidden="true" focusable="false"><path fill="currentColor" d="M 0.742 88.660       C 1.021 87.933 1.649 87.056 3.008 86.253       L 47.249 84.031       C 79.037 82.435 91.556 81.797 91.728 81.766       C 92.346 81.651 92.918 81.171 93.291 80.453       C 93.439 80.169 93.622 79.641 93.623 79.500       C 93.623 79.421 89.585 72.157 73.032 42.459       C 61.707 22.141 56.898 13.069 52.047 3.849       A 2.12 2.12 0 0 1 55.887 1.919       C 63.821 14.239 72.278 27.028 80.003 38.982       C 97.657 66.299 102.396 73.613 102.540 73.766       C 102.972 74.224 103.551 74.500 104.075 74.497       C 104.730 74.493 105.469 74.063 105.876 73.447       C 105.943 73.346 115.795 57.399 127.770 38.011       C 139.744 18.622 149.544 2.931 149.859 2.412       A 2.12 2.12 0 0 1 153.651 4.411       C 153.369 4.985 145.693 21.234 135.174 41.882       L 116.049 79.424       L 116.128 79.692       C 116.226 80.025 116.486 80.551 116.672 80.796       C 116.875 81.063 117.257 81.419 117.469 81.537       C 117.570 81.594 117.752 81.665 117.874 81.696       C 118.075 81.748 122.019 81.930 161.878 83.723       L 205.661 85.694       L 205.897 85.828       C 206.819 86.352 207.904 87.536 207.904 88.246       C 207.904 88.990 206.604 90.274 205.764 90.660       L 205.609 90.731       C 138.079 90.768 70.549 90.947 3.019 90.960       C 1.677 90.226 1.154 89.416 0.742 88.660       Z"/></svg></span><div><strong>Atelier Images</strong><small>Ékole Québec</small></div></div><nav class="v6-primary-nav"><button type="button" class="v6-nav-item is-active" data-area="characters" aria-current="page"><span aria-hidden="true">▦</span> Personnages</button><button type="button" class="v6-nav-item" data-area="pedagogical"><span aria-hidden="true">▧</span> Images pédagogiques</button></nav><button id="atelier-project-switch" type="button" class="atelier-project-switch">⇄ Changer de projet</button><div class="v6-sidebar-hint">Travail en cours<br><strong>Créer → vérifier → publier</strong></div></aside><div class="v6-app-content"><header class="v6-topbar"><div><span class="v6-eyebrow">ÉKOLE QUÉBEC · OUTIL LOCAL</span><h1 id="v6-page-title">Personnages</h1><p id="v6-page-subtitle">Prépare, approuve et publie tes compagnons, au même endroit.</p></div><div class="v6-top-note"><span class="v6-live-dot"></span> Aucune génération sans confirmation</div></header><div id="v6-characters-area"><section id="personnages-atelier" aria-labelledby="personnages-title" class="v6-workspace">
+  <div class="v6-intro"><div><span class="v6-eyebrow">COLLECTION DE COMPAGNONS</span><h2 id="personnages-title">38 rôles · 8 poses variées</h2><p>Mode libre : un seul personnage par image, genre et apparence variés, sans portrait maître préalable. Le mode historique reste accessible.</p></div><div class="v6-collection-total"><strong>304</strong><span>images à produire</span></div></div>
+  <div class="v8-mode-panel"><label for="avatar-mode"><strong>Mode de création</strong></label>
+    <select id="avatar-mode" aria-label="Mode de personnages">
+      <option value="libre" selected>Variantes libres — 304 images, sans portrait maître (recommandé)</option>
+      <option value="maitres">Identités suivies — portraits maîtres (avancé)</option>
+    </select><p id="v8-mode-description">Chaque rôle a huit poses indépendantes. La répartition garçon/fille et des apparences est aléatoire, visible avant génération et conservée.</p></div>
+  <div class="v6-load-bar"><div class="v6-load-input"><label>Dossier local du pack Ékole Québec
+      <input id="avatar-root" placeholder="C:\mycode\Ekole\ekole-quebec"/>
+<small>Laisser vide si <code>ekole-quebec</code> est à côté du dossier Atelier-Images.</small>
+</label></div><button id="avatar-load" type="button">Charger les personnages</button></div>
+  <p id="avatar-status" role="status" class="v6-status"></p>
+  <div id="avatar-workspace" hidden>
+    <div class="v6-kpis" aria-label="Progression vérifiée du catalogue"><div><span>Maîtres approuvés</span><strong id="v6-masters-count">—</strong></div><div><span>Candidats présents</span><strong id="v6-candidates-count">—</strong></div><div><span>Images publiées</span><strong id="v6-published-count">—</strong></div><div><span>Poses potentielles</span><strong id="v6-poses-count">—</strong></div></div>
+    <p id="avatar-counts" class="v6-totals" aria-live="polite"></p>
+    <div class="v6-process" aria-label="Étapes de production"><span><b>1</b> Approuver les 76 maîtres</span><span><b>2</b> Générer les portraits dérivés</span><span><b>3</b> Générer les poses</span><span><b>4</b> Publier</span></div>
+    <div class="v6-workflow-layout">
+      <div class="v6-workflow-main">
+        <div class="v6-panel v6-focus" id="v6-gallery-controls">
+          <div class="v6-panel-heading"><div><span class="v6-eyebrow">ESPACE DE TRAVAIL</span><h3>Explorer et sélectionner</h3></div><span class="v6-quiet">Clique un rôle à gauche pour ouvrir ses images</span></div>
+          <div class="v6-view-switch" role="group" aria-label="Vues rapides"><button type="button" id="v6-quick-review">À approuver</button><button type="button" id="v6-quick-models">76 modèles officiels</button><button type="button" id="v6-quick-variants">Portraits dérivés</button><button type="button" id="v6-quick-poses">Les poses</button><button type="button" id="v6-quick-all">Toutes les images</button></div>
+          <div class="v6-filter-grid"><label>État des images <select id="avatar-filter">
+<option value="all">Tous</option>
+<option value="role">Tous les portraits neutres (maîtres + dérivés)</option>
+<option value="variants">Portraits dérivés des maîtres (Klein)</option>
+<option value="masters-approved">Images modèles approuvées (seulement)</option>
+<option value="masters-review">Portraits maîtres candidats à approuver</option>
+<option value="compagnon">Sept poses par compagnon-rôle</option>
+<option value="missing">Sans candidat</option>
+<option value="candidate">Tous les candidats (publiés ou non)</option>
+<option value="unpublished">Non publiées — approbation finale en attente</option>
+<option value="pending-review">Candidats non publiés — à corriger</option>
+<option value="published">Déjà publiés</option>
+</select></label><label>Version <select aria-label="Version garçon ou fille" id="avatar-presentation">
+<option value="all">Garçon et fille</option>
+<option value="garcon">Garçon seulement</option>
+<option value="fille">Fille seulement</option>
+</select></label><label>Origine représentée <select aria-label="Filtrer par origine représentée" id="avatar-origine">
+<option value="all">Toutes les origines</option>
+<option value="original">Version actuelle</option>
+<option value="asiatique">Asiatique</option>
+<option value="noir">Noir</option>
+<option value="autochtone">Autochtone</option>
+<option value="arabe">Arabe</option>
+</select></label></div>
+          <div class="v6-selection-toolbar"><div class="v6-selection-title">Sélection</div><div class="v6-selection-buttons"><button id="avatar-select-all" type="button">Tout sélectionner dans la vue</button><button id="avatar-select-masters" type="button">Sélectionner les maîtres officiels (76 max.)</button><button id="avatar-select-variants" type="button">Sélectionner les portraits dérivés (304 max.)</button><button id="avatar-select-poses" type="button">Sélectionner jusqu’à 1000 poses prêtes</button><button id="avatar-select-candidates" type="button">Sélectionner les candidats</button><button id="avatar-clear" type="button">Désélectionner</button><button id="avatar-reroll" type="button">Redistribuer les variantes non créées</button></div></div>
+          <div class="v6-selection-status"><p id="avatar-selected" aria-live="polite"></p><p id="avatar-estimate" aria-live="polite" class="estimate"></p></div>
+        </div>
+        <div class="v6-panel v6-actions" id="v6-actions">
+          <div class="v6-panel-heading"><div><span class="v6-eyebrow">ACTION SUR LA SÉLECTION</span><h3>Continuer le travail</h3></div><span class="v6-quiet">Les actions portent uniquement sur les images cochées</span></div>
+          <div class="v6-primary-actions"><button id="avatar-approve-master" type="button">Approuver les portraits sélectionnés</button><button id="avatar-generate" type="button">Générer la sélection avec Replicate</button><button id="avatar-publish" type="button">Publier les PNG sélectionnés dans Ékole Québec</button></div>
+          <div class="v6-secondary-actions"><button id="avatar-recut" type="button">Redétourer depuis les images brutes (sans régénérer)</button><button hidden="" id="avatar-stop" type="button">Arrêter le lot</button></div>
+          <p class="v6-action-help">L’approbation ne coûte rien. La génération est facturée par Replicate après confirmation. La publication n’est jamais automatique.</p>
+          <p id="avatar-progress" role="status" aria-live="polite"></p><small class="v6-quiet">Sécurité : au premier échec, le lot s’arrête et indique l’étape et l’ID Replicate. Les générations déjà terminées sont conservées.</small>
+        </div>
+        <details class="v6-panel v6-config" id="v6-generation-config" open><summary>Génération et budget <span>Modèles, détourage, jeton API</span></summary>
+          <div class="v6-config-content"><div class="v6-settings-grid"><label>Moteur de génération
+          <select id="avatar-engine">
+<option selected="" value="auto-4b">Automatique économique · Pro ≈ 0,03 $ US/maître + 4B ≈ 0,001 $ US/pose</option>
+<option value="auto-9b">Automatique qualité · Pro ≈ 0,03 $ US/maître + 9B ≈ 0,015 $ US/pose</option>
+<option value="replicate-pro">FLUX.2 Pro · ≈ 0,03 $ US/image (1 MP)</option>
+<option value="replicate-klein-9b">FLUX.2 Klein 9B · ≈ 0,015 $ US/image (1 MP)</option>
+<option value="replicate-klein-4b">FLUX.2 Klein 4B · ≈ 0,001 $ US/image (1 MP)</option>
+</select>
+</label><label>Détourage du fond
+          <select id="avatar-background">
+<option selected="" value="local">Local gratuit · Rembg (recommandé)</option>
+<option value="bria">Bria sur Replicate · 0,018 $ US/image</option>
+</select>
+<small>Rembg s’installe une fois sur Windows. Bria n’est jamais lancé automatiquement.</small>
+</label><label>Jeton API Replicate
+          <input autocomplete="new-password" id="avatar-token" placeholder="Jeton pour ce lot seulement" type="password"/>
+<small>Non enregistré. Avec Rembg local, seule la génération sur Replicate est payante.</small>
+</label></div>
+          <label class="check"><input id="avatar-overwrite" type="checkbox"/> Régénérer aussi les candidats déjà présents (les fichiers locaux seront remplacés)</label><p id="avatar-full-estimate" class="helper" aria-live="polite"></p></div>
+        </details>
+        <div class="v6-gallery-area" id="v6-gallery-area"><div class="v6-gallery-head"><div><span class="v6-eyebrow">GALERIE</span><h3>Images des rôles</h3></div><span class="v6-quiet">Les aperçus sont chargés à l’ouverture du rôle.</span></div><div id="avatar-cards" class="avatar-groups"></div></div>
+        <details class="v6-panel v6-advanced" id="v6-editor"><summary>Éditer les prompts <span>Rôle, image et aperçu exact</span></summary><div class="v6-config-content">
+          <div class="v6-prompt-preview"><div class="avatar-prompt-review">
+<button id="avatar-preview-prompt" type="button">Voir le prompt exact du premier personnage sélectionné (gratuit)</button>
+<label>Prompt effectivement envoyé à Replicate
+          <textarea id="avatar-prompt-preview" placeholder="Sélectionne un personnage, puis affiche son prompt avant de lancer la génération." readonly="" rows="12"></textarea>
+</label>
+<p class="compagnon-note" id="avatar-prompt-meta"></p>
+</div></div>
+          <section aria-labelledby="avatar-editor-title" class="avatar-prompt-review" id="avatar-editor">
+<h3 id="avatar-editor-title">Modifier et enregistrer un prompt</h3>
+<p class="helper">Sélectionne <strong>une seule image</strong>, puis charge son prompt. Aucune programmation requise. La description du rôle s'applique aux deux versions, aux cinq variantes et aux huit poses; un prompt d'image ne modifie que cette image.</p>
+<button id="avatar-edit-load" type="button">Modifier le prompt du personnage sélectionné</button>
+<p aria-live="polite" class="compagnon-note" id="avatar-edit-target">Aucun personnage ouvert.</p>
+<label>Ce que je veux modifier
+          <select id="avatar-edit-scope">
+<option value="role">Description du rôle (toutes les poses, garçon et fille)</option>
+<option value="image">Prompt complet (cette image seulement)</option>
+</select>
+</label>
+<label>Texte modifiable
+          <textarea disabled="" id="avatar-edit-text" placeholder="Charge un personnage pour modifier son prompt." rows="9"></textarea>
+</label>
+<div class="review-actions">
+<button disabled="" id="avatar-edit-save" type="button">Enregistrer les modifications</button>
+<button disabled="" id="avatar-edit-reset" type="button">Restaurer le prompt d’origine</button>
+</div>
+<p aria-live="polite" class="compagnon-note" id="avatar-edit-status" role="status"></p>
+<p class="helper"><strong>Important :</strong> l’enregistrement change les prochaines demandes envoyées à Replicate, pas les images déjà générées. Pour remplacer un portrait, sélectionne-le et coche « Régénérer aussi les candidats déjà présents ». Les prompts personnalisés sont conservés localement, avec un historique.</p>
+</section>
+        </div></details>
+        <details class="v6-panel v6-advanced" id="v6-references"><summary>Références visuelles et direction artistique <span>Style partagé, import manuel</span></summary><div class="v6-config-content">
+          <p class="helper">Mode avancé seulement : les références et portraits maîtres restent disponibles. Le mode libre n’utilise aucune image de référence.</p>
+          <div class="v6-settings-grid"><label>Référence à importer <select id="avatar-target"></select></label><label>Image maître (PNG, JPEG ou WebP)
+          <input accept="image/png,image/jpeg,image/webp" id="avatar-reference-file" type="file"/>
+</label><button id="avatar-reference-save" type="button">Enregistrer cette référence</button></div>
+          <label>Direction artistique commune
+        <textarea id="avatar-style" rows="5"></textarea>
+</label>
+        </div></details>
+      </div>
+      <div class="v6-workflow-aside"><section aria-label="Index des rôles" class="avatar-navigation">
+<h3>Index des rôles — ouvrir les images sur cette page</h3>
+<div class="row">
+<label>Rechercher un rôle <input id="avatar-role-search" placeholder="Ex. : bûcheron, origami, photo" type="search"/></label>
+<button id="avatar-show-models" type="button">Voir les images modèles</button>
+<button id="avatar-expand-all" type="button">Tout ouvrir</button>
+<button id="avatar-collapse-all" type="button">Tout fermer</button>
+</div>
+<nav aria-label="Aller à un rôle" class="avatar-role-index" id="avatar-role-index"></nav>
+</section></div>
+    </div>
+  </div>
+</section></div><div id="v6-pedagogical-area" hidden><section class="v6-workspace"><div class="v6-intro"><div><span class="v6-eyebrow">AUTRE ESPACE</span><h2>Images pédagogiques</h2><p>Catalogue de scènes, génération par thèmes, comparaison des moteurs et intégration à Ékole.</p></div></div></section><section aria-labelledby="catalogue-title">
+<h2 id="catalogue-title">1. Choisir un catalogue</h2>
+<label>Profil <select id="profile"></select></label>
+<label hidden="" id="root-label"><span id="root-title">Chemin du pack local</span>
+<input id="root" placeholder="C:\mycode\Ekole\ekole-quebec"/>
+<small id="root-hint">Vide : dossier voisin d’Atelier Images.</small>
+</label>
+<button id="load">Charger le catalogue</button>
+</section><section aria-labelledby="stats-title" hidden="" id="catalogue-stats">
+<h2 id="stats-title">Progression du catalogue</h2>
+<dl class="catalogue-counts">
+<div><dt>Total</dt><dd id="stats-total"></dd></div>
+<div><dt>Scènes avec ≥1 variante</dt><dd id="stats-done"></dd></div>
+<div><dt>Sans image (aucun moteur)</dt><dd id="stats-pending"></dd></div>
+</dl>
+<progress aria-label="Images générées dans le catalogue" id="stats-progress"></progress>
+<h3>Détail par thème et par branche</h3>
+<div id="theme-stats"></div>
+</section><section hidden="" id="reference">
+<h2>2. Choisir le thème et le style</h2>
+<div class="row">
+<label>Thème <select id="theme"></select></label>
+<label>Branche <select id="branch"></select></label>
+</div>
+<label>Palette <select id="palette-choice"></select></label>
+<div class="row" hidden="" id="palette-custom">
+<label>Première couleur <input autocomplete="off" id="palette-color-1" maxlength="7" placeholder="#005F61" type="text"/></label>
+<label>Deuxième couleur, facultative <input autocomplete="off" id="palette-color-2" maxlength="7" placeholder="#E9D8B4" type="text"/></label>
+<label>Troisième couleur, facultative <input autocomplete="off" id="palette-color-3" maxlength="7" placeholder="#F4E9D6" type="text"/></label>
+</div>
+<p aria-live="polite" id="palette-preview"></p>
+<label><span id="prompt-label">Prompt à copier dans ChatGPT</span> <textarea id="prompt" readonly="" rows="5"></textarea></label>
+<div id="reference-controls">
+<button id="copy">Copier le prompt</button>
+<label>Image de référence <input accept="image/png,image/jpeg,image/webp" id="upload" type="file"/></label>
+<p id="reference-status"></p>
+</div>
+</section><section hidden="" id="pastorale-qualites" class="pastorale-quality-module" aria-labelledby="pq-title">
+  <div class="pq-heading"><div><span class="v6-eyebrow">ÉCOLE PASTORALE · ATELIER DE PRODUCTION</span>
+    <h2 id="pq-title">Illustrations et publication</h2>
+    <p>Deux espaces clairs : réviser et publier les images approuvées, ou produire les grades manquants.</p>
+  </div><div class="pq-heading-tools"><span id="pq-total" class="pq-counter" aria-live="polite"></span>
+    <button id="pq-refresh" type="button" class="pq-secondary-button">↻ Actualiser les résultats</button></div></div>
+  <nav class="pq-mode-tabs" aria-label="Espace de travail Pastorale">
+    <button type="button" class="pq-mode-tab" id="pq-mode-review" aria-pressed="true">✓ Réviser et publier</button>
+    <button type="button" class="pq-mode-tab" id="pq-mode-produce" aria-pressed="false">✦ Produire des images</button>
+    <p id="pq-mode-description">Clique sur « À publier » directement sur une image, ou sélectionne toutes les G1 non publiées d’un filtre.</p>
+  </nav>
+  <div id="pq-grade-stats" class="pq-grade-stats" aria-label="Progression par grade" aria-live="polite"></div>
+  <div class="pq-section-head"><div><h3 id="pq-filters-title">Filtrer les images à réviser</h3></div><p id="pq-filters-description">Tu peux filtrer par style, branche, cours et publication.</p></div>
+  <div class="pq-filter-panel">
+    <div class="pq-filters pq-filters-primary">
+      <label>Rechercher un cours <input id="pq-search" type="search" placeholder="Titre, code, mot-clé…" autocomplete="off"></label>
+      <label>Style visuel <select id="pq-theme"><option value="">Tous les styles</option></select></label>
+      <label>Branche <select id="pq-branch"><option value="">Message et Foi</option><option value="message">Message</option><option value="foi">Foi</option></select></label>
+      <label>Type d'image <select id="pq-slot"><option value="">Concept et situation</option><option value="concept">Concept</option><option value="situation">Situation</option></select></label>
+      <label>Grade manquant <select id="pq-missing-grade"><option value="">Tous les grades</option><option value="g1">Grade 1 absent</option><option value="g2">Grade 2 absent</option><option value="g3">Grade 3 absent</option><option value="g4">Grade 4 Recraft absent</option><option value="g5">Grade 5 Nano absent</option><option value="g6">Grade 6 vidéo absent</option></select></label>
+    </div>
+    <details class="pq-filter-more"><summary>Filtres avancés : état et notes</summary>
+      <div class="pq-filters pq-filters-secondary">
+        <label>État <select id="pq-state"><option value="">Tous</option><option value="missing">Au moins un grade affiché manquant</option><option value="ready">Tous les grades affichés présents</option><option value="some">Au moins 1 essai</option><option value="chosen">Choix final enregistré</option><option value="unchosen">Sans choix final</option></select></label>
+        <label>Publication <select id="pq-publication"><option value="">Toutes les images</option><option value="missing">Non publiées</option><option value="published">Publiées</option></select></label>
+        <label>Note <select id="pq-rating"><option value="">Toutes les notes</option><option value="none">Non notées</option><option value="1">Note 1</option><option value="2">Note 2</option><option value="3">Note 3</option><option value="4">Note 4</option></select></label>
+      </div>
+    </details>
+    <div class="pq-filter-footer"><label class="pq-check-inline"><input id="pq-only-selected" type="checkbox"> Afficher seulement ma sélection de l’espace actif</label>
+      <button id="pq-reset-filters" class="pq-text-button" type="button">Effacer les filtres</button></div>
+  </div>
+  <div id="pq-production-area" hidden>
+  <div class="pq-toolbar" aria-label="Sélection des prompts à générer">
+    <button id="pq-select-missing-filtered" type="button">Sélectionner les manquants</button>
+    <button id="pq-select-page" type="button" class="pq-secondary-button">Sélectionner les 12 visibles</button>
+    <button id="pq-select-all-filtered" type="button" class="pq-secondary-button">Sélectionner tous les filtrés</button>
+    <button id="pq-clear-selection" type="button" class="pq-text-button">Tout désélectionner</button>
+  </div>
+  <div class="pq-selection-banner" id="pq-selection-summary" role="status" aria-live="polite"></div>
+  <div class="pq-section-head"><div><span class="pq-step-number">2</span><h3>Choisir les grades et générer</h3></div>
+    <p>Un seul parcours, un seul jeton, une seule commande. Les résultats existants sont ignorés.</p></div>
+  <div class="pq-generation">
+    <fieldset class="pq-grade-choices" id="pq-grades"><legend>Grades du prochain lot</legend>
+      <label><input id="pq-g1" type="checkbox" value="g1" checked><span><strong>Grade 1</strong><small>Klein 4B · ~0,001 $ / image</small></span></label>
+      <label><input id="pq-g2" type="checkbox" value="g2"><span><strong>Grade 2</strong><small>Klein 9B · ~0,015 $ / image</small></span></label>
+      <label><input id="pq-g3" type="checkbox" value="g3"><span><strong>Grade 3</strong><small>FLUX.2 Pro · ~0,030 $ / image</small></span></label>
+      <label><input id="pq-g4" type="checkbox" value="g4"><span><strong>Grade 4 · Design</strong><small>Recraft V4.1 · 0,04 $ US / image</small></span></label>
+      <label><input id="pq-g5" type="checkbox" value="g5"><span><strong>Grade 5 · Prestige</strong><small>Nano Banana Pro · 1K · 0,15 $ US / image</small></span></label>
+      <label class="pq-luxe-choice"><input id="pq-g6" type="checkbox" value="g6"><span><strong>Grade 6 · LUXE</strong><small>Vidéo MiniMax H3 · 2K / 8 s · ~1,04 $ / vidéo · G3 requis</small></span></label>
+    </fieldset>
+    <div class="pq-launch-line">
+      <label id="pq-token-field"><strong>Jeton Replicate</strong><input id="pq-token" type="password" autocomplete="new-password" placeholder="Pour ce lot seulement — non enregistré" aria-label="Jeton API Replicate du comparateur Pastorale"><small>Un seul champ pour les grades 1 à 4. Le jeton est vidé au lancement.</small></label>
+      <div class="pq-launch-actions"><div id="pq-plan-preview" class="pq-plan-preview" role="status" aria-live="polite">Sélectionne des prompts pour obtenir l'estimation.</div>
+        <div class="pq-launch-buttons"><button id="pq-generate" type="button" disabled>Générer la sélection</button><button id="pq-stop" type="button" hidden>Arrêter le lot</button></div></div>
+    </div>
+  </div>
+  </div><!-- /pq-production-area -->
+  <section class="pq-publish-panel" id="pq-publish-panel" aria-labelledby="pq-publish-title">
+    <div class="pq-section-head"><div><h3 id="pq-publish-title">Approuver les images et les publier</h3></div>
+      <p>Sélectionne sur les cartes les images correctes. Publier = approbation finale; aucune dépense Replicate.</p></div>
+    <div class="pq-publish-controls">
+      <label>Grade pour la sélection rapide
+        <select id="pq-publish-grade"><option value="g1">Grade 1 · Klein 4B</option><option value="g2">Grade 2 · Klein 9B</option><option value="g3">Grade 3 · FLUX.2 Pro</option></select>
+      </label>
+      <button id="pq-publish-select-page" type="button" class="pq-secondary-button">Sélectionner les images visibles</button>
+      <button id="pq-publish-select-filtered" type="button" class="pq-secondary-button">Sélectionner toutes les images filtrées</button>
+      <button id="pq-publish-clear" type="button" class="pq-text-button">Vider la sélection</button>
+    </div>
+    <label class="pq-check-inline pq-replace-check"><input id="pq-publish-replace" type="checkbox"> Autoriser explicitement le remplacement d’images déjà publiées (avec sauvegarde)</label>
+    <div class="pq-publish-action-bar" id="pq-publish-action-bar">
+      <strong id="pq-publish-selection-summary" aria-live="polite">0 image à publier</strong>
+      <button id="pq-publish" type="button" disabled>Approuver et publier la sélection</button>
+    </div>
+    <p id="pq-publish-status" role="status" aria-live="polite">Clique « À publier » sous chaque image désirée, puis publie. Les images non choisies ne seront pas publiées.</p>
+  </section>
+  <div class="pq-results-heading"><div><h3 id="pq-results-title">Images à réviser</h3></div><p id="pq-results-description">Choisis l’image correcte dans sa carte. Les notes et préférences sont facultatives et ne publient rien.</p></div>
+  <p id="pq-progress" class="pq-progress" role="status" aria-live="polite"></p>
+  <div class="pq-pagination"><button id="pq-prev" type="button">Précédent</button><span id="pq-page-label"></span><button id="pq-next" type="button">Suivant</button></div>
+  <div id="pq-empty" class="pq-empty" hidden>Aucun prompt ne correspond aux filtres. Essaie de les effacer.</div>
+  <div class="pq-display-options" id="pq-display-options" aria-label="Choisir les colonnes affichées">
+    <span class="pq-display-heading">Colonnes visibles — affiche seulement les grades souhaités</span>
+    <div class="pq-display-checks">
+      <label><input id="pq-show-g1" type="checkbox" checked> G1 · Klein 4B</label>
+      <label><input id="pq-show-g2" type="checkbox"> G2 · Klein 9B</label>
+      <label><input id="pq-show-g3" type="checkbox"> G3 · FLUX.2 Pro</label>
+      <label><input id="pq-show-g4" type="checkbox" checked> G4 · Recraft V4.1</label>
+      <label><input id="pq-show-g5" type="checkbox" checked> G5 · Nano Banana Pro</label>
+      <label><input id="pq-show-g6" type="checkbox" checked> G6 · Vidéo H3</label>
+    </div>
+    <small>Masquer une colonne n'efface pas ses résultats et ne choisit pas de modèle à générer.</small>
+  </div>
+  <div id="pq-rows" class="pq-rows"></div>
+  <div class="pq-pagination"><button id="pq-prev-bottom" type="button">Précédent</button><span id="pq-page-label-bottom"></span><button id="pq-next-bottom" type="button">Suivant</button></div>
+  <dialog id="pq-lightbox" class="pq-lightbox"><button id="pq-lightbox-close" type="button">Fermer l’aperçu</button><img id="pq-lightbox-image" alt="Aperçu agrandi du grade sélectionné"><video id="pq-lightbox-video" controls loop muted playsinline hidden></video></dialog>
+</section><section hidden="" id="lot">
+<h2>3. Générer le lot</h2>
+<button id="plan">Préparer le plan et la galerie</button>
+<button id="view-images">Voir les images</button> <button id="open-express" type="button">⚡ Révision express</button>
+<p hidden="" id="links">
+<a download="" id="plan-link">Plan CSV</a>
+<a id="gallery-link" rel="noopener" target="_blank">Galerie du lot</a>
+<span id="comparison-links"></span>
+</p>
+<form id="generation">
+<label>Moteur
+        <select id="engine"></select>
+<small id="engine-description"></small>
+<small>Tarifs indicatifs en dollars US, pour environ 1 MP, sans taxes, références ou reprises. La facturation réelle est celle du fournisseur.</small>
+<small aria-live="polite" class="estimate" id="price-estimate"></small>
+<small aria-live="polite" id="engine-status"></small>
+</label>
+<label hidden="" id="workflow-field">Workflow de style ComfyUI (JSON au format API)
+        <input accept=".json,application/json" id="workflow" type="file"/>
+<small>Place {{PROMPT}} dans le texte positif et utilise une sortie SaveImage.</small>
+</label>
+<label class="check" id="all-themes-field">
+<input id="all-themes" type="checkbox"/> Générer tous les thèmes
+        <small>Chaque thème utilise sa propre palette. Les images manquantes s’enchaînent.</small>
+</label>
+<label class="check"><input id="comparison" type="checkbox"/> Petit essai (24 images au maximum)
+        <small>Pour comparer, chaque moteur possède désormais sa propre collection, même en dehors du mode essai.</small></label>
+<label class="check"><input id="refresh-images" type="checkbox"/> Remplacer les images non validées de CE moteur si le prompt a changé
+        <small>Attention : peut remplacer des images de la collection sélectionnée. Les autres moteurs ne sont jamais touchés.</small></label>
+<div class="row">
+<label>Nombre maximal d’images <input id="limit" min="0" required="" type="number" value="12"/>
+<small>0 traite toutes les images à générer selon les options choisies.</small></label>
+<label id="account-field">Identifiant du compte Cloudflare <input autocomplete="off" id="account" required=""/></label>
+<label id="token-field"><span id="token-label">Jeton API du fournisseur</span>
+<input autocomplete="new-password" id="token" required="" type="password"/>
+<small>Clé transmise uniquement au serveur local pour ce lot, non enregistrée.</small></label>
+</div>
+<label class="check" id="reference-mode"><input id="without-reference" type="checkbox"/> Utiliser uniquement le prompt de style</label>
+<button id="generate" type="submit">Générer</button>
+</form>
+</section><button hidden="" id="stop" type="button">Arrêter le lot</button><p aria-live="polite" id="progress"></p><section hidden="" id="review">
+<h2>4. Réviser et intégrer</h2>
+<fieldset id="collection-filters">
+<legend>Collections affichées · sélectionner les modèles à comparer</legend>
+<div aria-label="Filtres par modèle" class="engine-groups" id="collection-checkboxes"></div>
+</fieldset>
+<div class="fast-filter-panel" id="review-quick-filters" role="group" aria-label="Afficher les images selon leur validation">
+<button type="button" data-review-filter="nouvelle">● À valider seulement</button>
+<button type="button" data-review-filter="validee">✓ Validées seulement</button>
+<button type="button" data-review-filter="">Toutes les images</button>
+</div>
+<div id="review-counts" class="review-counts" role="status" aria-live="polite"></div>
+<div class="review-display-options"><label>Autres statuts : <select id="image-filter">
+<option value="">Toutes les images</option>
+<option value="nouvelle">À valider (sans approbation reconnue)</option>
+<option value="validee">Validées, à intégrer</option>
+<option value="integree">Intégrées (modèle effectivement publié)</option>
+<option value="publiee">Scènes déjà couvertes dans Ékole</option>
+</select></label>
+<label>Scènes par page : <select id="review-page-size"><option value="24">24</option><option value="50">50</option><option value="100" selected>100</option><option value="200">200</option></select></label></div>
+<p class="helper">Les statuts sont établis d'après les empreintes d'approbation reconnues par Atelier Images. Le filtre s'applique au thème et à la branche choisis.</p>
+
+<p class="helper" id="collection-help">Les modèles cochés apparaissent côte à côte pour une même scène. Les images d'origine ne sont jamais remplacées par un autre moteur.</p>
+<div class="review-actions">
+<button id="select-images">Tout sélectionner dans cette vue</button>
+<button type="button" id="select-unapproved-page">Sélectionner uniquement les non validées de cette page</button>
+<button id="reject-images">Écarter la sélection pour la refaire</button>
+<button disabled="" id="delete-images">Mettre la sélection à la corbeille</button>
+<button id="approve-images">Valider la sélection</button>
+<button id="publish-images">Intégrer dans Ekole</button>
+<button id="undo-delete" type="button" disabled>↶ Annuler dernière suppression</button>
+</div>
+<label class="check"><input id="review-auto-next" type="checkbox" checked/> Avancer automatiquement à l’image suivante après une action</label>
+<p class="helper">Mode rapide : A = valider · P = valider + intégrer · X = corbeille · J / K = image suivante / précédente · Z = annuler · R = remplacer explicitement une publication.</p>
+<div id="review-pager" class="review-pager" hidden>
+<button type="button" id="review-prev">← Page précédente</button>
+<strong id="review-page-label"></strong>
+<button type="button" id="review-next">Page suivante →</button>
+</div>
+<p id="review-status" role="status"></p>
+<div id="image-grid"></div>
+</section></div><p hidden="" id="error" role="alert"></p></div></main><div id="express-review" class="express-overlay" role="dialog" aria-modal="true" aria-labelledby="express-heading" hidden>
+  <div class="express-shell">
+    <header class="express-header">
+      <div><small>ATELIER IMAGES · ÉKOLE QUÉBEC</small><h2 id="express-heading">Révision express</h2><p>Une décision par image · aucun rechargement de galerie</p></div>
+      <button type="button" id="express-close" aria-label="Fermer la révision express">✕ Fermer</button>
+    </header>
+    <div class="express-filters">
+      <label>Portée <select id="express-scope"><option value="current">Univers sélectionné</option><option value="all">Tous les univers (4 000 scènes)</option></select></label>
+      <label>Collection <select id="express-engine"></select></label>
+      <button id="express-reload" type="button">↻ Actualiser les états</button>
+    </div>
+    <nav id="express-tabs" class="express-tabs" aria-label="Files de révision">
+      <button type="button" data-express-tab="todo" aria-pressed="true">À examiner <span>0</span></button>
+      <button type="button" data-express-tab="approved">Approuvées <span>0</span></button>
+      <button type="button" data-express-tab="published">Publiées <span>0</span></button>
+      <button type="button" data-express-tab="retry">À régénérer <span>0</span></button>
+      <button type="button" data-express-tab="conflicts">Conflits <span>0</span></button>
+    </nav>
+    <section class="express-content" aria-label="Illustration à réviser">
+      <div class="express-figure"><img id="express-image" alt="" hidden /><a id="express-image-link" target="_blank" rel="noopener" hidden>Ouvrir en pleine résolution</a></div>
+      <div class="express-sidebar">
+        <small id="express-position"></small><h3 id="express-title-line"></h3><p id="express-info"></p><strong id="express-state"></strong>
+        <details><summary>Voir le prompt</summary><p id="express-prompt"></p></details>
+        <p id="express-retry-status" hidden>Cette génération a été mise à la corbeille. Une nouvelle génération est possible dans Atelier Images. L’image publiée dans Ékole n’a pas été supprimée.</p>
+        <button id="express-deferred" type="button" hidden>Revoir les images passées</button>
+      </div>
+    </section>
+    <footer class="express-footer">
+      <div class="express-toolbar">
+        <button type="button" id="express-approve" class="express-approve">A · Approuver</button>
+        <button type="button" id="express-discard" class="express-reject">X · À refaire (corbeille)</button>
+        <button type="button" id="express-skip">→ · Passer</button>
+        <button type="button" id="express-previous">← Précédente</button>
+        <button type="button" id="express-next">J · Suivante</button>
+        <button type="button" id="express-undo">Z · Annuler suppression</button>
+        <button type="button" id="express-retry-restore" hidden>Restaurer cette image</button>
+        <button type="button" id="express-replace" hidden>Remplacer explicitement dans Ékole (ancienne version sauvegardée)</button>
+      </div>
+      <div class="express-publish"><button id="express-publish-batch" type="button">Intégrer les approuvées sans conflit</button>
+        <span>Publication par lots de 25, sans remplacement implicite.</span></div>
+      <p id="express-message" role="status" aria-live="polite"></p><pre id="express-error-details"></pre>
+    </footer>
+  </div>
+</div>
+</body></html>

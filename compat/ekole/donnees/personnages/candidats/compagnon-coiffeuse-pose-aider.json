@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-coiffeuse-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-coiffeuse",
+  "references": [
+    "role-coiffeuse"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e890cc5ee922655be8aa696dfd61a72d5ed5ae42c8123e302a9c9779388df813",
+  "produced_at": "2026-11-17T18:20:44.519643+00:00"
+}

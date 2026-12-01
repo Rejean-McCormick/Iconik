@@ -1,0 +1,13 @@
+{
+  "id": "libre-explorateur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:06.215627+00:00",
+  "prompt_sha256": "5162803d0abf970cdf2900b690bac7f5c5b44e6fe186c944d45108205bf72b7f",
+  "background_method": "local"
+}

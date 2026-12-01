@@ -1,0 +1,19 @@
+--- a/scripts/preparer-site-web-126.mjs
++++ b/scripts/preparer-site-web-126.mjs
+@@ -22,7 +22,7 @@
+ for (let i = 2; i < process.argv.length; i += 2) {
+   const option = process.argv[i];
+   const value = process.argv[i + 1];
+-  if (!option?.startsWith('--') || !value || !['--collection', '--out', '--expected-count', '--local-only', '--localizations'].includes(option)) {
++  if (!option?.startsWith('--') || !value || !['--collection', '--out', '--expected-count', '--local-only', '--localizations', '--symbols'].includes(option)) {
+     throw Error('Usage: node scripts/preparer-site-web-126.mjs [--collection PATH] [--out PATH] [--expected-count 126] [--local-only YES] [--localizations PATH]');
+   }
+   if (opts[option]) throw Error(`Option dupliquée : ${option}`);
+@@ -80,6 +80,7 @@
+ const args = [path.join(root, 'scripts', 'build-light.mjs'), '--collection', collection,
+   '--out', output, '--public', 'YES', '--revision', revision];
+ if (opts['--localizations']) args.push('--localizations',path.resolve(opts['--localizations']));
++if (opts['--symbols']) args.push('--symbols',path.resolve(opts['--symbols']));
+ if (commit) args.push('--repository', 'https://github.com/Rejean-McCormick/kristal-public', '--commit', commit);
+ console.log(`Source : ${collection}`);
+ console.log(`Collection : ${count} Kristals; Prime Bridge absent; index ${verifiedIndex.index_digest}`);

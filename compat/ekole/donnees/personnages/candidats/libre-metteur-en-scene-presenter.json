@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:57.919469+00:00",
+  "prompt_sha256": "300b7d91ae29e0476946dc85994997103eea35c45eb8caaddf225c9fa80bebd9",
+  "background_method": "local"
+}

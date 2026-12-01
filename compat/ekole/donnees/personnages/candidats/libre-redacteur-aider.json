@@ -1,0 +1,13 @@
+{
+  "id": "libre-redacteur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:28:35.366152+00:00",
+  "prompt_sha256": "f6e926f91ce4aa21d79c7a4bed403a5e736efe9fefebb63bb0b357d009086758",
+  "background_method": "local"
+}

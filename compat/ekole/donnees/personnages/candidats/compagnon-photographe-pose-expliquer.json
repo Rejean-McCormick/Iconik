@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-photographe-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-photographe",
+  "references": [
+    "role-photographe"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "fe94112cd1604f65bb55af54ba2ad508aa5d1b4fe302aa588598e996791830ee",
+  "produced_at": "2026-11-17T18:35:28.261067+00:00"
+}

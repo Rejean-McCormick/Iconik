@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:57.769344+00:00",
+  "prompt_sha256": "b36c3fed8f19ae4ecc2a52075ccdfa755de59c93311dc662c6e2dfc1adc7e19a",
+  "background_method": "local"
+}

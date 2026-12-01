@@ -1,0 +1,13 @@
+{
+  "id": "libre-chevalier-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:24.886178+00:00",
+  "prompt_sha256": "ddc4f1d46318fda3e864849c1a66b7756bf5865fabb9af7f5258e0508e9aff5d",
+  "background_method": "local"
+}

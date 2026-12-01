@@ -1,0 +1,13 @@
+{
+  "id": "role-mecanicien",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "3663a1b840894b2d0abc313d69dd5591d878233e48a7079fabaddc76d9e597f8",
+  "produced_at": "2026-11-17T01:00:14.938758+00:00"
+}

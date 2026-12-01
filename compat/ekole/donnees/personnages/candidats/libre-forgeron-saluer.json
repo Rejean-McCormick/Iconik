@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:01:42.315556+00:00",
+  "prompt_sha256": "e52c9cd4b87a0bd5d370c094db3784de9956e07758208fe3524a47e89f075468",
+  "background_method": "local"
+}

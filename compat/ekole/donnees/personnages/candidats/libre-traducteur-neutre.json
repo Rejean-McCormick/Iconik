@@ -1,0 +1,13 @@
+{
+  "id": "libre-traducteur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:53.638891+00:00",
+  "prompt_sha256": "16708499959d7c00029230c94e062696a706a57380a5c36be052c2404f705a18",
+  "background_method": "local"
+}

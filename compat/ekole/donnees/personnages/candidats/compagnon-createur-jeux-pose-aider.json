@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-createur-jeux-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-createur-jeux",
+  "references": [
+    "role-createur-jeux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "632168ac6edac8da034fcf0f972f78734f8c3dcc685a9a4d4d89018cb99caf06",
+  "produced_at": "2026-11-17T18:21:55.458576+00:00"
+}

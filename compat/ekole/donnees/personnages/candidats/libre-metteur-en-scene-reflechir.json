@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:22.452820+00:00",
+  "prompt_sha256": "c75a9359bfd1cad03a3bff08f2ea74ec13ecc6432d8cf32f762f9c27c973f722",
+  "background_method": "local"
+}

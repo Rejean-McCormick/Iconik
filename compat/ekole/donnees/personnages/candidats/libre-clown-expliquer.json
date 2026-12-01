@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:38.987290+00:00",
+  "prompt_sha256": "b80d52b09e5ace5075ef836f6bf804c3972fcf84cbdaed4fbe45332e0ca9d932",
+  "background_method": "local"
+}

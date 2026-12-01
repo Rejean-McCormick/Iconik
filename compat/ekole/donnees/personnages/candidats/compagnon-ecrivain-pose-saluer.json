@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-ecrivain-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-ecrivain",
+  "references": [
+    "role-ecrivain"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "65437b2f58b62f61876a028e9c58707def865a962be3c2fc21e3a8d3318c14e1",
+  "produced_at": "2026-11-17T18:24:06.273670+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-chevalier-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-chevalier",
+  "references": [
+    "role-chevalier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b4bc6bfd0e462b00354da9efc8d7c0dbac95330e3a4185c230642b41907f681c",
+  "produced_at": "2026-11-17T18:19:41.053285+00:00"
+}

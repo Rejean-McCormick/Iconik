@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-scientifique-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-scientifique",
+  "references": [
+    "role-scientifique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ee4889b2e43fda1f15056a64a0215f3f3400394e6f6772aecf415c9575d789e6",
+  "produced_at": "2026-11-17T18:38:02.909001+00:00"
+}

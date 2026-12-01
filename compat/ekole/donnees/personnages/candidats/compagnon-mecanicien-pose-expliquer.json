@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mecanicien-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mecanicien",
+  "references": [
+    "role-mecanicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "537e044f0ec90e91cbc7fca01f015c3f246846872c3b9b78070b97ce82a49247",
+  "produced_at": "2026-11-17T18:29:01.559914+00:00"
+}

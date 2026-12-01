@@ -1,0 +1,18 @@
+--- a/light/src/app.js
++++ b/light/src/app.js
+@@ -390,6 +390,15 @@
+ function render() {
+   const data = state.bundle; if (!data) return;
+   $('title').textContent = publicKristalTitle(data.slug,data.title);
++  const headingSymbol=document.getElementById('iconik-symbol');
++  const visualSymbol=lookup(state.slug,state.revision)?.symbol;
++  headingSymbol.hidden=true;
++  headingSymbol.removeAttribute('src');
++  if(visualSymbol && /^images\/iconik-[a-f0-9]{64}\.webp$/.test(visualSymbol.path)){
++    headingSymbol.alt=''; // decorative, title already names the concept
++    headingSymbol.onerror=()=>{headingSymbol.hidden=true;};
++    headingSymbol.src='./'+visualSymbol.path;headingSymbol.hidden=false;
++  }
+   const semantic = data.view_kind === 'derived-semantic-preview';
+   $('subtitle').textContent = isKnowledge() ? 'Explorez visuellement les liens déclarés. Les notions sans intitulé portent une désignation neutre.' : semantic ? 'Aperçu local de connaissances en cours de préparation (non publié).' : 'Explorez visuellement la structure documentaire publique. Aucun graphe sémantique n’est revendiqué.';
+   $('metric-members').textContent = Number(isKnowledge() ? readerKnowledgeSummary(data.nodes,data.edges,{localized:state.localized,requireReviewed:Boolean(state.locale)}).named : data.nodes.filter(n=>n.kind==='hosted_file').length).toLocaleString('fr-FR');

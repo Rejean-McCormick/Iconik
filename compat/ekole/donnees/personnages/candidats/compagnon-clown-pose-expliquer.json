@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-clown-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-clown",
+  "references": [
+    "role-clown"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "03a1637081822fbcdd91c2e57f5f3e5d4a2dfb38ae1bbbf064a629671f8be348",
+  "produced_at": "2026-11-17T18:20:04.609395+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:29.616815+00:00",
+  "prompt_sha256": "d371da7a269f41f65d1e9960b30e9d88b1b946206e05684d7c28f1c3850c5214",
+  "background_method": "local"
+}

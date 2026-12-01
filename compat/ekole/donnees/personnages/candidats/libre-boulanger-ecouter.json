@@ -1,0 +1,13 @@
+{
+  "id": "libre-boulanger-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:53:05.483354+00:00",
+  "prompt_sha256": "b2903af6f71e3bc0db96f212da976d44007ad170138f5a2c6df677dca9bd2cc9",
+  "background_method": "local"
+}

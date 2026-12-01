@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-comptable-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-comptable",
+  "references": [
+    "role-comptable"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "2c7a01addae61ba4cb99b5dba6bd17e2834e697ff6e7b04b9b0d82b299182d96",
+  "produced_at": "2026-11-17T18:21:36.641808+00:00"
+}

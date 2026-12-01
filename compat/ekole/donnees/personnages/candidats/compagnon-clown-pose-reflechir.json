@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-clown-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-clown",
+  "references": [
+    "role-clown"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b08638a3a30c29a879635975b52b667ab3e0905128f14f16edc9085ed1073f54",
+  "produced_at": "2026-11-17T18:20:19.355414+00:00"
+}

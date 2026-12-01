@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-redacteur-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-redacteur",
+  "references": [
+    "role-redacteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b2a2f9668f1ffda9d3d498a76318b515780fa60abd2c24cae5ee56982cab3034",
+  "produced_at": "2026-11-17T18:36:55.800648+00:00"
+}

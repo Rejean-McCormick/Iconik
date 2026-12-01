@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:53.861173+00:00",
+  "prompt_sha256": "86421a3d7e421449bd8b0fdb717330baf4461028154851077aa329be0106e838",
+  "background_method": "local"
+}

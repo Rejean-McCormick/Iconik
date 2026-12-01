@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-veterinaire-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-veterinaire",
+  "references": [
+    "role-veterinaire"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d676ff5ceeafa42829016cdb55086fbf9df916eb56aacba642d8e59534290a34",
+  "produced_at": "2026-11-17T18:43:08.102223+00:00"
+}

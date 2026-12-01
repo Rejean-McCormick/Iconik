@@ -1,0 +1,13 @@
+{
+  "id": "libre-fermier-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:58.541255+00:00",
+  "prompt_sha256": "4707e72fcbd8cc56e93dc2e69b9db83e632ad7c8d9611477ef6fdf2e5d1da39e",
+  "background_method": "local"
+}

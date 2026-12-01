@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:34.665957+00:00",
+  "prompt_sha256": "8e413c86e105a7d0800492649cea88ba3db9d3d08f39e99786687997873e4594",
+  "background_method": "local"
+}

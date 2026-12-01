@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mecanicien-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mecanicien",
+  "references": [
+    "role-mecanicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c48c2c10ab012b807c650ca8d0570941a01f7b188f8f56ca1d33835494035771",
+  "produced_at": "2026-11-17T18:29:23.175989+00:00"
+}

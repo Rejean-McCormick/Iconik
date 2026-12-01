@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:26.716769+00:00",
+  "prompt_sha256": "239f9ba0c287ac2a0438a4d74ec84ca92aa03c8feb60384e3bc71a75814797ec",
+  "background_method": "local"
+}

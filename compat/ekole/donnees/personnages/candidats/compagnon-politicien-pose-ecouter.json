@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-politicien-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-politicien",
+  "references": [
+    "role-politicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "410855dea404620ff8b8d298575a9a6745baa926cbfc28bcb24bfc09cc186fe6",
+  "produced_at": "2026-11-17T18:36:25.856145+00:00"
+}

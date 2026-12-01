@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-inventeur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-inventeur",
+  "references": [
+    "role-inventeur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f90c92518747b87a8f5c6f36d8ecb101009362e65bde361134977239fed41bec",
+  "produced_at": "2026-11-17T18:27:16.000040+00:00"
+}

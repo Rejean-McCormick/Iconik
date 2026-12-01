@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-politicien-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-politicien",
+  "references": [
+    "role-politicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "537a398fc08bec092ef9b26800da921b01c6493dd8ee8597c29ff9ba4d468e50",
+  "produced_at": "2026-11-17T18:36:00.164253+00:00"
+}

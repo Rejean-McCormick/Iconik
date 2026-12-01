@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mecanicien-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mecanicien",
+  "references": [
+    "role-mecanicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "1b4b10681a7b86565820a7a11c2f2dce3856488bdfe948c093575d5fd6db2134",
+  "produced_at": "2026-11-17T18:29:27.832573+00:00"
+}

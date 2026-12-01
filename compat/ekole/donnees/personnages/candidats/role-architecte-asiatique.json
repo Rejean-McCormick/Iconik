@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-asiatique",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "de8c03f0b59ae28dfd8831243b9eed089d10d0a985f8d460a49034a24bc6f0c9",
+  "produced_at": "2026-11-17T17:50:06.329139+00:00"
+}

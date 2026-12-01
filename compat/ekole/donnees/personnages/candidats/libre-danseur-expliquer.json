@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:05:47.368423+00:00",
+  "prompt_sha256": "9e9697519f6cccf65c83667af9ec9ea330bdba252a1a4b0f4cca5a8c362e0267",
+  "background_method": "local"
+}

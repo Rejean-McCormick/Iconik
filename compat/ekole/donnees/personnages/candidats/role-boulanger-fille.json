@@ -1,0 +1,13 @@
+{
+  "id": "role-boulanger-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "935bf7b89969a3e6f881abd276a86dbeb219b4bbfb2c55f4ac6f07fbed27e38b",
+  "produced_at": "2026-11-17T00:08:28.332973+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-forgeron-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-forgeron",
+  "references": [
+    "role-forgeron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "09ccfc2112f8dfea5086e6ee48cee02720fd0b7cabbc34e607d1096f1f349812",
+  "produced_at": "2026-11-17T18:26:56.376134+00:00"
+}

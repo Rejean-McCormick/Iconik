@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-createur-jeux-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-createur-jeux",
+  "references": [
+    "role-createur-jeux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "83b5caa1f2ecb831245a2f5ef66a8586863fa6b03d4153171094a705c9dac58b",
+  "produced_at": "2026-11-17T18:21:46.024358+00:00"
+}

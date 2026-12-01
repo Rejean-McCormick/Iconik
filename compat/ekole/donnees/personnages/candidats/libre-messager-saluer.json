@@ -1,0 +1,13 @@
+{
+  "id": "libre-messager-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:15:33.175519+00:00",
+  "prompt_sha256": "5816b724223e00c54ffec7c586bf47d443625ef33f849dea98edc5ff57da0929",
+  "background_method": "local"
+}

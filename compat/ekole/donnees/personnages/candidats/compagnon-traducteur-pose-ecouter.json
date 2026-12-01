@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-traducteur-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-traducteur",
+  "references": [
+    "role-traducteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "93f60360f98d0e8ed292101c09490cb1c40946129deff67c24fe653f992d5962",
+  "produced_at": "2026-11-17T18:39:27.246711+00:00"
+}

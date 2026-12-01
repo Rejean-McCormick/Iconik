@@ -1,0 +1,13 @@
+{
+  "id": "libre-dresseur-animaux-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:14:48.159313+00:00",
+  "prompt_sha256": "1789225c43735f2135928666b45e72038124ec82b0ae67f835b316b4ba124e14",
+  "background_method": "local"
+}

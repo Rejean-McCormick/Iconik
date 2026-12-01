@@ -1,0 +1,13 @@
+{
+  "id": "libre-origamiste-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:53:47.290072+00:00",
+  "prompt_sha256": "96489d820f446d004f25248f34b07975fa44975a5a21f59d4f53949627ebcb09",
+  "background_method": "local"
+}

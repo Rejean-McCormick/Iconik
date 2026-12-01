@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:25.691060+00:00",
+  "prompt_sha256": "83fc8827137ccc9b70028ae552080bbb7d137d7259ab6dacc6fe858688ece0a7",
+  "background_method": "local"
+}

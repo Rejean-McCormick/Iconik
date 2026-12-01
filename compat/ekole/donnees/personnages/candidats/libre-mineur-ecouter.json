@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:32.531753+00:00",
+  "prompt_sha256": "5fcf81267100502698d5fed27eeb58ece6f1dd1634d96b3dc3235df4ffdfbd9f",
+  "background_method": "local"
+}

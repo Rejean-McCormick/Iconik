@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-astronaute-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-astronaute",
+  "references": [
+    "role-astronaute"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3bb447eb50878bd734d8fd59f55236650f8bebe1a4cb7e55a63ffdd1f46ba778",
+  "produced_at": "2026-11-17T18:18:00.365671+00:00"
+}

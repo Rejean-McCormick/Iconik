@@ -1,0 +1,13 @@
+{
+  "id": "libre-fermier-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:01:10.124031+00:00",
+  "prompt_sha256": "bc9420a47d50afd73d4151baab4be1b24818ea97ce686f1bbca606e502b6e1df",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-architecte-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:51:46.565038+00:00",
+  "prompt_sha256": "2c5917d62f0cf66663958bfec6214f65bace45764d6393d4889ef6393c847e3f",
+  "background_method": "local"
+}

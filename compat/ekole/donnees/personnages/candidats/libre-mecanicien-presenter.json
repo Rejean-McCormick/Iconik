@@ -1,0 +1,13 @@
+{
+  "id": "libre-mecanicien-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:48.863150+00:00",
+  "prompt_sha256": "0ffac2b3fbfea76341ccb7133aab26a0875f10f09879e38e91b27523494ef1d1",
+  "background_method": "local"
+}

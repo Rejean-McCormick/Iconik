@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-chevalier-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-chevalier",
+  "references": [
+    "role-chevalier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "bc063e6863735a71f9a15df5df37e80be6020a9717f2e94717531746f06e2320",
+  "produced_at": "2026-11-17T18:19:27.170486+00:00"
+}

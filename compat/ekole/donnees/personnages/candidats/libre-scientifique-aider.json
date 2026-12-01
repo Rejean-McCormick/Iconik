@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:47.607447+00:00",
+  "prompt_sha256": "1787c08b9ca6580c16938ffc5ec576686e624f906b28e55230c8915b4e0ac2a2",
+  "background_method": "local"
+}

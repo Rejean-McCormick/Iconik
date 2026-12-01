@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-coiffeuse-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-coiffeuse",
+  "references": [
+    "role-coiffeuse"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f792afbf35d52e0ad230a72e43fa89e8af44b4ca60bbe081c3f7629eada9adca",
+  "produced_at": "2026-11-17T18:21:00.421116+00:00"
+}

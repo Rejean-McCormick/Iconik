@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:50:34.771782+00:00",
+  "prompt_sha256": "9a5ff5b482eb07e43bb61ef6002c0c51dfe1c582bc4c51c28506b6a129a1e115",
+  "background_method": "local"
+}

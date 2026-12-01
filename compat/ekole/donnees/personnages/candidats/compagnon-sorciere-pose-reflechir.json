@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-sorciere-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-sorciere",
+  "references": [
+    "role-sorciere"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c3b068615e2a8e0502b3c0bebba354b23b3a585acd7db48d3bbb0e7060cb62ac",
+  "produced_at": "2026-11-17T18:38:44.899237+00:00"
+}

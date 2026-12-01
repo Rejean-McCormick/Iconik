@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-ecrivain-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-ecrivain",
+  "references": [
+    "role-ecrivain"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "304135726ee4c119075481e942b2a905eb52141d88f323cbc85d57685251c66f",
+  "produced_at": "2026-11-17T18:24:20.513878+00:00"
+}

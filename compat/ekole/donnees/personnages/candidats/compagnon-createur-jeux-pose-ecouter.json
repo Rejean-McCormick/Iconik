@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-createur-jeux-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-createur-jeux",
+  "references": [
+    "role-createur-jeux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "46f2eb64822a6cafe1ab391c16151997dab58e5b01d0c653452eb019cebbe92c",
+  "produced_at": "2026-11-17T18:22:10.676145+00:00"
+}

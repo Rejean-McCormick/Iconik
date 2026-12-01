@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:03:15.725292+00:00",
+  "prompt_sha256": "f5d6b6d14efd0574c8f9cedf2a457b5782d1551596302caec859cbc4847ce0c5",
+  "background_method": "local"
+}

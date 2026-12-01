@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:53:14.249089+00:00",
+  "prompt_sha256": "7b1a09a907ff327bf3b2573c13108c45cfd8222624e571948d8379608b17b1a5",
+  "background_method": "local"
+}

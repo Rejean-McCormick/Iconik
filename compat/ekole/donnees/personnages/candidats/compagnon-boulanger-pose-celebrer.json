@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-boulanger-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-boulanger",
+  "references": [
+    "role-boulanger"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ac2a4a40c1d27bba6c1f50ea4e2443b383ffe471ebfa2b1f55190fb6ecb6b0ff",
+  "produced_at": "2026-11-17T18:18:32.317312+00:00"
+}

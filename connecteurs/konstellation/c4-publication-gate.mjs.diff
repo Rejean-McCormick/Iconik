@@ -1,0 +1,27 @@
+--- a/scripts/c4-publication-gate.mjs
++++ b/scripts/c4-publication-gate.mjs
+@@ -75,6 +75,15 @@
+         reject('READING_INVALID','Unqualified public reading projection malformed.');
+     }
+     allowed.add(entry.path);
++    if(entry.symbol!==undefined){
++      const s=entry.symbol, m=/^images\/iconik-([a-f0-9]{64})\.webp$/.exec(s?.path||'');
++      if(!m||s.sha256!=='sha256:'+m[1]||!Number.isSafeInteger(s.bytes)||s.bytes<1||s.bytes>1024*1024)reject('ICONIK_INVALID','Invalid approved visual descriptor.');
++      const file=path.join(root,s.path);
++      if(!fs.existsSync(file))reject('ICONIK_MISSING','Approved image missing.');
++      const data=fs.readFileSync(file);
++      if(data.length!==s.bytes||sha(data)!==m[1]||data.toString('ascii',0,4)!=='RIFF'||data.toString('ascii',8,12)!=='WEBP')reject('ICONIK_TAMPERED','Approved image integrity failed.');
++      allowed.add(s.path);
++    }
+     const localized=entry.localizations||{};
+     if(!localized||typeof localized!=='object'||Array.isArray(localized)||Object.keys(localized).length>64)
+       reject('LOCALES_INVALID','Invalid localization descriptors.');
+@@ -114,7 +123,7 @@
+   const assetHashesOK = pin.site_assets_sha256 && [...fixed].filter((file)=>file!=='data/catalog.json')
+     .every((file)=>typeof pin.site_assets_sha256[file]==='string' &&
+       sha(fs.readFileSync(path.join(root,file)))===pin.site_assets_sha256[file]);
+-  const demo = Boolean(assetHashesOK) && !fileList.some(file=>optionalLocal.has(file)) && catalog.entries.length===1 && entry.slug===pin.slug && entry.revision===pin.revision &&
++  const demo = !catalog.entries.some(e=>e.symbol!==undefined) && Boolean(assetHashesOK) && !fileList.some(file=>optionalLocal.has(file)) && catalog.entries.length===1 && entry.slug===pin.slug && entry.revision===pin.revision &&
+     entry.state_ref===pin.state_ref && b.state_ref===pin.state_ref && b.view_kind==='derived-hosting-navigation' &&
+     b.source===null && !own(entry,'mode') && sha(catalogBytes)===pin.catalog_sha256 &&
+     sha(fs.readFileSync(entryFile))===pin.bundle_sha256;

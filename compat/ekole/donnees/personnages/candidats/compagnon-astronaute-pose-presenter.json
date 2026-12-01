@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-astronaute-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-astronaute",
+  "references": [
+    "role-astronaute"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "cd919fef6b4f64b2c11c66134d21685798d8386cc5d33f5d4458a53e14229b86",
+  "produced_at": "2026-11-17T18:18:10.576648+00:00"
+}

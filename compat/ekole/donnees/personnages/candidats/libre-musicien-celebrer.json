@@ -1,0 +1,13 @@
+{
+  "id": "libre-musicien-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:01.014035+00:00",
+  "prompt_sha256": "e5e1b1704d384d03a69433d0341b9d312f1f765863a85542acdd5c11cd460f7e",
+  "background_method": "local"
+}

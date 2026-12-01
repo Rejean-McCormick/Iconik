@@ -1,0 +1,13 @@
+{
+  "id": "libre-dresseur-animaux-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:53:06.917849+00:00",
+  "prompt_sha256": "22bc7122a2735c637adbc18066e63de3d4c7d46570316b6414afd0e266fd19ac",
+  "background_method": "local"
+}

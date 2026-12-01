@@ -1,0 +1,13 @@
+{
+  "id": "libre-origamiste-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:09.647750+00:00",
+  "prompt_sha256": "a71476a11f3fda866e27e2b77bbd65e169d90771147b201b0295e5124fc399ec",
+  "background_method": "local"
+}

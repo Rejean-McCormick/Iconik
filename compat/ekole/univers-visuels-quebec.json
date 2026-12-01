@@ -1,0 +1,596 @@
+{
+  "jardinage": {
+    "univers": "Cultiver ensemble et suivre la vie d’un jardin de quartier",
+    "lieux": {
+      "langues": [
+        "Au kiosque d’échange de semences, entre les paniers.",
+        "Sur un banc du quartier près d’un massif de fleurs.",
+        "Dans la serre pendant les préparatifs du printemps.",
+        "À une table de dégustation de la récolte, sur la place.",
+        "Au verger, près du point de rassemblement."
+      ],
+      "arts": [
+        "À la fête des récoltes, sur une aire dégagée de la place.",
+        "Devant la serre, près des plants à repiquer.",
+        "Dans la cour des bénévoles où sèchent les herbes.",
+        "Entre les treillis du jardin collectif, sur le passage plat.",
+        "Sous l’abri de l’échange de semences."
+      ],
+      "ma": [
+        "À une table de l’échange de semences.",
+        "Au kiosque de distribution de la récolte.",
+        "Sous l’abri du verger, près des cagettes.",
+        "À un poste de repiquage dans la serre.",
+        "Dans la cour où les bénévoles préparent l’arrosage."
+      ],
+      "st": [
+        "Au verger, à une table près des arbres fruitiers.",
+        "À la serre, sur la table d’observation des semis.",
+        "Près du composteur fermé du jardin, à une table stable.",
+        "Au bord des fleurs du jardin où passent les pollinisateurs.",
+        "Dans la cour du jardin, près du récupérateur d’eau."
+      ],
+      "societe": [
+        "Au kiosque où les bénévoles partagent la récolte.",
+        "Sur le pas du local qui accueille les nouveaux jardiniers.",
+        "À une halte du verger collectif.",
+        "Sur la place où le quartier échange ses semences.",
+        "À l’entrée du jardin collectif."
+      ],
+      "eps": [
+        "Sur la place dégagée de la fête des récoltes.",
+        "Sur le chemin large qui longe le verger.",
+        "Sur la cour plane des bénévoles, à distance des outils.",
+        "Sur une aire libre au bout du jardin.",
+        "Sur le parvis du local des jardiniers, hors du passage."
+      ],
+      "ap": [
+        "À une table du verger, quelques feuilles et écorces en coupelles.",
+        "Au kiosque des récoltes, près de paniers de légumes.",
+        "À une table de création devant la serre.",
+        "Dans le local des bénévoles, près des sachets de semences."
+      ],
+      "mu": [
+        "À la fête des récoltes, sur une estrade basse au bord de la place.",
+        "Au verger, sous un abri où les bénévoles font une pause.",
+        "Près de la serre, dans un coin dégagé du jardin.",
+        "À l’ombre des treillis, près des bancs."
+      ]
+    }
+  },
+  "jazz": {
+    "univers": "Un quartier crée, répète et partage un festival de musique",
+    "lieux": {
+      "langues": [
+        "Sur le trajet du festival, à l’abri d’un arrêt d’autobus.",
+        "À un banc de la rue piétonne où arrivent les musiciens.",
+        "Dans la loge, entre les étuis fermés.",
+        "Au pavillon d’accueil avant l’ouverture.",
+        "Dans la cour où l’équipe prend sa pause après le concert."
+      ],
+      "arts": [
+        "Sur le parvis où une parade du festival se prépare.",
+        "Dans la salle de répétition avant le concert.",
+        "Sur une estrade basse de la rue piétonne.",
+        "Dans la cour que les bénévoles décorent pour la fête.",
+        "Au pavillon d’accueil, sur une aire libre."
+      ],
+      "ma": [
+        "Au point d’accueil, près des places assises qu’on prépare.",
+        "À une table où les bénévoles distribuent du matériel de parade.",
+        "Dans la cour où les sièges sont rangés.",
+        "À une table de la loge, près des accessoires fermés.",
+        "Au stand de rangement du festival."
+      ],
+      "st": [
+        "Sous le pavillon de démonstration sonore.",
+        "Dans la cour où l’équipe monte les panneaux acoustiques.",
+        "À une table de répétition, avant la balance du son.",
+        "Dans la loge où les instruments sont entretenus.",
+        "Au point de prêt, à une table dégagée."
+      ],
+      "societe": [
+        "Dans la rue rendue piétonne pour le festival.",
+        "Près de l’arrêt où arrivent les visiteurs.",
+        "À une table de bénévoles de la fête de quartier.",
+        "Dans l’espace où s’installent les spectateurs.",
+        "Dans la cour après le dernier concert."
+      ],
+      "eps": [
+        "Sur l’aire dégagée d’où part la parade du festival.",
+        "Dans la cour voisine, à distance des instruments.",
+        "Sur le parvis piéton du festival, hors des files.",
+        "Dans la salle polyvalente avant le concert.",
+        "Sur un chemin plat derrière le pavillon des bénévoles."
+      ],
+      "ap": [
+        "Au stand de fabrication d’accessoires de parade.",
+        "À une table de la loge près des étuis d’instruments.",
+        "Sous le pavillon d’accueil de la rue piétonne.",
+        "Sur une table dans la cour des bénévoles."
+      ],
+      "mu": [
+        "Au coin de la rue piétonne où joue un petit ensemble.",
+        "Dans la salle de répétition, avant l’arrivée du public.",
+        "Sur la petite estrade de la fête de quartier.",
+        "Dans la cour où les musiciens essaient leurs instruments.",
+        "Sous un abri où des enfants écoutent une répétition."
+      ]
+    }
+  },
+  "camping": {
+    "univers": "Voyage en plein air, vie au camp et découverte du lac et de la forêt",
+    "lieux": {
+      "langues": [
+        "Dans une voiture arrêtée à une halte sur la route, près de la glacière.",
+        "À une table de la plage du lac, en retrait de l’eau.",
+        "Sous le porche d’un refuge pendant une averse.",
+        "Sur un banc à la lisière, à l’écart d’un écureuil qui traverse.",
+        "Près des casiers de prêt des gilets de flottaison.",
+        "À une table de pique-nique au retour d’une cueillette encadrée."
+      ],
+      "arts": [
+        "Sur l’aire de la halte forestière, près des sacs du voyage.",
+        "Sur un replat de la plage, en retrait de la zone de baignade.",
+        "Sous le porche du refuge où le groupe attend l’éclaircie.",
+        "Sur l’aire commune, près du matériel de montage rangé.",
+        "Dans la clairière au retour d’une promenade d’observation."
+      ],
+      "ma": [
+        "À une table de la halte routière, près de la glacière.",
+        "Au prêt de matériel de baignade, près des paniers de gilets.",
+        "Au refuge où le groupe prépare son dîner.",
+        "Sur une aire de montage, près des arceaux et de la toile repliée.",
+        "À une table de la halte des cueilleurs, près de petites barquettes.",
+        "Près du rangement des sacs de couchage."
+      ],
+      "st": [
+        "Sur la terrasse sèche au-dessus du lac.",
+        "À une table près de la lisière où le groupe observe des traces d’animaux.",
+        "Sous le porche du refuge, près d’une raquette à moustiquaire posée à plat pour observation.",
+        "Dans une clairière où les adultes préparent une aire de montage.",
+        "À une table du pavillon où les enfants examinent des fruits cueillis avec un adulte.",
+        "Sur l’aire de pique-nique après une averse."
+      ],
+      "societe": [
+        "Au départ du voyage, près du véhicule stationné et des sacs.",
+        "Au poste surveillé de la plage du lac.",
+        "Sur le porche du refuge, près de la réserve commune.",
+        "À une halte sur un sentier où passent des animaux.",
+        "Sur l’aire où les groupes choisissent où installer leur matériel."
+      ],
+      "eps": [
+        "Sur une aire plate à la halte de la route, loin des voitures.",
+        "Sur une zone de jeu de la plage, en retrait de l’eau.",
+        "Au départ d’un sentier large en forêt.",
+        "Sur le replat de la clairière, loin du matériel de montage.",
+        "Sur l’aire libre du refuge, à distance de l’entrée."
+      ],
+      "ap": [
+        "À une table de la halte boisée où le groupe fait une pause.",
+        "À une table au-dessus de la plage, près d’un panier de serviettes.",
+        "Sous le porche du refuge, près de quelques fruits cueillis avec un adulte.",
+        "À une table du pavillon forestier après la promenade."
+      ],
+      "mu": [
+        "Sur des bancs en haut de la plage du lac.",
+        "Sous le porche du refuge pendant une averse.",
+        "Dans une clairière où le groupe s’arrête pour écouter les oiseaux.",
+        "À l’aire de pique-nique après le retour de la baignade."
+      ]
+    }
+  },
+  "velo": {
+    "univers": "Remettre le vélo de Mathilde en état, apprendre à circuler et explorer le quartier",
+    "lieux": {
+      "langues": [
+        "Sur un banc près du départ de la piste cyclable.",
+        "Devant la maison de Mathilde, avec les vélos stationnés.",
+        "Au point d’accueil d’une fête du vélo.",
+        "À un arrêt de repos du parcours du quartier.",
+        "Sous l’abri du local où se prêtent les casques."
+      ],
+      "arts": [
+        "Sur le parvis de la fête du vélo, du côté des spectateurs.",
+        "Sur une aire dégagée au point de départ de la piste.",
+        "Dans la cour du local vélo, hors du rangement des outils.",
+        "Sur la place de quartier après une sortie.",
+        "Dans le local fermé où les bénévoles rangent les casques."
+      ],
+      "ma": [
+        "Au comptoir du prêt des casques.",
+        "À une table du parc, près de la halte cycliste.",
+        "À une table de préparation des trousses avant la sortie.",
+        "Près du rangement de la fête du vélo.",
+        "Sur une table du local de réparation."
+      ],
+      "st": [
+        "Sous l’abri de la piste d’entraînement, à un poste d’essai.",
+        "Dans la cour du local, près d’une rampe de démonstration.",
+        "À un établi où un vélo est immobilisé sur un pied.",
+        "Sur une table de la halte cycliste, à l’écart du passage.",
+        "À une table du kiosque de la fête du vélo."
+      ],
+      "societe": [
+        "À la halte où se retrouvent les cyclistes et les promeneurs.",
+        "Au local de prêt des vélos du quartier.",
+        "Au carrefour vu depuis l’aire piétonne du parc.",
+        "Au pavillon d’accueil de la fête du vélo.",
+        "À une table où les habitants préparent une sortie."
+      ],
+      "eps": [
+        "Sur la piste d’entraînement fermée à la circulation.",
+        "Sur une aire plate du parc près du parcours cycliste.",
+        "Dans la cour du local vélo, loin des outils.",
+        "À une halte où le groupe s’exerce à pied.",
+        "Au départ du parcours, dans l’espace réservé aux exercices."
+      ],
+      "ap": [
+        "À l’atelier d’accessoires de la fête du vélo.",
+        "Sur une table du local vélo, près de vieux réflecteurs.",
+        "À une table du parc près du point de rendez-vous des cyclistes.",
+        "Dans le local de prêt des casques, à une table d’activité."
+      ],
+      "mu": [
+        "Sur le parvis de la fête du vélo.",
+        "À la halte où les vélos sont rangés contre un support.",
+        "Sous l’abri du départ du parcours cyclable.",
+        "Dans la cour du local, loin du passage des vélos."
+      ]
+    }
+  },
+  "cuisine": {
+    "univers": "Organiser un goûter, préparer le matériel et accueillir le voisinage",
+    "lieux": {
+      "langues": [
+        "Au marché où l’équipe choisit les ingrédients du goûter.",
+        "Au jardin où on a récolté les fruits.",
+        "Sur une terrasse avant le repas du voisinage.",
+        "Au coin accueil de la fête du goûter.",
+        "Au local où l’équipe range les livraisons."
+      ],
+      "arts": [
+        "Sur la place où le goûter ouvre au voisinage.",
+        "Dans la cour derrière la cuisine, sur une aire dégagée.",
+        "Au kiosque du marché où arrivent les paniers.",
+        "Sous l’auvent de la terrasse après le service.",
+        "Au pavillon où les bénévoles préparent l’accueil."
+      ],
+      "ma": [
+        "Au marché, à une table de récolte.",
+        "Au poste de préparation des portions froides.",
+        "À la table du pique-nique du voisinage.",
+        "À la réserve où arrivent les paniers de provisions.",
+        "Au point de distribution des plats vides."
+      ],
+      "st": [
+        "À une table du jardin où l’on examine des fruits.",
+        "Au comptoir froid de la cuisine, sur une surface stable.",
+        "À la station de tri des emballages après le goûter.",
+        "Sur la terrasse, à une table d’essai loin du service.",
+        "Dans la cour près des paniers et cagettes."
+      ],
+      "societe": [
+        "Au kiosque où les producteurs apportent les ingrédients.",
+        "À l’accueil du repas de quartier.",
+        "À une table où les bénévoles planifient le partage.",
+        "À la terrasse où les voisins s’installent.",
+        "Au poste de collecte après le goûter."
+      ],
+      "eps": [
+        "Sur la cour du centre où se prépare le goûter, loin des livreurs.",
+        "Sur l’aire dégagée du jardin de récolte.",
+        "Sur la place du quartier après le rangement.",
+        "Devant le pavillon des bénévoles, sur un passage fermé à la circulation.",
+        "À la halte de pique-nique, à distance du service."
+      ],
+      "ap": [
+        "À une table d’activité du goûter, loin des surfaces de préparation des aliments.",
+        "Sous l’auvent du marché, à la table de création du kiosque.",
+        "Au jardin, à une table d’observation des fruits.",
+        "Sur la terrasse du centre communautaire avant l’arrivée des invités."
+      ],
+      "mu": [
+        "Sur l’aire de la fête près du jardin de récolte.",
+        "Dans la cour après le service du goûter.",
+        "Au pavillon du quartier, à distance du comptoir.",
+        "Sur la terrasse des bénévoles où les voisins se retrouvent."
+      ]
+    }
+  },
+  "grenier": {
+    "univers": "Retrouver des objets de famille et faire circuler leurs souvenirs",
+    "lieux": {
+      "langues": [
+        "À la table de famille où l’on retrouve d’anciens albums.",
+        "Sur le perron avec une boîte sortie du grenier.",
+        "Au kiosque du vide-grenier du quartier.",
+        "Sur le palier près d’une malle entrouverte.",
+        "Dans le salon où un adulte raconte l’origine d’un souvenir."
+      ],
+      "arts": [
+        "Dans la cour, près de la petite exposition des souvenirs.",
+        "Au salon, sur l’aire libérée devant les albums.",
+        "Près du kiosque du vide-grenier, hors du passage.",
+        "Sur le perron où la famille trie quelques accessoires.",
+        "Sous l’auvent, avec une boîte de jeux anciens sur le côté."
+      ],
+      "ma": [
+        "Sous la lucarne, à une table de tri.",
+        "À une table du vide-grenier, près des boîtes de rangement.",
+        "Dans la remise, à côté des caisses descendues du grenier.",
+        "Dans le salon avant l’exposition familiale.",
+        "Sur la table du perron où sont répartis les objets à donner."
+      ],
+      "st": [
+        "Dans la cour à la table de nettoyage des objets.",
+        "Sous l’auvent où l’on démonte de vieux objets.",
+        "À une table du salon, près d’une caisse d’échantillons.",
+        "Sur le palier, à une surface stable à distance de l’escalier.",
+        "Dans la remise où l’on compare anciens outils et objets actuels."
+      ],
+      "societe": [
+        "Au salon, près de l’exposition d’albums familiaux.",
+        "Au vide-grenier où le voisinage vient échanger des objets.",
+        "Au perron où l’on décide quoi garder ou donner.",
+        "Dans la cour où un adulte présente les souvenirs retrouvés.",
+        "Sur le palier où l’on prépare les boîtes à transmettre."
+      ],
+      "eps": [
+        "Dans la cour, près d’une caisse de jeux anciens.",
+        "Sur l’aire plate du jardin derrière la maison.",
+        "Sur une aire dégagée près du vide-grenier, hors du passage.",
+        "Au terrain de jeux du quartier où la famille a apporté de vieux jeux.",
+        "Dans la cour après avoir rangé les caisses."
+      ],
+      "ap": [
+        "À une table près de la lucarne du grenier.",
+        "Dans le salon, près des tissus et papiers retrouvés.",
+        "Au kiosque de restauration des objets du vide-grenier.",
+        "Dans la cour, sur une table à côté des souvenirs triés."
+      ],
+      "mu": [
+        "Dans la cour où l’on retrouve des jeux sonores anciens.",
+        "Sur le perron, près d’un petit instrument ressorti du grenier.",
+        "Au salon où la famille accueille les visiteurs de l’exposition.",
+        "Au kiosque du vide-grenier où l’on présente quelques jouets sonores."
+      ]
+    }
+  },
+  "riviere": {
+    "univers": "Découvrir la rivière du quartier, ses usages et les milieux qui l’entourent",
+    "lieux": {
+      "langues": [
+        "Sur le banc du sentier riverain.",
+        "À la halte du pont piétonnier, en retrait de la berge.",
+        "Sous l’abri d’écoute des oiseaux.",
+        "À une table du pavillon après une promenade.",
+        "Sur le parvis du parc où part l’équipe de nettoyage."
+      ],
+      "arts": [
+        "Sur l’aire de la fête du parc riverain.",
+        "Sous l’abri près du pont piétonnier.",
+        "Sur la terrasse du pavillon où la rivière apparaît au loin.",
+        "Sur la place du quartier d’où part la promenade de la rive.",
+        "Près du poste d’observation des oiseaux, sur une aire dégagée."
+      ],
+      "ma": [
+        "Au poste de classement du pavillon.",
+        "À une table près de la passerelle, en retrait de l’eau.",
+        "À une halte du sentier où le groupe compte ses relevés.",
+        "Sur l’aire d’accueil de la promenade riveraine.",
+        "Au kiosque de préparation du nettoyage de la rive."
+      ],
+      "st": [
+        "Sur une plateforme stable qui surplombe la rive.",
+        "Au pavillon d’observation des oiseaux.",
+        "À une table du pont piétonnier, hors du passage.",
+        "Au poste d’étude des sols, à distance de l’eau.",
+        "Sur la terrasse après une averse sur le parc riverain."
+      ],
+      "societe": [
+        "À la table d’accueil du nettoyage de la rive.",
+        "À une halte du sentier près de la passerelle.",
+        "Au pavillon où l’on compare les accès au parc.",
+        "Sur le parvis du parc, au départ de la promenade.",
+        "À l’abri où les visiteurs observent les oiseaux."
+      ],
+      "eps": [
+        "Sur la place plate du parc riverain, à distance de l’eau.",
+        "Sur une piste d’exercice qui longe la rivière en retrait.",
+        "À l’aire sportive près du pavillon.",
+        "Sur la partie dégagée du parvis, hors du passage des promeneurs.",
+        "Au départ du sentier du parc, sur une aire balisée."
+      ],
+      "ap": [
+        "À la table du pavillon face aux roseaux.",
+        "Sous l’abri du pont piétonnier, à une table d’activité.",
+        "Au point d’accueil de la promenade du parc riverain.",
+        "Au kiosque de terrain, près d’échantillons déjà préparés."
+      ],
+      "mu": [
+        "À l’abri d’écoute des oiseaux, à distance de l’eau.",
+        "Sous le pavillon qui donne sur le cours d’eau.",
+        "Sur l’aire de la fête du parc, loin de la berge.",
+        "Sur la terrasse du parc, au retour de la promenade."
+      ]
+    }
+  },
+  "espace": {
+    "univers": "Préparer une mission fictive et explorer la vie à bord de la station",
+    "lieux": {
+      "langues": [
+        "Dans la salle de briefing au sol, avec le simulateur en fond.",
+        "Dans le coin lecture du module de vie fictif.",
+        "Au poste de communication de la station.",
+        "Au pavillon qui accueille le retour simulé de l’équipage.",
+        "À la table d’une exposition sur la mission."
+      ],
+      "arts": [
+        "Sur l’aire ouverte du simulateur de mission.",
+        "Dans la salle de répétition du centre de préparation au sol.",
+        "Au pavillon du retour simulé de l’équipage.",
+        "Dans le module commun fictif, devant l’espace de détente.",
+        "Sur l’aire libre de l’exposition sur la mission."
+      ],
+      "ma": [
+        "Au comptoir d’inventaire du module logistique.",
+        "Au local de préparation des caisses de mission.",
+        "À la table de tri du matériel après le retour simulé.",
+        "Dans un poste du simulateur de mission au sol.",
+        "À une table d’activité de l’exposition sur la station."
+      ],
+      "st": [
+        "Dans le laboratoire de simulation au sol.",
+        "Sur une table d’essai de l’atelier des maquettes.",
+        "Dans le module expérimental fictif, à une surface stable.",
+        "Au centre de contrôle, devant un dispositif de démonstration.",
+        "Au pavillon où l’on examine le matériel après un retour simulé."
+      ],
+      "societe": [
+        "À la table de briefing avant la mission fictive.",
+        "Dans le module de réunion où l’équipage partage ses ressources.",
+        "Au pavillon du retour simulé, près du matériel de mission.",
+        "À la table d’accueil de l’exposition sur la station.",
+        "Dans la salle de simulation des décisions d’équipage."
+      ],
+      "eps": [
+        "Dans la salle d’entraînement au sol, à côté d’un sas de maquette.",
+        "Sur une aire ouverte du simulateur, équipée de tapis.",
+        "Dans la cour de préparation, près du matériel d’exercice rangé.",
+        "Sur le parcours au sol de préparation à la mission.",
+        "Dans le pavillon du retour simulé, sur l’aire dégagée."
+      ],
+      "ap": [
+        "À une table de création du module commun.",
+        "Dans l’atelier au sol où l’on construit des maquettes.",
+        "Au kiosque de l’exposition sur le retour de mission.",
+        "À une table du laboratoire de simulation."
+      ],
+      "mu": [
+        "Dans l’aire de détente de la station fictive.",
+        "Dans la salle de briefing au sol, pendant une pause.",
+        "Au pavillon du retour simulé, sur une aire libre.",
+        "À l’espace d’animation de l’exposition de la mission."
+      ]
+    }
+  },
+  "marche": {
+    "univers": "Fabriquer, présenter et échanger des créations lors d’un marché de village",
+    "lieux": {
+      "langues": [
+        "Dans l’atelier où les enfants emballent les créations.",
+        "Au point de dépôt, avant l’ouverture des étals.",
+        "Sur un banc du parcours des exposants vers la place.",
+        "Près d’un stand où les visiteurs découvrent les objets.",
+        "Dans la cour où les élèves rangent les caisses après le marché."
+      ],
+      "arts": [
+        "Sur la place où arrive le petit défilé des exposants.",
+        "Dans la cour où les élèves installent leurs auvents.",
+        "Sur l’aire d’animation, en retrait des étals.",
+        "Sur le parvis devant l’atelier des créations.",
+        "Au kiosque d’accueil, sur une surface dégagée."
+      ],
+      "ma": [
+        "À la table de tri des créations, avant le départ.",
+        "Au point de déchargement des caisses du marché.",
+        "À la table de répartition d’un étal.",
+        "Au présentoir d’où les visiteurs choisissent les créations.",
+        "Au poste de rangement après la fermeture."
+      ],
+      "st": [
+        "À une table de l’atelier des artisans.",
+        "Au poste de démonstration du marché.",
+        "À la table de montage des auvents avant l’ouverture.",
+        "Dans la cour où l’on trie les matériaux restants.",
+        "Au kiosque de réparation des présentoirs."
+      ],
+      "societe": [
+        "Dans l’atelier où chacun propose une création.",
+        "Au point d’accueil des visiteurs de la place.",
+        "À la table où les exposants se partagent les emplacements.",
+        "Devant l’étal d’échange des créations.",
+        "Au rangement commun, à la fin de la journée."
+      ],
+      "eps": [
+        "Sur la cour attenante au marché, hors du passage des caisses.",
+        "Sur l’aire d’animation près de la place.",
+        "Sur le parvis fermé à la circulation avant l’arrivée des stands.",
+        "Au terrain communal où les exposants font une pause.",
+        "Dans l’espace dégagé après le rangement du marché."
+      ],
+      "ap": [
+        "À la table d’emballage de l’atelier des créations.",
+        "Sous l’auvent où les exposants préparent la présentation.",
+        "Au kiosque de création, près d’une réserve de carton.",
+        "À la table de réparation des présentoirs."
+      ],
+      "mu": [
+        "Sur l’aire d’animation après l’ouverture des stands.",
+        "Au kiosque de musique de la place du village.",
+        "Dans la cour des exposants pendant la pause.",
+        "Au pavillon d’accueil à l’écart de la file."
+      ]
+    }
+  },
+  "neige": {
+    "univers": "Préparer des jeux d’hiver et observer la vie d’un village enneigé",
+    "lieux": {
+      "langues": [
+        "Dans le coin lecture du chalet.",
+        "Dans l’abri d’un arrêt sur la route enneigée.",
+        "Au poste où se prêtent les patins.",
+        "Sur un banc abrité près du chemin de raquettes.",
+        "À la table du retour des jeux d’hiver."
+      ],
+      "arts": [
+        "Sur l’aire de la fête d’hiver, entre les bancs de neige.",
+        "Dans le chalet après une sortie en raquettes.",
+        "Au kiosque de prêt des traîneaux, sur le parvis dégagé.",
+        "Sous le porche du point de rencontre du village.",
+        "Dans la salle d’activité où l’on prépare les jeux."
+      ],
+      "ma": [
+        "Au comptoir de prêt des patins.",
+        "À la table où sèchent les mitaines.",
+        "Au poste de préparation des jeux dans le chalet.",
+        "Dans l’abri du départ du circuit de raquettes.",
+        "Au comptoir où les enfants rapportent les traîneaux."
+      ],
+      "st": [
+        "À la table d’observation du chalet, devant une vitre givrée.",
+        "Au poste abrité où l’on compare plusieurs échantillons de neige.",
+        "Sur une surface stable près du chalet de prêt.",
+        "Au coin de la place où les élèves testent le vent.",
+        "Dans l’abri du chemin de raquettes, à une table dégagée."
+      ],
+      "societe": [
+        "Au poste de prêt de la fête d’hiver.",
+        "Sur la place où l’équipe choisit des passages déneigés.",
+        "À l’entrée du chalet après les jeux.",
+        "Au point de départ du chemin de raquettes.",
+        "Sur le parvis du village où les familles arrivent."
+      ],
+      "eps": [
+        "Sur une aire déneigée à côté de la patinoire.",
+        "Au départ d’un chemin plat et damé pour les raquettes.",
+        "Au terrain de la fête du village, hors des pentes.",
+        "Sur une aire d’exercice du chalet.",
+        "Sur une zone balisée en retrait du passage des traîneaux."
+      ],
+      "ap": [
+        "À la table du chalet, près des fenêtres givrées.",
+        "Au kiosque où sèchent les mitaines.",
+        "Sur une table abritée de la fête du village.",
+        "Dans l’atelier du pavillon de prêt, près des patins rangés."
+      ],
+      "mu": [
+        "Dans le chalet au retour du parcours de raquettes.",
+        "Sur l’aire d’animation de la fête d’hiver.",
+        "Dans le pavillon de prêt à la fermeture des jeux.",
+        "Sous l’abri de la place enneigée, loin des pistes."
+      ]
+    }
+  }
+}

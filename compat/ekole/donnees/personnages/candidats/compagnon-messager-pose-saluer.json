@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-messager-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-messager",
+  "references": [
+    "role-messager"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "9cfbae59acf7df7e80a2a8213085139330659a34bf7f1c90d23dc5ca453bcacc",
+  "produced_at": "2026-11-17T18:30:13.895880+00:00"
+}

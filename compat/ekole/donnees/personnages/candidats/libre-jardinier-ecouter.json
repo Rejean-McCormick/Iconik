@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:43.769169+00:00",
+  "prompt_sha256": "ea536ce6c023c935081142849b9248add94f79526d14e546d1f167dcecd6fe11",
+  "background_method": "local"
+}

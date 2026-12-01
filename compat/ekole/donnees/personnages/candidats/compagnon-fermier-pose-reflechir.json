@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-fermier-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-fermier",
+  "references": [
+    "role-fermier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "17da42421f4e882200351a82ed33054cac381f8f78368141d20e415010cdb640",
+  "produced_at": "2026-11-17T18:26:14.994187+00:00"
+}

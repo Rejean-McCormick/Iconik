@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-comptable-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-comptable",
+  "references": [
+    "role-comptable"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "426215ca5ab030c1ace355adf2b90d4bd757ee48d46916b48b02ceffc9394d2a",
+  "produced_at": "2026-11-17T18:21:15.452013+00:00"
+}

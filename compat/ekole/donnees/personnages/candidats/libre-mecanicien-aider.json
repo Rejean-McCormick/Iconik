@@ -1,0 +1,13 @@
+{
+  "id": "libre-mecanicien-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:30.288397+00:00",
+  "prompt_sha256": "a7b18cb985cc52e7f0c6908c5a37edbcef96982428b908b8ef13ec299794db0d",
+  "background_method": "local"
+}

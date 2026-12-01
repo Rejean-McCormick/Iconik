@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-boulanger-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-boulanger",
+  "references": [
+    "role-boulanger"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "fb9b1e68840a789ed59bb462caba62906bdcea97f55f65efd94084560be0b435",
+  "produced_at": "2026-11-17T18:18:16.345874+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-mecanicien-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "912c688950f5be5089743cbb34b4ed58622e86216b942e6817684b435c3ffaaa",
+  "produced_at": "2026-11-17T00:17:02.226602+00:00"
+}

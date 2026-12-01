@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-architecte-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "96e19b1522546b4557f3fca420924bc5e66c3a57478e38b54c21da81417616cb",
+  "produced_at": "2026-11-17T18:17:25.571543+00:00"
+}

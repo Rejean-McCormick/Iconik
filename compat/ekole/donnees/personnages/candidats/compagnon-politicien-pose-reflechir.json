@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-politicien-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-politicien",
+  "references": [
+    "role-politicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "2342a6b085cef9858d92d86b7688677e9f483e392a35e03e77db80613028f0a2",
+  "produced_at": "2026-11-17T18:36:20.213522+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:19.849770+00:00",
+  "prompt_sha256": "7314fac8efa8531c83799cdeda91d06354eb50d0a655c283fc176ae1dfee48f7",
+  "background_method": "local"
+}

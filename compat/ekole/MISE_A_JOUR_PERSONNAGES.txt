@@ -1,0 +1,7 @@
+MISE À JOUR V3 — 38 COMPAGNONS-RÔLES × 8 POSES
+
+Voir MODULE_PERSONNAGES_EKOLE.md et OPTIMISATION_PROMPTS_PERSONNAGES.md.
+Atelier Images reste une seule application. Les 304 ressources du catalogue Ékole Québec
+sont produites en deux étapes : maître neutre approuvé, puis sept poses.
+Aucun appel payant Replicate effectué. Aucune image générée ou publiée dans le pack.
+Tests hors ligne inclus dans tests/.

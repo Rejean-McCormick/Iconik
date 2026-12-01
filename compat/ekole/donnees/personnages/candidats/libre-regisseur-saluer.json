@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:02.282872+00:00",
+  "prompt_sha256": "070b74d7f901c29ef16f8793c8cd7ad55ef5295b2c8c1ca9b95cfa724c97e907",
+  "background_method": "local"
+}

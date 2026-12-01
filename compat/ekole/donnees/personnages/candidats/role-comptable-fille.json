@@ -1,0 +1,13 @@
+{
+  "id": "role-comptable-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "b0cb8f75d071008296b9bbddf85087a49a1a58a0b0dc032bc4f8c2b4b94e6f9e",
+  "produced_at": "2026-11-17T00:10:50.157636+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:52.840087+00:00",
+  "prompt_sha256": "472cec57f7653141b7b032a8d3d77349474f11f8b4733b09662b14e89b33c05d",
+  "background_method": "local"
+}

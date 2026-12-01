@@ -1,0 +1,13 @@
+{
+  "id": "libre-redacteur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:28:30.819484+00:00",
+  "prompt_sha256": "9dfc44a7b4489c856dbd298287f89f261222e807e10fb5391b6bb7de0fb81e25",
+  "background_method": "local"
+}

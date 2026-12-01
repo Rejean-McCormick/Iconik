@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:07.725115+00:00",
+  "prompt_sha256": "08c62f93874be0c536ae8c0853ab10b22a60bb734ee69d1e77290c6e7a749e8b",
+  "background_method": "local"
+}

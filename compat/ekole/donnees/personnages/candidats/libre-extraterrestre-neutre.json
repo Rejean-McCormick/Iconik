@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:10.715559+00:00",
+  "prompt_sha256": "9987b8f57f18413f1b6673e635e22a5a65c7d8a015a7f35e13feec3a787e3ee6",
+  "background_method": "local"
+}

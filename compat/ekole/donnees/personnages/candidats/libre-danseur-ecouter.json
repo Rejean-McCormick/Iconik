@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:05.028833+00:00",
+  "prompt_sha256": "fa8385ae9745f272743613c7b54c5598b58b519f794e49162fc8278403b690d9",
+  "background_method": "local"
+}

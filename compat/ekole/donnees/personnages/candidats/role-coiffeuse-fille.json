@@ -1,0 +1,13 @@
+{
+  "id": "role-coiffeuse-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "c76c254c6509400866fe85fabe9eff0bab523efbe09c631027f543dd20c4b0ef",
+  "produced_at": "2026-11-17T00:10:22.375194+00:00"
+}

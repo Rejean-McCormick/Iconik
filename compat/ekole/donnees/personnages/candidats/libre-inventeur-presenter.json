@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:24.435024+00:00",
+  "prompt_sha256": "6710e3bc34bfc1a07fa3a3db0d8bdb84e9c693e4cc8d0e99a85da0cc831cb392",
+  "background_method": "local"
+}

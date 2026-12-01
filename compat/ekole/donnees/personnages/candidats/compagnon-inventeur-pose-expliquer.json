@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-inventeur-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-inventeur",
+  "references": [
+    "role-inventeur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "339276186ab1ea8ee4d71e1d23c1672e3572a72c6f8fa7f2d82e68eb61a3458f",
+  "produced_at": "2026-11-17T18:27:10.541496+00:00"
+}

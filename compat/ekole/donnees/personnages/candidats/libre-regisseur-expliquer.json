@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:06.554228+00:00",
+  "prompt_sha256": "fd9bc385e46bfc95fde7e57d9b1cc6790965a3871b9a99f5e0b69593cb99330f",
+  "background_method": "local"
+}

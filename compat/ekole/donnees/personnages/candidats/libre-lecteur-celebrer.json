@@ -1,0 +1,13 @@
+{
+  "id": "libre-lecteur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:08:20.665637+00:00",
+  "prompt_sha256": "a320e0c9b970f42261d0b253858863ff9126e2021140a0a9b3644633657c1768",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-musicien-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:05.853207+00:00",
+  "prompt_sha256": "e89a2e9cba2db7976758d7f99e1a3336372be2ca51906c59bdac8324bb66b6f6",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-musicien-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:41.870874+00:00",
+  "prompt_sha256": "80be4692c630bb047b773006380de135a891e29fb7ae32ee51f993d7c8226321",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-ecrivain-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "79cfef3bf03bd4e7176c28e6e24c7da2ca944b7db7efa93b1be8340508e5ca9e",
+  "produced_at": "2026-11-17T00:13:23.059922+00:00"
+}

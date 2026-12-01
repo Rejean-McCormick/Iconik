@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:53:10.646390+00:00",
+  "prompt_sha256": "4cc1ec684a2f047668512c766bf1bb72e59a5ed7a1b336c2c7ec09ee841460d9",
+  "background_method": "local"
+}

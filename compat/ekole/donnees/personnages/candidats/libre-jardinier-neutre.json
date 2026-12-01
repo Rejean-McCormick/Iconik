@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:28.868107+00:00",
+  "prompt_sha256": "0e7f35992b2e4e6c880440571f856920a465911c179ed2a882cd8d7ad51abba2",
+  "background_method": "local"
+}

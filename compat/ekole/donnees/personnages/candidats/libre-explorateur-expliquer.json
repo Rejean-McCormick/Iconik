@@ -1,0 +1,13 @@
+{
+  "id": "libre-explorateur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:42.320095+00:00",
+  "prompt_sha256": "06f8ca6e60f016427cf1470e6c37084695ab834d7f8548e34706f8e645d6c369",
+  "background_method": "local"
+}

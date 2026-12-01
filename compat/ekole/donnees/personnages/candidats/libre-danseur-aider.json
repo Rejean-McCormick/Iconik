@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:14:29.311966+00:00",
+  "prompt_sha256": "25c5835cc8150efd8a83a09d1243c4c16d81bedd49484ceb66f8efdaeb0090c8",
+  "background_method": "local"
+}

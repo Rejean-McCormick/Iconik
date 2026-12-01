@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-redacteur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-redacteur",
+  "references": [
+    "role-redacteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ec6a0aae7ae157e446ee25a9514e16cfee81c22b6aa71e6705efb04a5dcf8ff9",
+  "produced_at": "2026-11-17T18:36:51.114489+00:00"
+}

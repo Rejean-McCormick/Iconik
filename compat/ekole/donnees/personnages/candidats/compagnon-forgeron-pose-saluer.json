@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-forgeron-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-forgeron",
+  "references": [
+    "role-forgeron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "905c5328341cc343e482c192e994102fe371e4b251abca327f59d08c25fa1ecd",
+  "produced_at": "2026-11-17T18:26:29.791630+00:00"
+}

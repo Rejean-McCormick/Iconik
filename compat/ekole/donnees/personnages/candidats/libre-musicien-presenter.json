@@ -1,0 +1,13 @@
+{
+  "id": "libre-musicien-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:35.757524+00:00",
+  "prompt_sha256": "b4621a90c34c24f24a5428367b77b75913571656202bce9d0abf7ae9facfa818",
+  "background_method": "local"
+}

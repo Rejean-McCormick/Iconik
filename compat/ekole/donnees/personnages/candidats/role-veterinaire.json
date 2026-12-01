@@ -1,0 +1,13 @@
+{
+  "id": "role-veterinaire",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "bdce702c3849825425cd157dc02c268183c09718300078474e45b4f5429ef31b",
+  "produced_at": "2026-11-17T00:24:36.306781+00:00"
+}

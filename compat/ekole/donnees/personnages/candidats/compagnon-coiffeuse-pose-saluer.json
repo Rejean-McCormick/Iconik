@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-coiffeuse-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-coiffeuse",
+  "references": [
+    "role-coiffeuse"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "137e3e102f1bf378985aa5898abd6d53a9b68f436eddfa98d48f519b5a2cc91a",
+  "produced_at": "2026-11-17T18:20:34.766465+00:00"
+}

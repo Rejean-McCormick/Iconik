@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:48.046506+00:00",
+  "prompt_sha256": "5f09d067fa09997a1d3b57ca3bc04fb413696bd4a1487027877c37f7ac271820",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-photographe-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-photographe",
+  "references": [
+    "role-photographe"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f89305055a37513e08b2f69ff383725acfb73e5dff27a813b26c4d9f4f0c58c5",
+  "produced_at": "2026-11-17T18:35:43.487502+00:00"
+}

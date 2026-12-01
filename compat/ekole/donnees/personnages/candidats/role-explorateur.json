@@ -1,0 +1,13 @@
+{
+  "id": "role-explorateur",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "6f3ff8c35e62e7d5dbb8b9b65978a7bc4b28a767fa8ac365fc5ff472d6c45e92",
+  "produced_at": "2026-11-17T00:13:38.261653+00:00"
+}

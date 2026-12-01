@@ -1,0 +1,13 @@
+{
+  "id": "libre-musicien-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:46.518379+00:00",
+  "prompt_sha256": "2c09eeaf0df5d0254d2ac7154fc45c697d6591cbbd3adc8b6193439e07f90caf",
+  "background_method": "local"
+}

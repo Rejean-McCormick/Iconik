@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-scientifique-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-scientifique",
+  "references": [
+    "role-scientifique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e07297f8536a0aa1a4e92a2949b92af59defc5d36be0972616b2c0d1ab656a19",
+  "produced_at": "2026-11-17T18:38:07.888789+00:00"
+}

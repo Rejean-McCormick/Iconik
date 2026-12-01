@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:29.136880+00:00",
+  "prompt_sha256": "1c3a89f1483d55a723188b44ce525a9ded392dd7925b9742b290a855bea32fc7",
+  "background_method": "local"
+}

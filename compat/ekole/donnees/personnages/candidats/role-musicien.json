@@ -1,0 +1,13 @@
+{
+  "id": "role-musicien",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "60a317c03e9424463c16336883ebeac214d0a1bba2a0a579a0a58c2d6c4d2786",
+  "produced_at": "2026-11-17T00:19:11.502606+00:00"
+}

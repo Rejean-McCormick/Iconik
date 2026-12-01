@@ -1,0 +1,13 @@
+{
+  "id": "role-forgeron",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "992697045685223a68287cb2bb7db2124bcccc6b382bf0d9e68c417ebb78e949",
+  "produced_at": "2026-11-17T00:59:52.420061+00:00"
+}

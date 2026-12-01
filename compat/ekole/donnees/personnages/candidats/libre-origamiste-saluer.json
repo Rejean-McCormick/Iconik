@@ -1,0 +1,13 @@
+{
+  "id": "libre-origamiste-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:04.889092+00:00",
+  "prompt_sha256": "24b8d6fcb106193bfd017c4686c094210cbf06744d1012cdec1eaadd1153019b",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-comptable-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-comptable",
+  "references": [
+    "role-comptable"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c733a662da38751befd03bd524032a58896c011b904d22a5f8d95c623cedb19b",
+  "produced_at": "2026-11-17T18:21:10.160219+00:00"
+}

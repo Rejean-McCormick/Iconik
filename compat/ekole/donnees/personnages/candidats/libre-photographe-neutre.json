@@ -1,0 +1,13 @@
+{
+  "id": "libre-photographe-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:50.912191+00:00",
+  "prompt_sha256": "8766a2777925f270259b7920ffbe0da81483cd8b2a9c00932a59cc964cd0a61e",
+  "background_method": "local"
+}

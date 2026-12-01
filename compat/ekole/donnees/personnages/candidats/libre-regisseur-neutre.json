@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:17:26.038147+00:00",
+  "prompt_sha256": "a6fd05d17a07852b19190b09beba8c30a2f02977b1b5ecfb3ee9e98b5ee2d005",
+  "background_method": "local"
+}

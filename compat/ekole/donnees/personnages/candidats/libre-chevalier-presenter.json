@@ -1,0 +1,13 @@
+{
+  "id": "libre-chevalier-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:25.037821+00:00",
+  "prompt_sha256": "60a89bf3f3125e8ffdc5f2e4429b5418aaab35ac3a8adf118f09242b34669976",
+  "background_method": "local"
+}

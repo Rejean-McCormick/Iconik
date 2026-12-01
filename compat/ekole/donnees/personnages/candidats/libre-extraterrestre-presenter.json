@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:47.733776+00:00",
+  "prompt_sha256": "7ebbb826f4f5f992f54551bcabacd0a2928e4754c6a6ba09519676080e355d5c",
+  "background_method": "local"
+}

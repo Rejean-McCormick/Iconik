@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:05:43.621048+00:00",
+  "prompt_sha256": "c8e1e228b57096555609f5c878022fd7497ba8cfe0aee7f648237a2bac5334d9",
+  "background_method": "local"
+}

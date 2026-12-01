@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-noir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "d7bd6e2a05412439fe0ccb259a50bcbb03319d29afdf6c2b8b1d166a9f0ce920",
+  "produced_at": "2026-11-17T17:49:51.745756+00:00"
+}

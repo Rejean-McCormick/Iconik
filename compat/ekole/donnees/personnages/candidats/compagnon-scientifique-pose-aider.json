@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-scientifique-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-scientifique",
+  "references": [
+    "role-scientifique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "6cd9a0b7eabda04011cc31b75a352868eb6efa39b07b560b92cc39d89899f40f",
+  "produced_at": "2026-11-17T18:37:57.230979+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-coiffeuse-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-coiffeuse",
+  "references": [
+    "role-coiffeuse"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "2eeff540a6d9c438c48fed431d84a1182dcdff0219e9162e3ec7b0cd3ac7fcbf",
+  "produced_at": "2026-11-17T18:21:05.304946+00:00"
+}

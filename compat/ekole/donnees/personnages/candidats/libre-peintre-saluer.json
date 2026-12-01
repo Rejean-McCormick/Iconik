@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:19.267717+00:00",
+  "prompt_sha256": "2b605ba6ce26ffce6b99fd39e6dbffb507a6f44fe825e1b48542431796622b85",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-chevalier-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:00.518475+00:00",
+  "prompt_sha256": "71493028940d900d12ce4e3039c83cd1a419f795672be8b5c563afe1978a3351",
+  "background_method": "local"
+}

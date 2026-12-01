@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-traducteur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-traducteur",
+  "references": [
+    "role-traducteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "8232c39a827e63c29bf731be05d03c0c83437759705744b7abfd842455a0a89e",
+  "produced_at": "2026-11-17T18:39:11.251227+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-messager-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:13.550981+00:00",
+  "prompt_sha256": "5918a37058cbb7d870c0b1e949777fcfe12d914ce1f7336adb7a8f1f629b97b1",
+  "background_method": "local"
+}

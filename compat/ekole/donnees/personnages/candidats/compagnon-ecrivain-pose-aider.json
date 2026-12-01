@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-ecrivain-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-ecrivain",
+  "references": [
+    "role-ecrivain"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "289b179a4248d13dc8ad666b067a2e622b63dd6240124514ef091e8977a87e1b",
+  "produced_at": "2026-11-17T18:24:16.195207+00:00"
+}

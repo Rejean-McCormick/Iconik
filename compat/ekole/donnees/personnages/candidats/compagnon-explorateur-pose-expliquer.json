@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-explorateur-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-explorateur",
+  "references": [
+    "role-explorateur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "734260d6338e7a27a826ed000db83656df4fd24e6d8863603d1611295d301f93",
+  "produced_at": "2026-11-17T18:24:45.932784+00:00"
+}

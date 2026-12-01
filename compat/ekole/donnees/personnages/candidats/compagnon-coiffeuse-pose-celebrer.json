@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-coiffeuse-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-coiffeuse",
+  "references": [
+    "role-coiffeuse"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "6678d98d2641248f119c50f832b0defb3f06e63267cd580c2196cca030a627a5",
+  "produced_at": "2026-11-17T18:20:49.566628+00:00"
+}

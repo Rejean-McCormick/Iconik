@@ -1,0 +1,13 @@
+{
+  "id": "libre-redacteur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:17:16.374297+00:00",
+  "prompt_sha256": "40787e104d1e7122d000c039e06b1a16d6eccfc25f9bab94aea5e2f45278490c",
+  "background_method": "local"
+}

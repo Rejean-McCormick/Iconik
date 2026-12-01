@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:23.683826+00:00",
+  "prompt_sha256": "1be5f870065c58b9eb0df5e0e1daac1b4f6c3bd4f4f5d1c25b5c2e865afd10fb",
+  "background_method": "local"
+}

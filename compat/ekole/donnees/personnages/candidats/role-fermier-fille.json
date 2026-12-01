@@ -1,0 +1,13 @@
+{
+  "id": "role-fermier-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "38f6e3b60940239bb32162b9c2b58a289720cd5b8a4b25466b724c81827ee5ee",
+  "produced_at": "2026-11-17T00:14:51.031045+00:00"
+}

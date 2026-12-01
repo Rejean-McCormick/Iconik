@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:34.201917+00:00",
+  "prompt_sha256": "6db7291af86a9dc3bff6641e62b6f882402e66118e8b3bbe06968d49cb68d0c2",
+  "background_method": "local"
+}

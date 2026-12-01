@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-musicien-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-musicien",
+  "references": [
+    "role-musicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "13a80ecb899c1b67e43e417366aa98b6760c316556cb6ce9afd89f77c20b9850",
+  "produced_at": "2026-11-17T18:32:47.370688+00:00"
+}

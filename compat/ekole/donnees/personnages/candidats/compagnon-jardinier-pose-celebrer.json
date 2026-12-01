@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-jardinier-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-jardinier",
+  "references": [
+    "role-jardinier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "7243e0b9256991e9b5531fdbf5ccd5dd7ed3785ba9b18b56d4615a944abbf9d8",
+  "produced_at": "2026-11-17T18:27:57.342870+00:00"
+}

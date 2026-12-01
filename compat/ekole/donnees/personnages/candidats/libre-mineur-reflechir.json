@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:26.911163+00:00",
+  "prompt_sha256": "b23c4a71cdbda946b06020c31c30d29bb736311bb73c5f2d91366d685eec2356",
+  "background_method": "local"
+}

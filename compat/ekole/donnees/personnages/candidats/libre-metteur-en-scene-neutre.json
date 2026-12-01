@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:24.620936+00:00",
+  "prompt_sha256": "ff4b3b918d110eef143a673d07031f8fd5618e7aa50a45a0994a9a2da3f8b347",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:14:43.302040+00:00",
+  "prompt_sha256": "7c0b46846511ff32b9eb7fd4e496d89ac7cffc1761dad81070c901615bbe398c",
+  "background_method": "local"
+}

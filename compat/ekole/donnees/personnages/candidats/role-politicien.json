@@ -1,0 +1,13 @@
+{
+  "id": "role-politicien",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "3be16feb815a7b8dc952cbe34f6b7fcd9219c7e734a60d90e0f592e1f4fc04e1",
+  "produced_at": "2026-11-17T00:21:43.890082+00:00"
+}

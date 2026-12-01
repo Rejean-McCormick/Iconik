@@ -1,0 +1,13 @@
+{
+  "id": "libre-redacteur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:08:28.299941+00:00",
+  "prompt_sha256": "8e90b47cf25900b516e5ef2fc30be7786c5c5d96660522e502654444468a47f1",
+  "background_method": "local"
+}

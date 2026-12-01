@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-musicien-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-musicien",
+  "references": [
+    "role-musicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "aceb18a7bbb86dc3c51ba14a3cb1c0b8dc32176f7ae6570aa1d3fbd0a026f793",
+  "produced_at": "2026-11-17T18:32:20.159627+00:00"
+}

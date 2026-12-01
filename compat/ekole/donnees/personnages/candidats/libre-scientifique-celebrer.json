@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:52.153080+00:00",
+  "prompt_sha256": "b7a547613ae16b8b3786503d648dd7d8722573b17f96e080554a59f7086f4af5",
+  "background_method": "local"
+}

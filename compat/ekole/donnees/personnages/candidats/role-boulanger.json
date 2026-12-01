@@ -1,0 +1,13 @@
+{
+  "id": "role-boulanger",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "ea5b3690db81b85bc6d5cc168cafd91efc80fe725f1c4b4c441fcaaf1f821ec0",
+  "produced_at": "2026-11-17T00:08:11.287184+00:00"
+}

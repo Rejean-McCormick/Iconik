@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-danseur-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-danseur",
+  "references": [
+    "role-danseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "fca8411b3dd796bee614f6b8a3e54a1f616034761a9e655e1e0ea6cebd5ff22f",
+  "produced_at": "2026-11-17T18:23:15.792979+00:00"
+}

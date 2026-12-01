@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-forgeron-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-forgeron",
+  "references": [
+    "role-forgeron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "094d435bd190d538bbe01857a2c1330cb15d79c592670ead8aaab38bf6d1e6de",
+  "produced_at": "2026-11-17T18:26:46.495146+00:00"
+}

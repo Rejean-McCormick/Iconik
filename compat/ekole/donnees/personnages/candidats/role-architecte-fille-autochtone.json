@@ -1,0 +1,13 @@
+{
+  "id": "role-architecte-fille-autochtone",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte-fille",
+  "references": [
+    "role-architecte-fille"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "a5309a02c00b822cbfc5ab63a0fcd34e8df5cfa1b2437bc3a47c1759177ee88a",
+  "produced_at": "2026-11-17T17:50:20.411780+00:00"
+}

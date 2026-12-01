@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:51.995185+00:00",
+  "prompt_sha256": "4a61d7819bb246d4b1571d889a032a5a06f8025395602876772487eb5710aa15",
+  "background_method": "local"
+}

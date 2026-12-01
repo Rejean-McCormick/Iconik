@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:44.714091+00:00",
+  "prompt_sha256": "b70f46e6ca6633ff7422130289170624e06012b31107d01aabc9a5daa94cda7b",
+  "background_method": "local"
+}

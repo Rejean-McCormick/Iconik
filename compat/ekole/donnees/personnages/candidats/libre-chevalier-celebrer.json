@@ -1,0 +1,13 @@
+{
+  "id": "libre-chevalier-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:10.079305+00:00",
+  "prompt_sha256": "e5147411a0bbcc797452463936d2dc3b9d669b7447975d2bdba50939f77ee3fd",
+  "background_method": "local"
+}

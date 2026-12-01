@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:42.752512+00:00",
+  "prompt_sha256": "a0fade3df26781bd316d17a94bc7d0ac9c60529e90ffba1a508bcfcd56d98a78",
+  "background_method": "local"
+}

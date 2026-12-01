@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-fermier-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-fermier",
+  "references": [
+    "role-fermier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "ec8cdb181c72119696d82e7759552aca518daa6bd89eac7d6747d55ef2e598f1",
+  "produced_at": "2026-11-17T18:26:09.850003+00:00"
+}

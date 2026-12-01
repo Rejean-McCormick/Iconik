@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-messager-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-messager",
+  "references": [
+    "role-messager"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3a79bbd4764df23b35a64c0b26bf3975132fb92f1b91d426085200781a46afa9",
+  "produced_at": "2026-11-17T18:30:38.422392+00:00"
+}

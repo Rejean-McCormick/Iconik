@@ -1,0 +1,13 @@
+{
+  "id": "libre-traducteur-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:26.300422+00:00",
+  "prompt_sha256": "189236c3fd4828d02f5cafd5a256942c7004ee0b9c896322787dbc6e1a4f7f7f",
+  "background_method": "local"
+}

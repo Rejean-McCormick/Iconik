@@ -1,0 +1,13 @@
+{
+  "id": "role-metteur-en-scene",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "5f78564c9aab7e4a2ccdad6cb45cc5f81d57f031844a633382e14f883dc69013",
+  "produced_at": "2026-11-17T00:18:14.089330+00:00"
+}

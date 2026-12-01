@@ -1,0 +1,13 @@
+{
+  "id": "libre-lecteur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:03:39.920781+00:00",
+  "prompt_sha256": "7de3f7cbbf6712bcd039211443d0c054e048934d8708c13cb251e908b6042fa7",
+  "background_method": "local"
+}

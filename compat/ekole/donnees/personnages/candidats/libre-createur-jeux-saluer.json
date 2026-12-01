@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:24.559876+00:00",
+  "prompt_sha256": "306fb6bba308e4d2b946dfd56c67d7adf6911853753272bba480c88d54651d88",
+  "background_method": "local"
+}

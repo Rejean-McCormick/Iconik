@@ -1,0 +1,13 @@
+{
+  "id": "role-musicien-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "6b0ff78562d8ab00f9cb33924659e2de92fc20583a71bca12dd7a0a69e6626ef",
+  "produced_at": "2026-11-17T00:19:24.932410+00:00"
+}

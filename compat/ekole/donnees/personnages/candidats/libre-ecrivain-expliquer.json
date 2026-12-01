@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:04.852939+00:00",
+  "prompt_sha256": "f0ac7bc8f5f29d8da8a5f7613aac67293e12ac6e2238e95e77c1513a32ed1663",
+  "background_method": "local"
+}

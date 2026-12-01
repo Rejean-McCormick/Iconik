@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:15:15.154160+00:00",
+  "prompt_sha256": "0758a2df85cf2d05d48e0489e0605742a8cd990c879c9bbfe6700d569e2c908d",
+  "background_method": "local"
+}

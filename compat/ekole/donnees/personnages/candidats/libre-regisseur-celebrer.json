@@ -1,0 +1,13 @@
+{
+  "id": "libre-regisseur-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:16.186807+00:00",
+  "prompt_sha256": "80797a355785000cd08a7cbf5586aaeccd4d16902ce4589aedfd574d2672df8a",
+  "background_method": "local"
+}

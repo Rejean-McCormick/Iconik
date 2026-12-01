@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-explorateur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-explorateur",
+  "references": [
+    "role-explorateur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e02f78dea24bbf41cfdda02cdb84c02eededfbaae21d7c1fcab673b2f59e5df4",
+  "produced_at": "2026-11-17T18:24:55.120914+00:00"
+}

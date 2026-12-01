@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-bucheron-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-bucheron",
+  "references": [
+    "role-bucheron"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e8757b92e2ba1bc8389bdc8a2014b70c00742fc7758c9a16f2de7f5f95154c87",
+  "produced_at": "2026-11-17T18:18:52.698317+00:00"
+}

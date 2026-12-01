@@ -1,0 +1,13 @@
+{
+  "id": "libre-fermier-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:01:04.951702+00:00",
+  "prompt_sha256": "a6922a81d87ff9363fe2c89d069bdf3c72f2b927b341dacb56567bf77108d14c",
+  "background_method": "local"
+}

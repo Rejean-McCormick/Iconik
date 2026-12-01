@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:14.472065+00:00",
+  "prompt_sha256": "a02995261082a5664754e9c033ca311678523d74866305670004051314381c4e",
+  "background_method": "local"
+}

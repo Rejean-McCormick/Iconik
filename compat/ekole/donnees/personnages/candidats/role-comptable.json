@@ -1,0 +1,13 @@
+{
+  "id": "role-comptable",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "f628e83a56e479872e9e203e11ae745641897d5c7777d620dbe3b52aa33def81",
+  "produced_at": "2026-11-17T00:10:35.157054+00:00"
+}

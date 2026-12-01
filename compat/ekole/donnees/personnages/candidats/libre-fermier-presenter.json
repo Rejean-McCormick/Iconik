@@ -1,0 +1,13 @@
+{
+  "id": "libre-fermier-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:01:31.741861+00:00",
+  "prompt_sha256": "e5ff693cf012337f2d5ea8c0adb0270051d8a94ea3c59d9b89262a97ac4b9878",
+  "background_method": "local"
+}

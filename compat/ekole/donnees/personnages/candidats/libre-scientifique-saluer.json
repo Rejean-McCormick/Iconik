@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:29:39.048936+00:00",
+  "prompt_sha256": "ca91fbad41b0248414d280fc34488c712ce242137f9298025b05e80550f6ac3f",
+  "background_method": "local"
+}

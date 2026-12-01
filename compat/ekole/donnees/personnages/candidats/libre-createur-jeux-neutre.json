@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:20.231050+00:00",
+  "prompt_sha256": "e629116126ec3db1756593840b154b121f46c550d0333758a99af143d3ba87f0",
+  "background_method": "local"
+}

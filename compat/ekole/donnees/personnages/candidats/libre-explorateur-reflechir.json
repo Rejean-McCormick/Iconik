@@ -1,0 +1,13 @@
+{
+  "id": "libre-explorateur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:59:56.302704+00:00",
+  "prompt_sha256": "6808ab80e1db755855b561382c209994f6c359f55ea2f7b9365f8fbfb613468b",
+  "background_method": "local"
+}

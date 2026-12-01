@@ -1,0 +1,13 @@
+{
+  "id": "role-chevalier-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "55c562069b2d58805506f6828166c60e7566fe2528009902929ad59a35da5c4b",
+  "produced_at": "2026-11-17T00:09:25.319875+00:00"
+}

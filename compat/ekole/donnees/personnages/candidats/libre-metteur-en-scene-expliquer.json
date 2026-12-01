@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:33.514277+00:00",
+  "prompt_sha256": "adb846c902ba26ca552af4c1afd32ea88440922fcada4f6d315ed0dbf90124e3",
+  "background_method": "local"
+}

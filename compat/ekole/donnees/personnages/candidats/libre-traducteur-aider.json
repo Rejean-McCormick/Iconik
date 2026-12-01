@@ -1,0 +1,13 @@
+{
+  "id": "libre-traducteur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:06:19.079378+00:00",
+  "prompt_sha256": "492eb0de397f2deec8c94384259fba2d667bb3b5a0939f69328660ba8f0685b8",
+  "background_method": "local"
+}

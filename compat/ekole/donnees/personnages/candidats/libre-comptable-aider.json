@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:44.778112+00:00",
+  "prompt_sha256": "3d1de13a48be0523ff7d822b26efdc771386a851d5a27ce6dd437e3e03f17914",
+  "background_method": "local"
+}

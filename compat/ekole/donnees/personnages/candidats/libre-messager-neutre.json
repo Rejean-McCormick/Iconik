@@ -1,0 +1,13 @@
+{
+  "id": "libre-messager-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:15:28.796985+00:00",
+  "prompt_sha256": "8b9f15a4fc4d1f01b3eef26121977ad81549f67143c0a809f4796e35bcabff67",
+  "background_method": "local"
+}

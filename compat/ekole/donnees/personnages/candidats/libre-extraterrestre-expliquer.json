@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:21.290938+00:00",
+  "prompt_sha256": "1418077a3982d9fcb1f27ff8476bb8371b6e5f6bee9fc3939cf2aa7ea623cbd3",
+  "background_method": "local"
+}

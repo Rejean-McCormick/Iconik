@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-photographe-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-photographe",
+  "references": [
+    "role-photographe"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "055b87f4940d00f6ed7c3d1363352e9a812ce42a3b723a25ac1069873cf674d0",
+  "produced_at": "2026-11-17T18:35:33.611461+00:00"
+}

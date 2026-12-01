@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-extraterrestre-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-extraterrestre",
+  "references": [
+    "role-extraterrestre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c200aca9d55fba10b816e982a7984530ba784dcf2af38f3a08d9b29d4e907355",
+  "produced_at": "2026-11-17T18:25:46.882686+00:00"
+}

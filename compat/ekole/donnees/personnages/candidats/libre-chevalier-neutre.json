@@ -1,0 +1,13 @@
+{
+  "id": "libre-chevalier-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:53:51.050482+00:00",
+  "prompt_sha256": "95ae17bb594de6a0e31298ca7ff6fcff00771eff5f42b7f096bf092f039d6477",
+  "background_method": "local"
+}

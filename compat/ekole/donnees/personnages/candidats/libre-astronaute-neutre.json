@@ -1,0 +1,13 @@
+{
+  "id": "libre-astronaute-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:52:04.764681+00:00",
+  "prompt_sha256": "91b9d4c8eb8fdf87830c378e84920c5ae3ca734169793510b9690af7dc1e6e3c",
+  "background_method": "local"
+}

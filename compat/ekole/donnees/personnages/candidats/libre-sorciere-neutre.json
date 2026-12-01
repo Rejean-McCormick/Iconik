@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:11.157964+00:00",
+  "prompt_sha256": "6ccb46808893820f06ee8be39db3c150ed357f9f10c1d6edfad34dbc1c1d306d",
+  "background_method": "local"
+}

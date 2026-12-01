@@ -1,0 +1,13 @@
+{
+  "id": "role-createur-jeux",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "88a71bc2865452abfb04bd2395e1f3b58be8852019d48a1de491f5b5f3205f7a",
+  "produced_at": "2026-11-17T00:11:03.225297+00:00"
+}

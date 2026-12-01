@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:26.312622+00:00",
+  "prompt_sha256": "fbdffc1f13bac401aad7bcee012ad160851d92d60a04694af76c6ec7a15593ba",
+  "background_method": "local"
+}

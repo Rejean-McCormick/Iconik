@@ -1,0 +1,13 @@
+{
+  "id": "role-redacteur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "795a6b12bafdde8c9ea104bc845b6e379407359e881ab836d217ed91030815c0",
+  "produced_at": "2026-11-17T00:22:27.638290+00:00"
+}

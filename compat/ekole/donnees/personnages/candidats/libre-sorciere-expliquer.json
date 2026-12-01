@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:21.575654+00:00",
+  "prompt_sha256": "2d8591b2b69db533e650d122e29add4d7202a8e45b95eb75e94c5957729a3da1",
+  "background_method": "local"
+}

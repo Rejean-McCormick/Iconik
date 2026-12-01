@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-architecte-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-architecte",
+  "references": [
+    "role-architecte"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f3aaff91b26dab88c57cacc4bb48d8084d5792c8c2b8a51d837f4f3ea5e9ad0e",
+  "produced_at": "2026-11-17T18:17:30.955175+00:00"
+}

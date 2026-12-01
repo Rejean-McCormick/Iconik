@@ -1,0 +1,13 @@
+{
+  "id": "libre-sorciere-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:43.786323+00:00",
+  "prompt_sha256": "6ac145c77aa646cc86a591b371d66451162fde401feca4ff68b7cf1961e6c7f0",
+  "background_method": "local"
+}

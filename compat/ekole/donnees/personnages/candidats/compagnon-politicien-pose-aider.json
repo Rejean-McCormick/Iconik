@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-politicien-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-politicien",
+  "references": [
+    "role-politicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b84a2bb06b3a7e0b44d7697e69a12b9daf6473c453fb2404dbeb456cf0dbb92a",
+  "produced_at": "2026-11-17T18:36:10.345686+00:00"
+}

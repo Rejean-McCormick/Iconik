@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-coiffeuse-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-coiffeuse",
+  "references": [
+    "role-coiffeuse"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "202d6be27b4ba7ecb38d9b7c8a204492feb62bb980c663b5a618e7c2b11e7600",
+  "produced_at": "2026-11-17T18:20:39.360189+00:00"
+}

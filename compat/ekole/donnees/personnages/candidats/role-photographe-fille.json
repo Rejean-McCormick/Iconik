@@ -1,0 +1,13 @@
+{
+  "id": "role-photographe-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "67bd0cad58b346704d8b684a476c346be9101cd958b793936d0f178a1a6133c9",
+  "produced_at": "2026-11-17T00:21:30.860424+00:00"
+}

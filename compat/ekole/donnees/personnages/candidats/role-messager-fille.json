@@ -1,0 +1,13 @@
+{
+  "id": "role-messager-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "7c6a12fec82e7f406605e6e340b52a43262911e474198d630d84954ade1926c4",
+  "produced_at": "2026-11-17T00:17:59.813048+00:00"
+}

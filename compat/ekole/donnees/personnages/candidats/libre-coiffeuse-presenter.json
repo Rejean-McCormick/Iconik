@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:31.228970+00:00",
+  "prompt_sha256": "5b1f26fe83e4cb1ab363b2b3fd9a095ff3f3635e7009ba9b75f288a3c84e33c2",
+  "background_method": "local"
+}

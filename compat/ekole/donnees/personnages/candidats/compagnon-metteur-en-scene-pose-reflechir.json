@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-metteur-en-scene-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-metteur-en-scene",
+  "references": [
+    "role-metteur-en-scene"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "dfaf34ac751398d3550eff69d526bc6816deba5a1deb34c260f54014a050e615",
+  "produced_at": "2026-11-17T18:31:20.617230+00:00"
+}

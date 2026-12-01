@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-dresseur-animaux-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-dresseur-animaux",
+  "references": [
+    "role-dresseur-animaux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f1dd2634c08b259ab9e1699ae12e2b69b6ff750588bbb9ab2c5c94f345ed343a",
+  "produced_at": "2026-11-17T18:23:57.123318+00:00"
+}

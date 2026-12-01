@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:05.396074+00:00",
+  "prompt_sha256": "cddebec48a704334e6c3107f91c21b63a39213b58a6b9209ca9c2e93e2dc3640",
+  "background_method": "local"
+}

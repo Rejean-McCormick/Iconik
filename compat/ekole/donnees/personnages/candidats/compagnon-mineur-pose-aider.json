@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mineur-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mineur",
+  "references": [
+    "role-mineur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "77b30484a76671d1595466d5863feb85d175fe9d3f721493d5c8e59f26523c49",
+  "produced_at": "2026-11-17T18:31:50.450268+00:00"
+}

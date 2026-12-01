@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-inventeur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-inventeur",
+  "references": [
+    "role-inventeur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "cd168071cc34bbd8aebafade00c13d85c5510d49a87a72ad424f69ce6ad9b08c",
+  "produced_at": "2026-11-17T18:27:22.114050+00:00"
+}

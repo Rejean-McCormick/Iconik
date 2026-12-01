@@ -1,0 +1,13 @@
+{
+  "id": "role-traducteur",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "8ac6666e0036236ee1b3679a2e79376eb2dcf4ccb273c5c8610fed2448b58ef7",
+  "produced_at": "2026-11-17T00:24:06.310674+00:00"
+}

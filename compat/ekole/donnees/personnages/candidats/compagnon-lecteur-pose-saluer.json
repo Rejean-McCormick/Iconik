@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-lecteur-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-lecteur",
+  "references": [
+    "role-lecteur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "7d427303c2c9b63e902094e73fd40a874f08163ea4ada75c3a9bcb747084bc58",
+  "produced_at": "2026-11-17T18:28:17.567097+00:00"
+}

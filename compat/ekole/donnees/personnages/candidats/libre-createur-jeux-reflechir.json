@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:44.840827+00:00",
+  "prompt_sha256": "027351a8cfee82270fc040865072ed2f54aabde34e9b8b1a6a044682b427645a",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-explorateur-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:00.969525+00:00",
+  "prompt_sha256": "be2380af1e144b907b9a257d5c9684d626ca1da1b1576a0e4581f4fc0fb76d3c",
+  "background_method": "local"
+}

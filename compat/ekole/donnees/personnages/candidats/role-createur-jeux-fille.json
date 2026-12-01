@@ -1,0 +1,13 @@
+{
+  "id": "role-createur-jeux-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "e0f1d9ffd472be102f8c6edc29b128d9f7262530887070424897de28e71d53af",
+  "produced_at": "2026-11-17T00:58:54.432393+00:00"
+}

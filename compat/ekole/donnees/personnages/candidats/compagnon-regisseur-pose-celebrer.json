@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-regisseur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-regisseur",
+  "references": [
+    "role-regisseur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "401d0eafc5bc762268ca4d239447ffdc4c6d1546792269f3d04a38f698c673ff",
+  "produced_at": "2026-11-17T18:37:25.992596+00:00"
+}

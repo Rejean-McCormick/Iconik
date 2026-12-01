@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-metteur-en-scene-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-metteur-en-scene",
+  "references": [
+    "role-metteur-en-scene"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "1ba09c6b4bde195c61721b397a86b614d80545314a4988fa06c9caa47d080562",
+  "produced_at": "2026-11-17T18:31:02.874066+00:00"
+}

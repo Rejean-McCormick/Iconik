@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-explorateur-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-explorateur",
+  "references": [
+    "role-explorateur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "0522c0b2179e208ea09fe95e78d668aab3662979ec0cdbd0508775675e292525",
+  "produced_at": "2026-11-17T18:25:05.623005+00:00"
+}

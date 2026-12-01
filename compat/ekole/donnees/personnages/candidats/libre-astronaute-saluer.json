@@ -1,0 +1,13 @@
+{
+  "id": "libre-astronaute-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:52:09.442621+00:00",
+  "prompt_sha256": "53d3c5e76f08da66cfdf43709cb1a63cc62b66ba966b0f7fd901c8698593b377",
+  "background_method": "local"
+}

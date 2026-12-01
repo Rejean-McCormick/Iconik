@@ -1,0 +1,13 @@
+{
+  "id": "role-regisseur",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "2247bc29226ae92af7410c806c8bc5a7f2edea44b406fe1701e49e2f3787f14c",
+  "produced_at": "2026-11-17T00:22:39.798615+00:00"
+}

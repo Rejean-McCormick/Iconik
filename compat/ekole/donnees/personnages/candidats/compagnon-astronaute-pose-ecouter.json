@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-astronaute-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-astronaute",
+  "references": [
+    "role-astronaute"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "45e51cfa053aa0e4814ccebd27b23b777fed38c38b1982b3d429eeb1fa7fabbf",
+  "produced_at": "2026-11-17T18:18:05.406983+00:00"
+}

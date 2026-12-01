@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-messager-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-messager",
+  "references": [
+    "role-messager"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b8608e36360c93aa45e7e3a72a2cbad6b56faa41a7663de233b7904299501607",
+  "produced_at": "2026-11-17T18:30:50.982598+00:00"
+}

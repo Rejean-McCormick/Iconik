@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-messager-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-messager",
+  "references": [
+    "role-messager"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "1a6a2afdeb9621aece2a75876e38f67a6e0b89ba0dada066edb94da32f3bd276",
+  "produced_at": "2026-11-17T18:30:44.949428+00:00"
+}

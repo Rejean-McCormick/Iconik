@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:53:32.099982+00:00",
+  "prompt_sha256": "760f95b5f00f0f76f2f37e0015ab92c851a31cc88f34c603a5cb864faf949a43",
+  "background_method": "local"
+}

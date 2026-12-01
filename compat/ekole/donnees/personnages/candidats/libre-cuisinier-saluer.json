@@ -1,0 +1,13 @@
+{
+  "id": "libre-cuisinier-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:10:05.023314+00:00",
+  "prompt_sha256": "eabcfe5d8883306d67d08829cb86eeb2a3863eaadd17e048b36c84c99697043c",
+  "background_method": "local"
+}

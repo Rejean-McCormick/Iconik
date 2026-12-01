@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-boulanger-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-boulanger",
+  "references": [
+    "role-boulanger"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "621f75378039140bed72e22d35a56024910400f86cbb289b8cfcc8e30ebce0f0",
+  "produced_at": "2026-11-17T18:18:42.557574+00:00"
+}

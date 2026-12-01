@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:09.463630+00:00",
+  "prompt_sha256": "fe0284788125c7b8feb83b2e8005239afc5e9aae417e6f6ccd500bf38f2237f6",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-scientifique-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "b312f88b245c709da72ec2d7fc1011fa5106997dbfc63a43aa8a18a0b287ad1a",
+  "produced_at": "2026-11-17T00:23:22.145575+00:00"
+}

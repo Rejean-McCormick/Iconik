@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:20.972332+00:00",
+  "prompt_sha256": "872fc3eec772130bf88ef45bf59c30d5b92b999569ac3c98880f264cc4a4d426",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-clown-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "bfd4940bcf29eafc40b318bec383fbdbf8a133f8b2f675eb8616dc1aa28c05d9",
+  "produced_at": "2026-11-17T00:09:53.787799+00:00"
+}

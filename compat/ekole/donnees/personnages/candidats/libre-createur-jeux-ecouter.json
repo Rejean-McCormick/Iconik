@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:49.569024+00:00",
+  "prompt_sha256": "079a87c246036334d12ec3316eb02d44711c39c05d8c69968745006e3a9f5ddd",
+  "background_method": "local"
+}

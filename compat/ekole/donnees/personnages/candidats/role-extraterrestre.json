@@ -1,0 +1,13 @@
+{
+  "id": "role-extraterrestre",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "bfeea3f88bdae6d78bd2cfeb0bc11a8d0014abfdbf7da6f768e03edf4bf138d4",
+  "produced_at": "2026-11-17T00:14:07.109144+00:00"
+}

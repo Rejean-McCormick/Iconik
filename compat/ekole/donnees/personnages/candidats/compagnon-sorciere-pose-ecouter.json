@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-sorciere-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-sorciere",
+  "references": [
+    "role-sorciere"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "e6b5ef1f33a485da19ad63ac118096d95cec4bc4e45d3b97a09acf655b2c9165",
+  "produced_at": "2026-11-17T18:38:50.153142+00:00"
+}

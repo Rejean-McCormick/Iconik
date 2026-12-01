@@ -1,0 +1,13 @@
+{
+  "id": "libre-mystique-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:21:35.108278+00:00",
+  "prompt_sha256": "25c9847a28d19bea92258ead5ea2d53796e271f17e038f19a6851b6572fc20e0",
+  "background_method": "local"
+}

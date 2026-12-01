@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mystique-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mystique",
+  "references": [
+    "role-mystique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "777148188d89ecc0ea880c7288f8cfc41ca254e3acf740f39b835efcab083e16",
+  "produced_at": "2026-11-17T18:33:25.012615+00:00"
+}

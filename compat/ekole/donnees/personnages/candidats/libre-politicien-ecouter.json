@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:57.329778+00:00",
+  "prompt_sha256": "b2fa89f63c9a3f3c7fb2e193f8c41c5152888a832698ba6b450536819691e01c",
+  "background_method": "local"
+}

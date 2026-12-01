@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:05:11.606326+00:00",
+  "prompt_sha256": "c7943b0a249de7db988ff595474748c378311ea12288afa09aabb854032aa598",
+  "background_method": "local"
+}

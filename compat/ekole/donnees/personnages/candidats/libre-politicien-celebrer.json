@@ -1,0 +1,13 @@
+{
+  "id": "libre-politicien-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:24:48.140580+00:00",
+  "prompt_sha256": "2fccd74840f54e9ae80ec32c01c3ede0d8875951c5c5ed8de0fbf82515f88f2b",
+  "background_method": "local"
+}

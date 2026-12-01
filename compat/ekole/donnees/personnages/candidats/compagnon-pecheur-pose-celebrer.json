@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-pecheur-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-pecheur",
+  "references": [
+    "role-pecheur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f98421fd7cda8c53f11a04cff846aa39510bf98ff134b86587f5b4d719f6a019",
+  "produced_at": "2026-11-17T18:34:26.458165+00:00"
+}

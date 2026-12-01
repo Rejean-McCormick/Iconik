@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-metteur-en-scene-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-metteur-en-scene",
+  "references": [
+    "role-metteur-en-scene"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c3bff08950a469ff6d4ca2d30fd6dbd3bc8f3a2c532b5df458c08f47f682594a",
+  "produced_at": "2026-11-17T18:30:57.320164+00:00"
+}

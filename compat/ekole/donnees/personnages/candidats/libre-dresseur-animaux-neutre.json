@@ -1,0 +1,13 @@
+{
+  "id": "libre-dresseur-animaux-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:14.626966+00:00",
+  "prompt_sha256": "6a3a1a96edf0e121b339a363905b9d0af6fb8350d3ad4eaf93593b350581c998",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:43.681929+00:00",
+  "prompt_sha256": "0e8d8036e312c9fcb6c22522c0ce8eb5c6cf901c2c310e33bf260bc8b53b8f75",
+  "background_method": "local"
+}

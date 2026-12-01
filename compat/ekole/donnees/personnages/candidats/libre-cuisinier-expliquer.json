@@ -1,0 +1,13 @@
+{
+  "id": "libre-cuisinier-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:14:12.276589+00:00",
+  "prompt_sha256": "dce923522cfc60aeb9b1b29cfe72f0ff25198baa5ca32f320bdcf17125542e1a",
+  "background_method": "local"
+}

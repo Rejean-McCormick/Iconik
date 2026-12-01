@@ -1,0 +1,13 @@
+{
+  "id": "role-dresseur-animaux-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "5a9ec625d9afc29b772257f3cc208748d02e5fd13d490dd8acef1866083b85e7",
+  "produced_at": "2026-11-17T00:12:53.378484+00:00"
+}

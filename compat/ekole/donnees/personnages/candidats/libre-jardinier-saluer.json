@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:08:16.648194+00:00",
+  "prompt_sha256": "6ee127460aa06890785307c5f8fbea5311d318787d1fde7e9c64e4914db4a4bf",
+  "background_method": "local"
+}

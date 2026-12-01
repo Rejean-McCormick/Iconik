@@ -1,0 +1,13 @@
+{
+  "id": "libre-scientifique-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:30:06.596555+00:00",
+  "prompt_sha256": "259b7f4a84460df67f185764ae5c8ce0abe33c4b42c1ac37c4f15a8f2fa9a99d",
+  "background_method": "local"
+}

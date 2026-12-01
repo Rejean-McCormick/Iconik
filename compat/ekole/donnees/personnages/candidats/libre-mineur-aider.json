@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T23:08:24.551426+00:00",
+  "prompt_sha256": "f5590a10a7856e0f4ada0052ef71d92d21cca8e5d591711641997540f113a53f",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-inventeur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:02:31.440566+00:00",
+  "prompt_sha256": "04b92188ca8b07c68838d42a9c71ea914cf9108ff52d004882b10237483b2d7f",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-coiffeuse-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:12.524907+00:00",
+  "prompt_sha256": "6554821e807d059ec9899813094130fc385d228a58df319fa93e0e6a7ef23f76",
+  "background_method": "local"
+}

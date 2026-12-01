@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-peintre-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-peintre",
+  "references": [
+    "role-peintre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "076605701c2a567f9a35ea94461a33c9c9e28066b946ae6dac3b1cf494ad0c85",
+  "produced_at": "2026-11-17T18:35:12.362656+00:00"
+}

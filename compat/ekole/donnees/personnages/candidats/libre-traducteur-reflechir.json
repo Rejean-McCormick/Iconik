@@ -1,0 +1,13 @@
+{
+  "id": "libre-traducteur-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:17.720777+00:00",
+  "prompt_sha256": "e227c2e680866a5431409a5c93867f0e8948f5ed7992dea2833a70e7b8b76313",
+  "background_method": "local"
+}

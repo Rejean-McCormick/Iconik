@@ -1,0 +1,13 @@
+{
+  "id": "role-chevalier",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "ccbd1f153ac524a769d253d5fcd05482f099f4ed1165c938929328639b566aad",
+  "produced_at": "2026-11-17T00:09:11.623270+00:00"
+}

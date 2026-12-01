@@ -1,0 +1,13 @@
+{
+  "id": "libre-pecheur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:22:38.255225+00:00",
+  "prompt_sha256": "96d4c13477cf816262b72f315c810d43aec86c2cf21a1aac656a8818f491c24b",
+  "background_method": "local"
+}

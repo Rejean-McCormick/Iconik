@@ -1,0 +1,13 @@
+{
+  "id": "libre-clown-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:54:48.714834+00:00",
+  "prompt_sha256": "5d5a515cf25d19225a993d88f9fdaefd7b69c09d52af9d7ae968dfd442dd978b",
+  "background_method": "local"
+}

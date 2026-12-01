@@ -1,0 +1,13 @@
+{
+  "id": "libre-extraterrestre-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:00:15.821740+00:00",
+  "prompt_sha256": "de4ab923916e12e2268ce44cb63f90e36d935b6ffb16b437f523f2aeb31f21a6",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-mecanicien-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:04:16.383108+00:00",
+  "prompt_sha256": "772a1beaea9d5a07e1a4b4b27df7d9012842477b33bbe58138f07cd43c23a626",
+  "background_method": "local"
+}

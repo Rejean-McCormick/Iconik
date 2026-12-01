@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-menuisier-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-menuisier",
+  "references": [
+    "role-menuisier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "5b8f78e8027189b650b8048325703193bcb44ec4b116542df7657d99cea40ee9",
+  "produced_at": "2026-11-17T18:30:08.194334+00:00"
+}

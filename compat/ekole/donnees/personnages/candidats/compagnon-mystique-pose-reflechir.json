@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mystique-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mystique",
+  "references": [
+    "role-mystique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3fa5bfabf738ecf490e21e77b224ba265ed2d5b2e06e5b21411e1253805e27d4",
+  "produced_at": "2026-11-17T18:33:19.883211+00:00"
+}

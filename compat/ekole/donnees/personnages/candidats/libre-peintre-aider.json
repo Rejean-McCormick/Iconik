@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "original",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:28.121051+00:00",
+  "prompt_sha256": "50c2d9fca3c5cd5e427afc929af3b44306890c147db03f979acc08572e4ceaa7",
+  "background_method": "local"
+}

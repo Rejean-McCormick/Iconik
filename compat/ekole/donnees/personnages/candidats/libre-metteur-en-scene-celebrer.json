@@ -1,0 +1,13 @@
+{
+  "id": "libre-metteur-en-scene-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:19:42.406799+00:00",
+  "prompt_sha256": "a0dc8793b3dc73a9b3462bd0186fdafaa694f1b26b20e36df7d4222cffcfcd47",
+  "background_method": "local"
+}

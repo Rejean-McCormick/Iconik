@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:19.460435+00:00",
+  "prompt_sha256": "a5234fa4688b2e794928833e9300a2b723558adcf04080b3eacd0f8800d82f26",
+  "background_method": "local"
+}

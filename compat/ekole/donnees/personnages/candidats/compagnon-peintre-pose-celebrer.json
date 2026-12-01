@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-peintre-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-peintre",
+  "references": [
+    "role-peintre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b6b2d36ab9dfd2a5c3ccb126a638f59386cf9eb969f42c10e7214877b83e1266",
+  "produced_at": "2026-11-17T18:35:02.288647+00:00"
+}

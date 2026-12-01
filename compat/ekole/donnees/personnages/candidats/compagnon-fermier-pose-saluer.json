@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-fermier-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-fermier",
+  "references": [
+    "role-fermier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "dc925f5d08014f5e52f94d0c07ce867f10bf9ee896efc6979dca2b145027d8e8",
+  "produced_at": "2026-11-17T18:25:53.184072+00:00"
+}

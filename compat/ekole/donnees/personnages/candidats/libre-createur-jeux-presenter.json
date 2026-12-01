@@ -1,0 +1,13 @@
+{
+  "id": "libre-createur-jeux-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:53.941829+00:00",
+  "prompt_sha256": "cf2357f71f6eef4079febffd4c6b4202a71539b7b760fba7f334b4af4e14ba70",
+  "background_method": "local"
+}

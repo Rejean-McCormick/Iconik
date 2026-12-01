@@ -1,0 +1,13 @@
+{
+  "id": "role-mystique",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "8b7e0652d328312940c13276a1121f4a819ba6b787f8ee5f4cc217cc451c0f90",
+  "produced_at": "2026-11-17T00:19:39.170881+00:00"
+}

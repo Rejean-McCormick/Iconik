@@ -1,0 +1,13 @@
+{
+  "id": "libre-jardinier-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:03:35.245684+00:00",
+  "prompt_sha256": "54aeba03dbb1e3acfa815409ba4f6b05e8993969248096692801e52c8045ddaf",
+  "background_method": "local"
+}

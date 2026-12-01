@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:12:59.963026+00:00",
+  "prompt_sha256": "3dc47c7a79438adb51228406dd9bd73168ace231402e9d2b7bbc3ee08a6744ee",
+  "background_method": "local"
+}

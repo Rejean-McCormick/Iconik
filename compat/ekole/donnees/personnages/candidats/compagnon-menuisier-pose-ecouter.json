@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-menuisier-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-menuisier",
+  "references": [
+    "role-menuisier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "14f8b94eed002384c14c48e6e96f28131c20674cd1af7dd3e275c946c5eb1986",
+  "produced_at": "2026-11-17T18:30:01.728046+00:00"
+}

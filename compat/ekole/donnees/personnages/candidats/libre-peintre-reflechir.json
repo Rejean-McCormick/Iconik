@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-reflechir",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "reflechir",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:16:58.373138+00:00",
+  "prompt_sha256": "7afc544c545da89b3cce64ae773b326cd4b7f1366a1d52864e58a7ebcb3ebf4c",
+  "background_method": "local"
+}

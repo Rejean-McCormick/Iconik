@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-inventeur-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-inventeur",
+  "references": [
+    "role-inventeur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "0b5bce389a1966eca4d9da4d5e188e8de6a6211a5eeafd7f6f2a89200c5b2781",
+  "produced_at": "2026-11-17T18:27:27.267779+00:00"
+}

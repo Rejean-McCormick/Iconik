@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-metteur-en-scene-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-metteur-en-scene",
+  "references": [
+    "role-metteur-en-scene"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "4c9d69ca016907048284feefd0366dd95d18c43af9fc9407e22130b382e09f11",
+  "produced_at": "2026-11-17T18:31:09.023227+00:00"
+}

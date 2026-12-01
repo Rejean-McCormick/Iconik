@@ -1,0 +1,13 @@
+{
+  "id": "role-jardinier",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "a2ff8de9e813420d28266b370fc9d26e333ab086a6c86c157f5cb3a56d305861",
+  "produced_at": "2026-11-17T00:16:03.276635+00:00"
+}

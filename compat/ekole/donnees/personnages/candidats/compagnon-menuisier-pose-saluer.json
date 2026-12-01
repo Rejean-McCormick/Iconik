@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-menuisier-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-menuisier",
+  "references": [
+    "role-menuisier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "b0b3152bfa2269c57626361e1f014c4b0c99d6fa881cf7a91d144f2a17a25089",
+  "produced_at": "2026-11-17T18:29:33.097465+00:00"
+}

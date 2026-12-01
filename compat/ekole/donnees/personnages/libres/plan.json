@@ -1,0 +1,1222 @@
+{
+  "format": "ekole.libres/1",
+  "seed": "94742f4038f1dc7241359a48",
+  "choix": {
+    "libre-architecte-neutre": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-architecte-saluer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-architecte-expliquer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-architecte-aider": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-architecte-celebrer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-architecte-reflechir": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-architecte-ecouter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-architecte-presenter": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-astronaute-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-astronaute-saluer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-astronaute-expliquer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-astronaute-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-astronaute-celebrer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-astronaute-reflechir": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-astronaute-ecouter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-astronaute-presenter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-boulanger-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-boulanger-saluer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-boulanger-expliquer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-boulanger-aider": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-boulanger-celebrer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-boulanger-reflechir": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-boulanger-ecouter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-boulanger-presenter": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-bucheron-neutre": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-bucheron-saluer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-bucheron-expliquer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-bucheron-aider": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-bucheron-celebrer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-bucheron-reflechir": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-bucheron-ecouter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-bucheron-presenter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-chevalier-neutre": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-chevalier-saluer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-chevalier-expliquer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-chevalier-aider": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-chevalier-celebrer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-chevalier-reflechir": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-chevalier-ecouter": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-chevalier-presenter": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-clown-neutre": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-clown-saluer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-clown-expliquer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-clown-aider": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-clown-celebrer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-clown-reflechir": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-clown-ecouter": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-clown-presenter": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-coiffeuse-neutre": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-coiffeuse-saluer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-coiffeuse-expliquer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-coiffeuse-aider": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-coiffeuse-celebrer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-coiffeuse-reflechir": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-coiffeuse-ecouter": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-coiffeuse-presenter": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-comptable-neutre": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-comptable-saluer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-comptable-expliquer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-comptable-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-comptable-celebrer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-comptable-reflechir": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-comptable-ecouter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-comptable-presenter": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-createur-jeux-neutre": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-createur-jeux-saluer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-createur-jeux-expliquer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-createur-jeux-aider": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-createur-jeux-celebrer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-createur-jeux-reflechir": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-createur-jeux-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-createur-jeux-presenter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-cuisinier-neutre": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-cuisinier-saluer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-cuisinier-expliquer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-cuisinier-aider": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-cuisinier-celebrer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-cuisinier-reflechir": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-cuisinier-ecouter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-cuisinier-presenter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-danseur-neutre": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-danseur-saluer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-danseur-expliquer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-danseur-aider": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-danseur-celebrer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-danseur-reflechir": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-danseur-ecouter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-danseur-presenter": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-dresseur-animaux-neutre": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-dresseur-animaux-saluer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-dresseur-animaux-expliquer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-dresseur-animaux-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-dresseur-animaux-celebrer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-dresseur-animaux-reflechir": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-dresseur-animaux-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-dresseur-animaux-presenter": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-ecrivain-neutre": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-ecrivain-saluer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-ecrivain-expliquer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-ecrivain-aider": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-ecrivain-celebrer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-ecrivain-reflechir": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-ecrivain-ecouter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-ecrivain-presenter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-explorateur-neutre": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-explorateur-saluer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-explorateur-expliquer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-explorateur-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-explorateur-celebrer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-explorateur-reflechir": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-explorateur-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-explorateur-presenter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-extraterrestre-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-extraterrestre-saluer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-extraterrestre-expliquer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-extraterrestre-aider": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-extraterrestre-celebrer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-extraterrestre-reflechir": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-extraterrestre-ecouter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-extraterrestre-presenter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-fermier-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-fermier-saluer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-fermier-expliquer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-fermier-aider": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-fermier-celebrer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-fermier-reflechir": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-fermier-ecouter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-fermier-presenter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-forgeron-neutre": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-forgeron-saluer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-forgeron-expliquer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-forgeron-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-forgeron-celebrer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-forgeron-reflechir": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-forgeron-ecouter": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-forgeron-presenter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-inventeur-neutre": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-inventeur-saluer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-inventeur-expliquer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-inventeur-aider": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-inventeur-celebrer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-inventeur-reflechir": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-inventeur-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-inventeur-presenter": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-jardinier-neutre": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-jardinier-saluer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-jardinier-expliquer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-jardinier-aider": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-jardinier-celebrer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-jardinier-reflechir": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-jardinier-ecouter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-jardinier-presenter": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-lecteur-neutre": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-lecteur-saluer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-lecteur-expliquer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-lecteur-aider": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-lecteur-celebrer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-lecteur-reflechir": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-lecteur-ecouter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-lecteur-presenter": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-mecanicien-neutre": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-mecanicien-saluer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-mecanicien-expliquer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-mecanicien-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-mecanicien-celebrer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-mecanicien-reflechir": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-mecanicien-ecouter": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-mecanicien-presenter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-menuisier-neutre": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-menuisier-saluer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-menuisier-expliquer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-menuisier-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-menuisier-celebrer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-menuisier-reflechir": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-menuisier-ecouter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-menuisier-presenter": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-messager-neutre": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-messager-saluer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-messager-expliquer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-messager-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-messager-celebrer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-messager-reflechir": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-messager-ecouter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-messager-presenter": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-metteur-en-scene-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-metteur-en-scene-saluer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-metteur-en-scene-expliquer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-metteur-en-scene-aider": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-metteur-en-scene-celebrer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-metteur-en-scene-reflechir": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-metteur-en-scene-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-metteur-en-scene-presenter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-mineur-neutre": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-mineur-saluer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-mineur-expliquer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-mineur-aider": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-mineur-celebrer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-mineur-reflechir": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-mineur-ecouter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-mineur-presenter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-musicien-neutre": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-musicien-saluer": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-musicien-expliquer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-musicien-aider": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-musicien-celebrer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-musicien-reflechir": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-musicien-ecouter": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-musicien-presenter": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-mystique-neutre": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-mystique-saluer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-mystique-expliquer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-mystique-aider": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-mystique-celebrer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-mystique-reflechir": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-mystique-ecouter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-mystique-presenter": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-origamiste-neutre": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-origamiste-saluer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-origamiste-expliquer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-origamiste-aider": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-origamiste-celebrer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-origamiste-reflechir": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-origamiste-ecouter": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-origamiste-presenter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-pecheur-neutre": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-pecheur-saluer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-pecheur-expliquer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-pecheur-aider": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-pecheur-celebrer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-pecheur-reflechir": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-pecheur-ecouter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-pecheur-presenter": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-peintre-neutre": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-peintre-saluer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-peintre-expliquer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-peintre-aider": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-peintre-celebrer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-peintre-reflechir": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-peintre-ecouter": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-peintre-presenter": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-photographe-neutre": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-photographe-saluer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-photographe-expliquer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-photographe-aider": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-photographe-celebrer": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-photographe-reflechir": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-photographe-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-photographe-presenter": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-politicien-neutre": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-politicien-saluer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-politicien-expliquer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-politicien-aider": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-politicien-celebrer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-politicien-reflechir": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-politicien-ecouter": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-politicien-presenter": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-redacteur-neutre": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-redacteur-saluer": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-redacteur-expliquer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-redacteur-aider": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-redacteur-celebrer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-redacteur-reflechir": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-redacteur-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-redacteur-presenter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-regisseur-neutre": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-regisseur-saluer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-regisseur-expliquer": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-regisseur-aider": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-regisseur-celebrer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-regisseur-reflechir": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-regisseur-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-regisseur-presenter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-scientifique-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-scientifique-saluer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-scientifique-expliquer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-scientifique-aider": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-scientifique-celebrer": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-scientifique-reflechir": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-scientifique-ecouter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-scientifique-presenter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-sorciere-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-sorciere-saluer": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-sorciere-expliquer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-sorciere-aider": {
+      "presentation": "garcon",
+      "origine": "autochtone"
+    },
+    "libre-sorciere-celebrer": {
+      "presentation": "fille",
+      "origine": "noir"
+    },
+    "libre-sorciere-reflechir": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-sorciere-ecouter": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-sorciere-presenter": {
+      "presentation": "garcon",
+      "origine": "original"
+    },
+    "libre-traducteur-neutre": {
+      "presentation": "fille",
+      "origine": "arabe"
+    },
+    "libre-traducteur-saluer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-traducteur-expliquer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-traducteur-aider": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-traducteur-celebrer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-traducteur-reflechir": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-traducteur-ecouter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-traducteur-presenter": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-veterinaire-neutre": {
+      "presentation": "fille",
+      "origine": "autochtone"
+    },
+    "libre-veterinaire-saluer": {
+      "presentation": "garcon",
+      "origine": "noir"
+    },
+    "libre-veterinaire-expliquer": {
+      "presentation": "fille",
+      "origine": "asiatique"
+    },
+    "libre-veterinaire-aider": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-veterinaire-celebrer": {
+      "presentation": "fille",
+      "origine": "original"
+    },
+    "libre-veterinaire-reflechir": {
+      "presentation": "garcon",
+      "origine": "asiatique"
+    },
+    "libre-veterinaire-ecouter": {
+      "presentation": "garcon",
+      "origine": "arabe"
+    },
+    "libre-veterinaire-presenter": {
+      "presentation": "fille",
+      "origine": "noir"
+    }
+  }
+}

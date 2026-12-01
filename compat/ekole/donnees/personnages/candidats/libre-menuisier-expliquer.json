@@ -1,0 +1,13 @@
+{
+  "id": "libre-menuisier-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "noir",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:05:02.153592+00:00",
+  "prompt_sha256": "de30b0548b7e99e7bc4cc28d9d0c4727987c07ba06060a7d22ce2cb253b51937",
+  "background_method": "local"
+}

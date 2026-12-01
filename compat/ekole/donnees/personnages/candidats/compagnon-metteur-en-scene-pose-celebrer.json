@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-metteur-en-scene-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-metteur-en-scene",
+  "references": [
+    "role-metteur-en-scene"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "a744661ceaf3add08c25d3d6d40c353de4cdd90adaa87351312c21af5221e661",
+  "produced_at": "2026-11-17T18:31:15.159989+00:00"
+}

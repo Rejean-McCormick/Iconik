@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mystique-pose-presenter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mystique",
+  "references": [
+    "role-mystique"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "189d40355eda922830d53b6106c78490ec79c130639c2c5590fe479608d8b88c",
+  "produced_at": "2026-11-17T18:33:30.796712+00:00"
+}

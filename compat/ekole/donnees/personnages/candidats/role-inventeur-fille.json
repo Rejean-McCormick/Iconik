@@ -1,0 +1,13 @@
+{
+  "id": "role-inventeur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "cafef8757875e8bcd6c5647b26129eaf0da8f797c6fd46893bf4484038af2573",
+  "produced_at": "2026-11-17T00:15:50.011003+00:00"
+}

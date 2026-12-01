@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-extraterrestre-pose-aider",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-extraterrestre",
+  "references": [
+    "role-extraterrestre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "3bdddc7c020cec6ae1b574fd136d05a068bed4241ddded19cae356f20d1026a4",
+  "produced_at": "2026-11-17T18:25:26.805285+00:00"
+}

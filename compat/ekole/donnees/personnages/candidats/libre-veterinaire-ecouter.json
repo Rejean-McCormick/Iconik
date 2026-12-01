@@ -1,0 +1,13 @@
+{
+  "id": "libre-veterinaire-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:31:56.252175+00:00",
+  "prompt_sha256": "0e1e4a86a715383f01ebbfb9bc0553f8797c80c6562e962ee1cf7e199fa74924",
+  "background_method": "local"
+}

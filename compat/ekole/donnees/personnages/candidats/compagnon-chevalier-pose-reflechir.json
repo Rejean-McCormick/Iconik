@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-chevalier-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-chevalier",
+  "references": [
+    "role-chevalier"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "4b3156f8dc3b117f07b555807425de494906d6624a049f03a7e8055ff801e5f3",
+  "produced_at": "2026-11-17T18:19:45.612275+00:00"
+}

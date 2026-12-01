@@ -1,0 +1,13 @@
+{
+  "id": "libre-messager-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:18:56.416082+00:00",
+  "prompt_sha256": "5cba85dd0270da2e176c901b034bc2ab01d592c4372c503fae005195c8bb6521",
+  "background_method": "local"
+}

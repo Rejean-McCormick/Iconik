@@ -1,0 +1,13 @@
+{
+  "id": "libre-bucheron-aider",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "aider",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:13:04.472391+00:00",
+  "prompt_sha256": "dee624875fd2eb072b42ba668d55d680e505a4874fc396cab06048a12cd7d4ed",
+  "background_method": "local"
+}

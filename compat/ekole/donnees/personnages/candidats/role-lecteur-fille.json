@@ -1,0 +1,13 @@
+{
+  "id": "role-lecteur-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "bf95676c46ea43fda2eb8006c4630f527235821672ca3b60d94978925d3f3155",
+  "produced_at": "2026-11-17T00:16:48.067695+00:00"
+}

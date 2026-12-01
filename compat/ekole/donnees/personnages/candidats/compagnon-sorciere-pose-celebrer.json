@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-sorciere-pose-celebrer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-sorciere",
+  "references": [
+    "role-sorciere"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "119e981908d290de3d145a528cc276e78ef6632d84f6e70cb854cee5e1aeaafd",
+  "produced_at": "2026-11-17T18:38:39.915110+00:00"
+}

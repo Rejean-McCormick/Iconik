@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-comptable-pose-reflechir",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-comptable",
+  "references": [
+    "role-comptable"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "954d4f150fe55c5f39ba89bcc51cee0b29d1d4d519743e8a3d310858a993fe16",
+  "produced_at": "2026-11-17T18:21:31.725176+00:00"
+}

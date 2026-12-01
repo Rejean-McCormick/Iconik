@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-metteur-en-scene-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-metteur-en-scene",
+  "references": [
+    "role-metteur-en-scene"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "f50f764e36692291f870c406449795ed6590b6cd14c2273c6363392e683af8cb",
+  "produced_at": "2026-11-17T18:31:27.121410+00:00"
+}

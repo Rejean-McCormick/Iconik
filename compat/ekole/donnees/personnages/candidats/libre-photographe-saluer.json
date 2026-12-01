@@ -1,0 +1,13 @@
+{
+  "id": "libre-photographe-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:53:51.589936+00:00",
+  "prompt_sha256": "e6045a7e570a62eb6c8d010595b254dee8ad2548238852aca95c56a5f64ffe6d",
+  "background_method": "local"
+}

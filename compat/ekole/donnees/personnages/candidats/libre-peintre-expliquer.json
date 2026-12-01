@@ -1,0 +1,13 @@
+{
+  "id": "libre-peintre-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:23:24.000616+00:00",
+  "prompt_sha256": "b3053b547bdc9d335402629bc271ece3d0b68ae8a510bfe3cf488013658c7c6b",
+  "background_method": "local"
+}

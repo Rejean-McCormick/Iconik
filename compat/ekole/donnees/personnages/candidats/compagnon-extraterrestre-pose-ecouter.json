@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-extraterrestre-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-extraterrestre",
+  "references": [
+    "role-extraterrestre"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "c6b0a7d72a6c9907c502900665af911835b466311e6b6994bfa934070f16ed8c",
+  "produced_at": "2026-11-17T18:25:41.608042+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "role-scientifique",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "290b68dc449a3fe2cb5e4a6502a6035a856c56cf05747d7621aaf315903a7705",
+  "produced_at": "2026-11-17T00:23:07.533438+00:00"
+}

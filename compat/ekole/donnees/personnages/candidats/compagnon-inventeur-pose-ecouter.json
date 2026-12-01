@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-inventeur-pose-ecouter",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-inventeur",
+  "references": [
+    "role-inventeur"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "af87db3d243bfbcbce6b95b7b01849693a533e2fd549405d8a3a7568c4d51c8a",
+  "produced_at": "2026-11-17T18:27:32.558087+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "original",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:01.638068+00:00",
+  "prompt_sha256": "889477068f60019619cdf96b144a816e31331956f11e8bc9352f434ec98ea06d",
+  "background_method": "local"
+}

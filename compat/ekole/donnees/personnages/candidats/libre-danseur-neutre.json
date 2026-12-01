@@ -1,0 +1,13 @@
+{
+  "id": "libre-danseur-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:57:36.341837+00:00",
+  "prompt_sha256": "1ba62b935b208a43d3407754cb59dc55944df2ad01b186c0cb795c419113bb30",
+  "background_method": "local"
+}

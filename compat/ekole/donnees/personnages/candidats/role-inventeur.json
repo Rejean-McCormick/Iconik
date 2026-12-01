@@ -1,0 +1,13 @@
+{
+  "id": "role-inventeur",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "ba09119e7ec2d126772072aeb5130113494963a1b9f62a710587ab4c0077c169",
+  "produced_at": "2026-11-17T00:15:35.879712+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-forgeron-celebrer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "noir",
+  "pose": "celebrer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:01:59.158344+00:00",
+  "prompt_sha256": "48858611ea3a83857a8b92a2281e9b42d3259b29405ca79b2391be95d7eae8c6",
+  "background_method": "local"
+}

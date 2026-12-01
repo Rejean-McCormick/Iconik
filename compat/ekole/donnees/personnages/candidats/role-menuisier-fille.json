@@ -1,0 +1,13 @@
+{
+  "id": "role-menuisier-fille",
+  "engine": "replicate-pro",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "style",
+  "references": [
+    "style"
+  ],
+  "prompt_version": "ekole-personnages-v4.0-38roles-2genres-8poses",
+  "prompt_sha256": "f3bdf3e85c65544256f8cdf525e7b9b14b391c223d362bf8c2336eeaae71c3c9",
+  "produced_at": "2026-11-17T00:17:31.043862+00:00"
+}

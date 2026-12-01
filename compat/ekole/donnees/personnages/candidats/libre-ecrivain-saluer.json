@@ -1,0 +1,13 @@
+{
+  "id": "libre-ecrivain-saluer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "saluer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:58:58.865354+00:00",
+  "prompt_sha256": "1995b10b5ddb00a0d2650d71ead5b132c56f0f18141f82b0f7a002087229e747",
+  "background_method": "local"
+}

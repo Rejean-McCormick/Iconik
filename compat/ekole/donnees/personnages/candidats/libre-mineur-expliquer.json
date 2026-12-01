@@ -1,0 +1,13 @@
+{
+  "id": "libre-mineur-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T20:20:12.613982+00:00",
+  "prompt_sha256": "fcf07d40afcd4e218bdcfabf096a4cd1da4a88945ed0704f6646bc4b886d9ec3",
+  "background_method": "local"
+}

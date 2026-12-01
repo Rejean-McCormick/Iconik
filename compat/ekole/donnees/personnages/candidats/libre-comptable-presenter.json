@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:15.793507+00:00",
+  "prompt_sha256": "26f9df8326337e8a4bbdf57ae409fa4cc153e691eb0181a8a48f7a8e4b988c6f",
+  "background_method": "local"
+}

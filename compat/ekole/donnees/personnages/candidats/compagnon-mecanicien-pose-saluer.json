@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-mecanicien-pose-saluer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-mecanicien",
+  "references": [
+    "role-mecanicien"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "2ddddd6ac5eb04b4fb4f45e5973ace0cf5cb4ac2cc1668cbd84b5aac118b0b62",
+  "produced_at": "2026-11-17T18:28:56.264762+00:00"
+}

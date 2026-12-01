@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-neutre",
+  "mode": "ekole.libres/1",
+  "presentation": "garcon",
+  "origine": "autochtone",
+  "pose": "neutre",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:55:35.989159+00:00",
+  "prompt_sha256": "3d2055519a6609c963ad7461c28602386ac1220c3318b200832eb0eb5b20fc4b",
+  "background_method": "local"
+}

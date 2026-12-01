@@ -1,0 +1,13 @@
+{
+  "id": "libre-photographe-expliquer",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "asiatique",
+  "pose": "expliquer",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T21:17:06.996893+00:00",
+  "prompt_sha256": "49883032cb26ec779da3d40409c5aa1613ba67189f2e2f42353ff5ddcf2e9ba5",
+  "background_method": "local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "libre-architecte-presenter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "autochtone",
+  "pose": "presenter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:52:00.248541+00:00",
+  "prompt_sha256": "9a490a1a095cdaea4194b2c3df94dfffb5172e45498649f97b4a6f173499a70d",
+  "background_method": "local"
+}

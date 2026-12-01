@@ -1,0 +1,13 @@
+{
+  "id": "compagnon-dresseur-animaux-pose-expliquer",
+  "engine": "replicate-klein-4b",
+  "selection_mode": "auto-4b",
+  "background_method": "local",
+  "reference": "role-dresseur-animaux",
+  "references": [
+    "role-dresseur-animaux"
+  ],
+  "prompt_version": "ekole-personnages-v7.3-traits-visuels-variantes",
+  "prompt_sha256": "9f4061519d9575e332717b3a1346c1d9367fb3a692a08690c1912c2fb344b50c",
+  "produced_at": "2026-11-17T18:23:35.863567+00:00"
+}

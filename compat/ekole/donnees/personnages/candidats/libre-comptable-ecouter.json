@@ -1,0 +1,13 @@
+{
+  "id": "libre-comptable-ecouter",
+  "mode": "ekole.libres/1",
+  "presentation": "fille",
+  "origine": "arabe",
+  "pose": "ecouter",
+  "model": "replicate-klein-4b",
+  "reference": null,
+  "references": [],
+  "produced_at": "2026-11-17T19:56:11.304569+00:00",
+  "prompt_sha256": "981599e80c7b8381235b305f2dcdf3059e8b923311708380c1dc19b0043c783f",
+  "background_method": "local"
+}
