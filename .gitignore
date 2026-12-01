@@ -1,4 +1,41 @@
+# Local runtime data and Python artifacts
 workspace/
 __pycache__/
 *.pyc
 .env
+
+# Local virtual environments
+.venv/
+venv/
+
+# Generated, imported and reference images (keep local; all case variants)
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[jJ][fF][iI][fF]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[aA][vV][iI][fF]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[iI][cC][oO]
+*.[sS][vV][gG]
+*.[sS][vV][gG][zZ]
+*.[aA][pP][nN][gG]
+*.[pP][sS][dD]
+*.[xX][cC][fF]
+*.[eE][xX][rR]
+*.[hH][dD][rR]
+*.[rR][aA][wW]
+*.[dD][nN][gG]
+*.[cC][rR]2
+*.[cC][rR]3
+*.[nN][eE][fF]
+*.[aA][rR][wW]
+
+# Local export archives
+/exports/
+approved.zip
