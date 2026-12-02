@@ -1,5 +1,30 @@
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.gif
+# Local catalog media only. Keep catalog metadata, prompts and manifests.
+# The data tree contains Quebec, Pastorale and character catalog production.
+/donnees/**/*.[pP][nN][gG]
+/donnees/**/*.[jJ][pP][gG]
+/donnees/**/*.[jJ][pP][eE][gG]
+/donnees/**/*.[jJ][fF][iI][fF]
+/donnees/**/*.[wW][eE][bB][pP]
+/donnees/**/*.[gG][iI][fF]
+/donnees/**/*.[bB][mM][pP]
+/donnees/**/*.[tT][iI][fF]
+/donnees/**/*.[tT][iI][fF][fF]
+/donnees/**/*.[aA][vV][iI][fF]
+/donnees/**/*.[hH][eE][iI][cC]
+/donnees/**/*.[hH][eE][iI][fF]
+/donnees/**/*.[iI][cC][oO]
+/donnees/**/*.[sS][vV][gG]
+/donnees/**/*.[sS][vV][gG][zZ]
+/donnees/**/*.[aA][pP][nN][gG]
+/donnees/**/*.[pP][sS][dD]
+/donnees/**/*.[xX][cC][fF]
+/donnees/**/*.[eE][xX][rR]
+/donnees/**/*.[hH][dD][rR]
+/donnees/**/*.[rR][aA][wW]
+/donnees/**/*.[dD][nN][gG]
+/donnees/**/*.[cC][rR]2
+/donnees/**/*.[cC][rR]3
+/donnees/**/*.[nN][eE][fF]
+/donnees/**/*.[aA][rR][wW]
+
+# Keep application assets, logos, documentation images and test fixtures tracked.
